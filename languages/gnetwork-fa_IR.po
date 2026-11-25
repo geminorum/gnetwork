@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gNetwork\n"
 "Report-Msgid-Bugs-To: https://github.com/geminorum/gnetwork/issues\n"
-"POT-Creation-Date: 2026-07-30T15:39:24+00:00\n"
-"PO-Revision-Date: 2026-07-30 19:10+0330\n"
+"POT-Creation-Date: 2026-11-25T23:09:22+00:00\n"
+"PO-Revision-Date: 2026-11-26 02:40+0330\n"
 "Last-Translator: geminorum <contact@geminorum.ir>\n"
 "Language-Team: \n"
 "Language: fa_IR\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Poedit-Basepath: ..\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 "X-Poedit-SourceCharset: UTF-8\n"
 "X-Poedit-Bookmarks: 1120,-1,-1,-1,-1,-1,-1,-1,-1,-1\n"
 
@@ -61,121 +61,121 @@ msgctxt "Ajax: Ajax Notice"
 msgid "What?!"
 msgstr "هان؟!"
 
-#: includes/Datetime.php:52
+#: includes/Datetime.php:66
 msgctxt "Datetime: Date Separator"
 msgid "/"
 msgstr "؍"
 
-#: includes/Datetime.php:85
+#: includes/Datetime.php:103
 msgctxt "Date Format: `age`"
 msgid "m/d/Y"
 msgstr "Y/m/d"
 
-#: includes/Datetime.php:86
+#: includes/Datetime.php:104
 msgctxt "Date Format: `birthdate`"
 msgid "m/d/Y"
 msgstr "Y/m/d"
 
-#: includes/Datetime.php:87
+#: includes/Datetime.php:105
 msgctxt "Date Format: `current`"
 msgid "M j, Y @ G:i"
 msgstr "j F Y @ G:i"
 
-#: includes/Datetime.php:88
+#: includes/Datetime.php:106
 msgctxt "Date Format: `dateonly`"
 msgid "F j, Y"
 msgstr "j M Y"
 
-#: includes/Datetime.php:89
+#: includes/Datetime.php:107
 msgctxt "Date Format: `daydate`"
 msgid "l, F j, Y"
 msgstr "l، j M Y"
 
-#: includes/Datetime.php:90
+#: includes/Datetime.php:108
 msgctxt "Date Format: `datetime`"
 msgid "m/d/Y G:i"
 msgstr "Y/m/d H:i"
 
-#: includes/Datetime.php:91
+#: includes/Datetime.php:109
 msgctxt "Date Format: `default`"
 msgid "m/d/Y"
 msgstr "Y/m/d"
 
-#: includes/Datetime.php:92
+#: includes/Datetime.php:110
 msgctxt "Date Format: `fulltime`"
 msgid "l, M j, Y @ H:i"
 msgstr "l، j M Y - G:i"
 
-#: includes/Datetime.php:93
+#: includes/Datetime.php:111
 msgctxt "Date Format: `monthday`"
 msgid "n/j"
 msgstr "j/n"
 
-#: includes/Datetime.php:94
+#: includes/Datetime.php:112
 msgctxt "Date Format: `printdate`"
 msgid "j/n/Y"
 msgstr "Y/n/j"
 
-#: includes/Datetime.php:95
+#: includes/Datetime.php:113
 msgctxt "Date Format: `printtime`"
 msgid "j/n/Y G:i"
 msgstr "Y/n/j H:i"
 
-#: includes/Datetime.php:96
+#: includes/Datetime.php:114
 msgctxt "Date Format: `timeampm`"
 msgid "g:i a"
 msgstr "g:i a"
 
-#: includes/Datetime.php:97
+#: includes/Datetime.php:115
 msgctxt "Date Format: `timedate`"
 msgid "H:i - F j, Y"
 msgstr "j F Y — H:i"
 
-#: includes/Datetime.php:98
+#: includes/Datetime.php:116
 msgctxt "Date Format: `timeonly`"
 msgid "H:i"
 msgstr "H:i"
 
-#: includes/Datetime.php:99
+#: includes/Datetime.php:117
 msgctxt "Date Format: `yearonly`"
 msgid "Y"
 msgstr "Y"
 
 #. translators: `%s`: date string
-#: includes/Datetime.php:120
+#: includes/Datetime.php:142
 #, php-format
 msgctxt "Datetime: Post Modified"
 msgid "Last Modified on %s"
 msgstr "آخرین تغییر در %s"
 
 #. translators: `%s`: time string
-#: includes/Datetime.php:167
+#: includes/Datetime.php:197
 #, php-format
 msgctxt "Datetime: Human Time Ago"
 msgid "%s ago"
 msgstr "%s پیش"
 
-#: includes/Datetime.php:199
+#: includes/Datetime.php:239
 msgctxt "Datetime: Human Time Diff"
 msgid "Now"
 msgstr "همین حالا"
 
 #. translators: `%s`: time string
-#: includes/Datetime.php:201
+#: includes/Datetime.php:241
 #, php-format
 msgctxt "Datetime: Human Time Diff"
 msgid "%s ago"
 msgstr "%s پیش"
 
 #. translators: `%s`: time string
-#: includes/Datetime.php:203
+#: includes/Datetime.php:243
 #, php-format
 msgctxt "Datetime: Human Time Diff"
 msgid "in %s"
 msgstr "%s دیگر"
 
 #. translators: `%s`: number of minutes
-#: includes/Datetime.php:206
+#: includes/Datetime.php:246
 #, php-format
 msgctxt "Datetime: Human Time Diff: Noop"
 msgid "%s min"
@@ -184,7 +184,7 @@ msgstr[0] "%s دقیقه"
 msgstr[1] "%s دقیقه"
 
 #. translators: `%s`: number of hours
-#: includes/Datetime.php:208
+#: includes/Datetime.php:248
 #, php-format
 msgctxt "Datetime: Human Time Diff: Noop"
 msgid "%s hour"
@@ -193,7 +193,7 @@ msgstr[0] "%s ساعت"
 msgstr[1] "%s ساعت"
 
 #. translators: `%s`: number of days
-#: includes/Datetime.php:210
+#: includes/Datetime.php:250
 #, php-format
 msgctxt "Datetime: Human Time Diff: Noop"
 msgid "%s day"
@@ -202,7 +202,7 @@ msgstr[0] "%s روز"
 msgstr[1] "%s روز"
 
 #. translators: `%s`: number of weeks
-#: includes/Datetime.php:212
+#: includes/Datetime.php:252
 #, php-format
 msgctxt "Datetime: Human Time Diff: Noop"
 msgid "%s week"
@@ -211,7 +211,7 @@ msgstr[0] "%s هفته"
 msgstr[1] "%s هفته"
 
 #. translators: `%s`: number of months
-#: includes/Datetime.php:214
+#: includes/Datetime.php:254
 #, php-format
 msgctxt "Datetime: Human Time Diff: Noop"
 msgid "%s month"
@@ -220,7 +220,7 @@ msgstr[0] "%s ماه"
 msgstr[1] "%s ماه"
 
 #. translators: `%s`: number of years
-#: includes/Datetime.php:216
+#: includes/Datetime.php:256
 #, php-format
 msgctxt "Datetime: Human Time Diff: Noop"
 msgid "%s year"
@@ -229,7 +229,7 @@ msgstr[0] "%s سال"
 msgstr[1] "%s سال"
 
 #. translators: `%s`: number of seconds
-#: includes/Datetime.php:236
+#: includes/Datetime.php:276
 #, php-format
 msgctxt "Datetime: From Seconds: Noop"
 msgid "%s second"
@@ -238,7 +238,7 @@ msgstr[0] "%s ثانیه"
 msgstr[1] "%s ثانیه"
 
 #. translators: `%s`: number of minutes
-#: includes/Datetime.php:238
+#: includes/Datetime.php:278
 #, php-format
 msgctxt "Datetime: From Seconds: Noop"
 msgid "%s min"
@@ -247,7 +247,7 @@ msgstr[0] "%s دقیقه"
 msgstr[1] "%s دقیقه"
 
 #. translators: `%s`: number of hours
-#: includes/Datetime.php:240
+#: includes/Datetime.php:280
 #, php-format
 msgctxt "Datetime: From Seconds: Noop"
 msgid "%s hour"
@@ -256,7 +256,7 @@ msgstr[0] "%s ساعت"
 msgstr[1] "%s ساعت"
 
 #. translators: `%s`: number of days
-#: includes/Datetime.php:242
+#: includes/Datetime.php:282
 #, php-format
 msgctxt "Datetime: From Seconds: Noop"
 msgid "%s day"
@@ -264,127 +264,127 @@ msgid_plural "%s days"
 msgstr[0] "%s روز"
 msgstr[1] "%s روز"
 
-#: includes/Datetime.php:255
+#: includes/Datetime.php:299
 msgctxt "Datetime: Date: Moment"
 msgid "Now"
 msgstr "همین حالا"
 
-#: includes/Datetime.php:256
+#: includes/Datetime.php:300
 msgctxt "Datetime: Date: Moment"
 msgid "Just now"
 msgstr "چند لحظه پیش"
 
-#: includes/Datetime.php:257
+#: includes/Datetime.php:301
 msgctxt "Datetime: Date: Moment"
 msgid "One minute ago"
 msgstr "یک دقیقه پیش"
 
 #. translators: `%s`: number of minutes
-#: includes/Datetime.php:259
+#: includes/Datetime.php:303
 #, php-format
 msgctxt "Datetime: Date: Moment"
 msgid "%s minutes ago"
 msgstr "%s دقیقه پیش"
 
-#: includes/Datetime.php:260
+#: includes/Datetime.php:304
 msgctxt "Datetime: Date: Moment"
 msgid "One hour ago"
 msgstr "یک ساعت پیش"
 
 #. translators: `%s`: number of hours
-#: includes/Datetime.php:262
+#: includes/Datetime.php:306
 #, php-format
 msgctxt "Datetime: Date: Moment"
 msgid "%s hours ago"
 msgstr "%s ساعت پیش"
 
-#: includes/Datetime.php:263
+#: includes/Datetime.php:307
 msgctxt "Datetime: Date: Moment"
 msgid "Yesterday"
 msgstr "دیروز"
 
 #. translators: `%s`: number of days
-#: includes/Datetime.php:265
+#: includes/Datetime.php:309
 #, php-format
 msgctxt "Datetime: Date: Moment"
 msgid "%s days ago"
 msgstr "%s روز پیش"
 
 #. translators: `%s`: number of weeks
-#: includes/Datetime.php:267
+#: includes/Datetime.php:311
 #, php-format
 msgctxt "Datetime: Date: Moment"
 msgid "%s weeks ago"
 msgstr "%s هفته پیش"
 
-#: includes/Datetime.php:268
+#: includes/Datetime.php:312
 msgctxt "Datetime: Date: Moment"
 msgid "Last month"
 msgstr "یک ماه پیش"
 
-#: includes/Datetime.php:269
+#: includes/Datetime.php:313
 msgctxt "Datetime: Date: Moment"
 msgid "Last year"
 msgstr "یک سال پیش"
 
-#: includes/Datetime.php:270
+#: includes/Datetime.php:314
 msgctxt "Datetime: Date: Moment"
 msgid "in a minute"
 msgstr "تا یک دقیقه دیگر"
 
 #. translators: `%s`: number of minutes
-#: includes/Datetime.php:272
+#: includes/Datetime.php:316
 #, php-format
 msgctxt "Datetime: Date: Moment"
 msgid "in %s minutes"
 msgstr "تا %s دقیقه دیگر"
 
-#: includes/Datetime.php:273
+#: includes/Datetime.php:317
 msgctxt "Datetime: Date: Moment"
 msgid "in an hour"
 msgstr "تا یک ساعت دیگر"
 
 #. translators: `%s`: number of hours
-#: includes/Datetime.php:275
+#: includes/Datetime.php:319
 #, php-format
 msgctxt "Datetime: Date: Moment"
 msgid "in %s hours"
 msgstr "تا %s ساعت دیگر"
 
-#: includes/Datetime.php:276
+#: includes/Datetime.php:320
 msgctxt "Datetime: Date: Moment"
 msgid "Tomorrow"
 msgstr "فردا"
 
-#: includes/Datetime.php:277
+#: includes/Datetime.php:321
 msgctxt "Datetime: Date: Moment"
 msgid "next week"
 msgstr "در هفته بعد"
 
 #. translators: `%s`: number of weeks
-#: includes/Datetime.php:279
+#: includes/Datetime.php:323
 #, php-format
 msgctxt "Datetime: Date: Moment"
 msgid "in %s weeks"
 msgstr "تا %s هفته دیگر"
 
-#: includes/Datetime.php:280
+#: includes/Datetime.php:324
 msgctxt "Datetime: Date: Moment"
 msgid "next month"
 msgstr "در ماه بعد"
 
-#: includes/Datetime.php:281
+#: includes/Datetime.php:325
 msgctxt "Datetime: Date: Moment"
 msgid "l"
 msgstr ""
 
-#: includes/Datetime.php:282
+#: includes/Datetime.php:326
 msgctxt "Datetime: Date: Moment"
 msgid "F Y"
 msgstr ""
 
 #. translators: `%s`: year number
-#: includes/Datetime.php:481
+#: includes/Datetime.php:626
 #, php-format
 msgctxt "Datetime: Age Title Attr"
 msgid "%s year old"
@@ -392,31 +392,31 @@ msgid_plural "%s years old"
 msgstr[0] "%s ساله"
 msgstr[1] "%s ساله"
 
-#: includes/Datetime.php:513
+#: includes/Datetime.php:663
 msgctxt "Datetime: Title Attribute"
 msgid "Birthed"
 msgstr ""
 
-#: includes/Datetime.php:514
+#: includes/Datetime.php:664
 msgctxt "Datetime: Title Attribute"
 msgid "Deceased"
 msgstr ""
 
 #. translators: `%s`: decade number
-#: includes/Datetime.php:522
+#: includes/Datetime.php:677
 #, php-format
 msgctxt "Datetime: Decade Prefix"
 msgid "Decade %s"
 msgstr ""
 
 #. translators: `%s`: year number
-#: includes/Datetime.php:546
+#: includes/Datetime.php:706
 #, php-format
 msgctxt "Datetime: Year Prefix"
 msgid "Year %s"
 msgstr ""
 
-#: includes/Datetime.php:696
+#: includes/Datetime.php:862
 msgctxt "Datetime: Re-Schedule Post"
 msgid "Something is wrong with the new date."
 msgstr "انگار چیزی درباره تاریخ جدید اشتباه است."
@@ -512,234 +512,234 @@ msgctxt "Modules: Debug: QM Output"
 msgid "Current Object Comments"
 msgstr ""
 
-#: includes/Modules/Admin.php:584
+#: includes/Modules/Admin.php:590
 msgctxt "Modules: Admin: Chosen"
 msgid "No results match"
 msgstr "بدون نتیجه برای"
 
-#: includes/Modules/AdminBar.php:234
+#: includes/Modules/AdminBar.php:238
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Flush Cache for This Page"
 msgstr "دورریزی و بازسازی مجدد انبان داده‌ها برای این صفحه"
 
-#: includes/Modules/AdminBar.php:268
+#: includes/Modules/AdminBar.php:272
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Display Errors"
 msgstr "دیدن خطاهای این صفحه"
 
-#: includes/Modules/AdminBar.php:270
+#: includes/Modules/AdminBar.php:274
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Display debug info for the current page"
 msgstr "دیدن داده‌های اشکال‌زدایی برای این صفحه"
 
-#: includes/Modules/AdminBar.php:276
+#: includes/Modules/AdminBar.php:280
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Flush Cached"
 msgstr "دورریزی انباشت داده‌ها"
 
-#: includes/Modules/AdminBar.php:278
+#: includes/Modules/AdminBar.php:282
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Flush cached data for the current page"
 msgstr "دورریزی و بازسازی مجدد انبان داده‌ها برای این صفحه"
 
-#: includes/Modules/AdminBar.php:284
+#: includes/Modules/AdminBar.php:288
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Flush Permalinks"
 msgstr "بازسازی پایاپیوندها"
 
-#: includes/Modules/AdminBar.php:286
+#: includes/Modules/AdminBar.php:290
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Removes rewrite rules and then recreate rewrite rules"
 msgstr "حذف و دوباره‌سازی قوانین بازنویسی برای پیوند‌های پایدار"
 
-#: includes/Modules/AdminBar.php:297
+#: includes/Modules/AdminBar.php:301
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Change Locale"
 msgstr "تغییر زبان"
 
-#: includes/Modules/AdminBar.php:299
+#: includes/Modules/AdminBar.php:303
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Quickly change current blog language"
 msgstr "به سرعت زبان این سایت را تغییر دهید"
 
-#: includes/Modules/AdminBar.php:328
+#: includes/Modules/AdminBar.php:332
 msgctxt "Modules: AdminBar: Nodes"
 msgid "HTTP Calls"
 msgstr "درخواست‌های HTTP"
 
-#: includes/Modules/AdminBar.php:360
+#: includes/Modules/AdminBar.php:364
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Current Post"
 msgstr "نوشته کنونی"
 
-#: includes/Modules/AdminBar.php:367
+#: includes/Modules/AdminBar.php:371
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Rest Endpoint"
 msgstr "پایانه REST"
 
-#: includes/Modules/AdminBar.php:374
+#: includes/Modules/AdminBar.php:378
 msgctxt "Modules: AdminBar: Nodes"
 msgid "JSON Endpoint"
 msgstr "پایانه JSON"
 
-#: includes/Modules/AdminBar.php:381
+#: includes/Modules/AdminBar.php:385
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Embed Endpoint"
 msgstr "پایانه Embed"
 
-#: includes/Modules/AdminBar.php:399
+#: includes/Modules/AdminBar.php:403
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Reset Sidebars"
 msgstr "بازنشانی ستون‌های کناری"
 
-#: includes/Modules/AdminBar.php:401
+#: includes/Modules/AdminBar.php:405
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Deletes settings of all current sidebar widgets, be careful!"
 msgstr "مراقب باشید، این کار همه تنظیمات ابزارک‌های کنونی را حذف می‌کند!"
 
-#: includes/Modules/AdminBar.php:408
+#: includes/Modules/AdminBar.php:412
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Reset Messages"
 msgstr "بازنشانی پیام‌ها"
 
-#: includes/Modules/AdminBar.php:410
+#: includes/Modules/AdminBar.php:414
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Resets all saved messages for this form, be careful!"
 msgstr "مراقب باشید، این کار همه پیام‌های این فرم را بازنشانی می‌کند!"
 
-#: includes/Modules/AdminBar.php:434
+#: includes/Modules/AdminBar.php:438
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Check System Logs"
 msgstr "بررسی لاگ‌های سیستم"
 
-#: includes/Modules/AdminBar.php:447
+#: includes/Modules/AdminBar.php:451
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Queries | Timer Stop | Memory Usage"
 msgstr ""
 
-#: includes/Modules/AdminBar.php:462 includes/Modules/AdminBar.php:463
+#: includes/Modules/AdminBar.php:466 includes/Modules/AdminBar.php:467
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Search"
 msgstr "جست‌وجو"
 
-#: includes/Modules/AdminBar.php:497
+#: includes/Modules/AdminBar.php:501
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Shortlink"
 msgstr "پیوند کوتاه"
 
-#: includes/Modules/AdminBar.php:510
+#: includes/Modules/AdminBar.php:514
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Edit Contact Form"
 msgstr "ویرایش فرم ارتباط"
 
-#: includes/Modules/AdminBar.php:512
+#: includes/Modules/AdminBar.php:516
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Edit Current embeded contact form on admin"
 msgstr "ویرایش فرم ارتباط جاسازشده کنونی در بخش مدیریت"
 
-#: includes/Modules/AdminBar.php:537
+#: includes/Modules/AdminBar.php:541
 msgctxt "Modules: AdminBar: Nodes"
 msgid "My Sites"
 msgstr "وب‌گاه‌های من"
 
-#: includes/Modules/AdminBar.php:550 includes/Modules/AdminBar.php:763
+#: includes/Modules/AdminBar.php:554 includes/Modules/AdminBar.php:769
 msgctxt "Modules: AdminBar: Nodes"
 msgid "My Dashboard"
 msgstr "پیشخوان من"
 
-#: includes/Modules/AdminBar.php:559 includes/Modules/AdminBar.php:772
+#: includes/Modules/AdminBar.php:563 includes/Modules/AdminBar.php:778
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Network Admin"
 msgstr "مدیریت شبکه"
 
-#: includes/Modules/AdminBar.php:567
+#: includes/Modules/AdminBar.php:571
 msgctxt "Modules: AdminBar: Nodes"
 msgid "System Report"
 msgstr "گزارشات"
 
-#: includes/Modules/AdminBar.php:576 includes/Modules/AdminBar.php:781
+#: includes/Modules/AdminBar.php:580 includes/Modules/AdminBar.php:787
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Sites"
 msgstr "سایت‌ها"
 
-#: includes/Modules/AdminBar.php:586 includes/Modules/AdminBar.php:680
-#: includes/Modules/AdminBar.php:791 includes/Modules/AdminBar.php:891
+#: includes/Modules/AdminBar.php:590 includes/Modules/AdminBar.php:684
+#: includes/Modules/AdminBar.php:797 includes/Modules/AdminBar.php:897
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Users"
 msgstr "کاربران"
 
-#: includes/Modules/AdminBar.php:596 includes/Modules/AdminBar.php:801
+#: includes/Modules/AdminBar.php:600 includes/Modules/AdminBar.php:807
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Themes"
 msgstr "پوسته‌ها"
 
-#: includes/Modules/AdminBar.php:606 includes/Modules/AdminBar.php:811
+#: includes/Modules/AdminBar.php:610 includes/Modules/AdminBar.php:817
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Plugins"
 msgstr "افزونه‌ها"
 
-#: includes/Modules/AdminBar.php:616 includes/Modules/AdminBar.php:687
-#: includes/Modules/AdminBar.php:821 includes/Modules/AdminBar.php:898
+#: includes/Modules/AdminBar.php:620 includes/Modules/AdminBar.php:691
+#: includes/Modules/AdminBar.php:827 includes/Modules/AdminBar.php:904
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Settings"
 msgstr "تنظیمات"
 
-#: includes/Modules/AdminBar.php:623 includes/Modules/AdminBar.php:828
+#: includes/Modules/AdminBar.php:627 includes/Modules/AdminBar.php:834
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Extras"
 msgstr "افزوده‌ها"
 
-#: includes/Modules/AdminBar.php:632 includes/Modules/AdminBar.php:838
+#: includes/Modules/AdminBar.php:636 includes/Modules/AdminBar.php:844
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Updates"
 msgstr "به‌روزرسانی‌ها"
 
-#: includes/Modules/AdminBar.php:663 includes/Modules/AdminBar.php:874
+#: includes/Modules/AdminBar.php:667 includes/Modules/AdminBar.php:880
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Dashboard"
 msgstr "پیشخوان"
 
-#: includes/Modules/AdminBar.php:673 includes/Modules/AdminBar.php:884
+#: includes/Modules/AdminBar.php:677 includes/Modules/AdminBar.php:890
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Posts"
 msgstr "نوشته‌ها"
 
-#: includes/Modules/AdminBar.php:694 includes/Modules/AdminBar.php:905
+#: includes/Modules/AdminBar.php:698 includes/Modules/AdminBar.php:911
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Edit Site"
 msgstr "ویرایش سایت"
 
-#: includes/Modules/AdminBar.php:701 includes/Modules/AdminBar.php:912
+#: includes/Modules/AdminBar.php:705 includes/Modules/AdminBar.php:918
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Edit Themes"
 msgstr "ویرایش پوسته‌ها"
 
-#: includes/Modules/AdminBar.php:709 includes/Modules/AdminBar.php:920
+#: includes/Modules/AdminBar.php:713 includes/Modules/AdminBar.php:926
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Visit Site"
 msgstr "دیدن سایت"
 
-#: includes/Modules/AdminBar.php:988
+#: includes/Modules/AdminBar.php:1003
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Log in"
 msgstr "وارد شوید"
 
-#: includes/Modules/AdminBar.php:996
+#: includes/Modules/AdminBar.php:1011
 msgctxt "Modules: AdminBar: Nodes"
 msgid "Register"
 msgstr "نام‌نویسی کنید"
 
-#: includes/Modules/Blog.php:749
+#: includes/Modules/Blog.php:779
 msgctxt "Modules: Blog"
 msgid "Edit this page"
 msgstr "این صفحه را ویرایش کنید"
 
-#: includes/Modules/Branding.php:550
+#: includes/Modules/Branding.php:554
 msgctxt "Modules: Branding: Editor Pallete"
 msgid "Brand Color"
 msgstr "رنگ برند"
 
-#: includes/Modules/Branding.php:557
+#: includes/Modules/Branding.php:561
 msgctxt "Modules: Branding: Editor Pallete"
 msgid "Brand Background"
 msgstr "پس‌زمینه برند"
@@ -847,67 +847,67 @@ msgid "Your attempt to add this comment has failed."
 msgstr "تلاش شما برای افزودن این نظر ناموفق بود."
 
 #. translators: `%s`: comment links count
-#: includes/Modules/Comments.php:402
+#: includes/Modules/Comments.php:403
 #, php-format
 msgctxt "Modules: Comments"
 msgid "Comment has <strong>over %s links</strong>. Please reduce number of those."
 msgstr ""
 
-#: includes/Modules/Comments.php:417 includes/Modules/Comments.php:459
+#: includes/Modules/Comments.php:418 includes/Modules/Comments.php:460
 msgctxt "Modules: Comments"
 msgid "Duplicate comment content. Please rephrase."
 msgstr ""
 
-#: includes/Modules/Comments.php:431
+#: includes/Modules/Comments.php:432
 msgctxt "Modules: Comments"
 msgid "Your URL or domain is in list of known spam-promoted sites. If you believe this to be an error please contact site admin."
 msgstr ""
 
-#: includes/Modules/Comments.php:445
+#: includes/Modules/Comments.php:446
 msgctxt "Modules: Comments"
 msgid "Your IP is in list of known spam sources. If you believe this to be an error please contact site admin."
 msgstr ""
 
 #. translators: `%s`: price x quantity total
-#: includes/Modules/Commerce.php:403
+#: includes/Modules/Commerce.php:402
 #, php-format
 msgctxt "Modules: Commerce"
 msgid "Total: %s"
 msgstr "مجموع: %s"
 
-#: includes/Modules/Commerce.php:437
+#: includes/Modules/Commerce.php:436
 msgctxt "Modules: Commerce"
 msgid "For calling on land-line"
 msgstr "برای تماس با تلفن ثابت"
 
-#: includes/Modules/Commerce.php:447 includes/Modules/Commerce.php:591
-#: includes/Modules/Commerce.php:638 includes/Modules/Commerce.php:650
+#: includes/Modules/Commerce.php:446 includes/Modules/Commerce.php:590
+#: includes/Modules/Commerce.php:637 includes/Modules/Commerce.php:649
 msgctxt "Modules: Commerce"
 msgid "Mobile"
 msgstr "همراه"
 
-#: includes/Modules/Commerce.php:448 includes/Modules/Commerce.php:592
-#: includes/Modules/Commerce.php:651
+#: includes/Modules/Commerce.php:447 includes/Modules/Commerce.php:591
+#: includes/Modules/Commerce.php:650
 msgctxt "Modules: Commerce"
 msgid "For short message purposes"
 msgstr "برای ارسال پیام کوتاه"
 
-#: includes/Modules/Commerce.php:488 includes/Modules/Commerce.php:617
+#: includes/Modules/Commerce.php:487 includes/Modules/Commerce.php:616
 msgctxt "Modules: Commerce"
 msgid "Mobile Number cannot be empty."
 msgstr "شماره همراه نمی‌تواند خالی باشد."
 
-#: includes/Modules/Commerce.php:492 includes/Modules/Commerce.php:622
+#: includes/Modules/Commerce.php:491 includes/Modules/Commerce.php:621
 msgctxt "Modules: Commerce"
 msgid "Mobile Number is not valid."
 msgstr "شماره همراه نامعتبر است."
 
-#: includes/Modules/Commerce.php:496 includes/Modules/Commerce.php:628
+#: includes/Modules/Commerce.php:495 includes/Modules/Commerce.php:627
 msgctxt "Modules: Commerce"
 msgid "Mobile Number is already registered."
 msgstr "شماره همراه پیش از این ثبت شده است."
 
-#: includes/Modules/Commerce.php:559
+#: includes/Modules/Commerce.php:558
 msgctxt "Modules: Commerce"
 msgid "Mobile Number"
 msgstr "شماره همراه"
@@ -1066,7 +1066,7 @@ msgctxt "Modules: Login"
 msgid "Login Style"
 msgstr "سبک ورود"
 
-#: includes/Modules/Maintenance.php:278
+#: includes/Modules/Maintenance.php:279
 msgctxt "Modules: Maintenance: Default 503 Message"
 msgid "The site is unavailable for scheduled maintenance."
 msgstr "سایت برای اجرای تعمیرات در دسترس نیست."
@@ -1164,22 +1164,22 @@ msgctxt "Modules: Player: Defaults"
 msgid "Download"
 msgstr "دریافت"
 
-#: includes/Modules/Profile.php:453
+#: includes/Modules/Profile.php:463
 msgctxt "Modules: Profile: User Contact Method"
 msgid "Mobile Phone"
 msgstr "تلفن همراه"
 
-#: includes/Modules/Profile.php:454
+#: includes/Modules/Profile.php:464
 msgctxt "Modules: Profile: User Contact Method"
 msgid "X (Twitter)"
 msgstr "اکس (توییتر)"
 
-#: includes/Modules/Profile.php:456
+#: includes/Modules/Profile.php:466
 msgctxt "Modules: Profile: User Contact Method"
 msgid "Instagram"
 msgstr "اینستاگرام"
 
-#: includes/Modules/Profile.php:457
+#: includes/Modules/Profile.php:467
 msgctxt "Modules: Profile: User Contact Method"
 msgid "Telegram"
 msgstr "تلگرام"
@@ -1219,91 +1219,91 @@ msgctxt "Modules: Restricted"
 msgid "You do not have sufficient access level."
 msgstr "محتوای این صفحه برای شما قابل دسترسی نیست."
 
-#: includes/Modules/ShortCodes.php:713
+#: includes/Modules/ShortCodes.php:714
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "Back"
 msgstr "بازگشت"
 
-#: includes/Modules/ShortCodes.php:748 includes/Modules/ShortCodes.php:762
+#: includes/Modules/ShortCodes.php:749 includes/Modules/ShortCodes.php:763
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "Home"
 msgstr "خانه"
 
-#: includes/Modules/ShortCodes.php:945
+#: includes/Modules/ShortCodes.php:946
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "Loading &hellip;"
 msgstr "بارگیری &hellip;"
 
-#: includes/Modules/ShortCodes.php:990
+#: includes/Modules/ShortCodes.php:991
 msgctxt "Modules: ShortCodes: Defaults: ThickBox"
 msgid "More Info"
 msgstr "اطلاعات بیشتر"
 
 #. translators: `%s`: search criteria
-#: includes/Modules/ShortCodes.php:1183
+#: includes/Modules/ShortCodes.php:1203
 #, php-format
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "Search this site for &ldquo;%s&rdquo;"
 msgstr "جست‌وجوی این سایت برای &rdquo;%s&ldquo;"
 
 #. translators: `%s`: download URL
-#: includes/Modules/ShortCodes.php:1315
+#: includes/Modules/ShortCodes.php:1319
 #, php-format
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "It appears you don't have Adobe Reader or PDF support in this web browser. <a href=\"%s\">Click here to download the PDF</a>."
 msgstr "به‌نظر می‌رسد مرورگر شما قابلیت نمایش پرونده‌های PDF را ندارد. <a href=\"%s\">برای دریافت پرونده PDF کلیک کنید</a>."
 
 #. translators: `%s`: download URL
-#: includes/Modules/ShortCodes.php:1317
+#: includes/Modules/ShortCodes.php:1321
 #, php-format
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "<a href=\"%s\">Click here to download the PDF</a>."
 msgstr "<a href=\"%s\">برای دریافت پرونده PDF کلیک کنید</a>."
 
-#: includes/Modules/ShortCodes.php:1337
+#: includes/Modules/ShortCodes.php:1341
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "PDF Document"
 msgstr "سند PDF"
 
-#: includes/Modules/ShortCodes.php:1369
+#: includes/Modules/ShortCodes.php:1373
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "View Resource"
 msgstr "نمایش منبع"
 
-#: includes/Modules/ShortCodes.php:1370
+#: includes/Modules/ShortCodes.php:1374
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "Resource is empty!"
 msgstr "منبع خالی است!"
 
 #. translators: `%s`: redirect URL
-#: includes/Modules/ShortCodes.php:1501
+#: includes/Modules/ShortCodes.php:1512
 #, php-format
 msgctxt "Modules: ShortCodes: Defaults"
 msgid "Please wait while you are redirected. Or <a href=\"%s\">click here</a> if you do not want to wait."
 msgstr "برای بازگردانی، چند لحظه صبر کنید؛ و یا <a href=\"%s\">اینجا</a> را کلیک کنید."
 
-#: includes/Modules/ShortCodes.php:1564
+#: includes/Modules/ShortCodes.php:1575
 msgctxt "Shortcodes Module: Defaults"
 msgid "External Resource"
 msgstr "منبع بیرونی"
 
-#: includes/Modules/ShortCodes.php:1637
+#: includes/Modules/ShortCodes.php:1648
 msgctxt "Shortcodes Module: Defaults"
 msgid "See the footnotes on the site."
 msgstr "پانوشت‌ها را در سایت ببینید."
 
-#: includes/Modules/ShortCodes.php:1648
+#: includes/Modules/ShortCodes.php:1659
 msgctxt "Shortcodes Module: Defaults"
 msgid "Back to Text"
 msgstr "بازگشت به متن"
 
-#: includes/Modules/ShortCodes.php:1732
+#: includes/Modules/ShortCodes.php:1743
 msgctxt "Shortcodes Module: Defaults"
 msgid "References"
 msgstr "پانوشت‌ها"
 
-#: includes/Modules/ShortCodes.php:1752 includes/Modules/ShortCodes.php:1764
-#: includes/Modules/ShortCodes.php:1787 includes/Modules/ShortCodes.php:1800
+#: includes/Modules/ShortCodes.php:1763 includes/Modules/ShortCodes.php:1775
+#: includes/Modules/ShortCodes.php:1798 includes/Modules/ShortCodes.php:1811
 msgctxt "Shortcodes Module: Defaults"
 msgid "See the Footnote"
 msgstr "به پانوشت نگاه کنید"
@@ -1411,15 +1411,15 @@ msgctxt "Modules: Typography: Shortcode Defaults"
 msgid "View Wikipedia page"
 msgstr "دیدن صفحه ویکی‌پدیا"
 
-#: includes/Plugin.php:390
+#: includes/Plugin.php:402
 msgid "Not Available"
 msgstr "خارج از دسترس"
 
-#: includes/Plugin.php:390 includes/Plugin.php:391
+#: includes/Plugin.php:402 includes/Plugin.php:403
 msgid "N/A"
 msgstr "خ/د"
 
-#: includes/Plugin.php:397
+#: includes/Plugin.php:408
 msgid "You have to enable JavaScript!"
 msgstr "باید جاواسکریپت را فعال کنید!"
 
@@ -1437,382 +1437,377 @@ msgctxt "Scripts: Playback Speed Label"
 msgid "%s&times;"
 msgstr ""
 
-#: includes/Settings.php:113
+#: includes/Settings.php:120
 msgctxt "Settings: Message"
 msgid "Settings reset."
 msgstr "تنظیمات بازنشانی شد."
 
-#: includes/Settings.php:114
+#: includes/Settings.php:121
 msgctxt "Settings: Message"
 msgid "Tables optimized."
 msgstr "جدول داده‌ها، بهینه‌سازی شد."
 
-#: includes/Settings.php:115
+#: includes/Settings.php:122
 msgctxt "Settings: Message"
 msgid "Settings updated."
 msgstr "تغییرات ذخیره شد."
 
-#: includes/Settings.php:116
+#: includes/Settings.php:123
 msgctxt "Settings: Message"
 msgid "Data purged."
 msgstr "داده‌ها دور ریخته شد."
 
-#: includes/Settings.php:117
+#: includes/Settings.php:124
 msgctxt "Settings: Message"
 msgid "File/Folder created."
 msgstr "فایل/پوشه ایجاد شد."
 
-#: includes/Settings.php:118
+#: includes/Settings.php:125
 msgctxt "Settings: Message"
 msgid "Mail sent successfully."
 msgstr "نامه با موفقیت فرستاده شد."
 
-#: includes/Settings.php:119
+#: includes/Settings.php:126
 msgctxt "Settings: Message"
 msgid "Error occurred!"
 msgstr "خطایی رخ داده است!"
 
-#: includes/Settings.php:120
+#: includes/Settings.php:127
 msgctxt "Settings: Message"
 msgid "Something's wrong!"
 msgstr "انگار چیزی اشتباه است!"
 
-#: includes/Settings.php:121
+#: includes/Settings.php:128
 msgctxt "Settings: Message"
 msgid "No item changed!"
 msgstr "موردی تغییر نکرده است!"
 
-#: includes/Settings.php:122
+#: includes/Settings.php:129
 msgctxt "Settings: Message"
 msgid "No item added!"
 msgstr "موردی افزوده نشده است!"
 
-#: includes/Settings.php:123
+#: includes/Settings.php:130
 msgctxt "Settings: Message"
 msgid "You do not have the access!"
 msgstr "شما دسترسی لازم را ندارید!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:125
+#: includes/Settings.php:132
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) converted!"
 msgstr "%s مورد تبدیل شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:127
+#: includes/Settings.php:134
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) imported!"
 msgstr "%s مورد درون‌ریزی شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:129
+#: includes/Settings.php:136
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) created!"
 msgstr "%s مورد ایجاد شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:131
+#: includes/Settings.php:138
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) deleted!"
 msgstr "%s مورد حذف شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:133
+#: includes/Settings.php:140
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) cleaned!"
 msgstr "%s مورد پاک شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:135
+#: includes/Settings.php:142
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) changed!"
 msgstr "%s مورد تغییر کرد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:137
+#: includes/Settings.php:144
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) emptied!"
 msgstr "%s مورد خالی شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:139
+#: includes/Settings.php:146
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) closed!"
 msgstr "%s مورد بسته شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:141
+#: includes/Settings.php:148
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) re-ordered!"
 msgstr "%s مورد مرتب شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:143
+#: includes/Settings.php:150
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s items(s) synced!"
 msgstr "%s مورد همگام‌سازی شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:155
+#: includes/Settings.php:162
 #, php-format
 msgctxt "Settings: Message"
 msgid "%s Counted!"
 msgstr "%s شمرده شد!"
 
 #. translators: `%s`: count
-#: includes/Settings.php:187
+#: includes/Settings.php:194
 #, php-format
 msgctxt "Settings"
 msgid "%s Counted!"
 msgstr "%s مورد!"
 
-#: includes/Settings.php:196
+#: includes/Settings.php:203
 msgctxt "Settings: Message"
 msgid "Cheatin&#8217; uh?"
 msgstr "کلک میزنی؟!"
 
 #. translators: `%s`: message
-#: includes/Settings.php:206
+#: includes/Settings.php:213
 #, php-format
 msgctxt "Settings: Message"
 msgid "huh? %s"
 msgstr "ها؟ %s"
 
-#: includes/Settings.php:210
+#: includes/Settings.php:217
 msgctxt "Settings: Message"
 msgid "huh?"
 msgstr "ها؟"
 
-#: includes/Settings.php:232
+#: includes/Settings.php:237
 msgctxt "Settings: Confirm"
 msgid "Are you sure? This operation can not be undone."
 msgstr "مطمئنید؟ این دستور قابل بازگشت نیست."
 
-#: includes/Settings.php:244
+#: includes/Settings.php:249
 msgctxt "Settings: Button"
 msgid "Reset Settings"
 msgstr "بازنشانی تنظیمات اولیه"
 
-#: includes/Settings.php:245
+#: includes/Settings.php:250
 msgctxt "Settings: Button"
 msgid "Save Changes"
 msgstr "ذخیره تغییرات"
 
-#: includes/Settings.php:305
+#: includes/Settings.php:310
 msgctxt "Settings"
 msgid "Full URL to the current login logo image"
 msgstr ""
 
-#: includes/Settings.php:307
+#: includes/Settings.php:312
 msgctxt "Settings"
 msgid "Login Logo"
 msgstr "لوگوی صفحه ورود"
 
-#: includes/Settings.php:328
+#: includes/Settings.php:333
 msgctxt "Settings"
 msgid "See More Information"
 msgstr "برای اطلاعات بیشتر"
 
-#: includes/Settings.php:349
+#: includes/Settings.php:356
 msgctxt "Settings"
 msgid "Currently defined constant"
 msgstr "ثابت تعریف شده"
 
-#: includes/Settings.php:379
+#: includes/Settings.php:381
 msgctxt "Settings"
 msgid "Add New Post Type"
 msgstr "افزودن نوع جدید نوشته"
 
-#: includes/Settings.php:397
+#: includes/Settings.php:398
 msgctxt "Settings"
 msgid "Supported Place-holders"
 msgstr "جانماهای پشتیبانی‌شده"
 
-#: includes/Settings.php:420
+#: includes/Settings.php:422
 msgctxt "Fields: Role Dropdown"
 msgid "&ndash; No One &ndash;"
 msgstr "&ndash; هیچ &ndash;"
 
-#: includes/Settings.php:423
+#: includes/Settings.php:425
 msgctxt "Fields: Role Dropdown"
 msgid "Administrators"
 msgstr "مدیران"
 
-#: includes/Settings.php:424
+#: includes/Settings.php:426
 msgctxt "Fields: Role Dropdown"
 msgid "Editors"
 msgstr "ویرایشگرها"
 
-#: includes/Settings.php:425
+#: includes/Settings.php:427
 msgctxt "Fields: Role Dropdown"
 msgid "Authors"
 msgstr "نویسنده‌ها"
 
-#: includes/Settings.php:426
+#: includes/Settings.php:428
 msgctxt "Fields: Role Dropdown"
 msgid "Contributors"
 msgstr "مشارکت‌کننده‌ها"
 
-#: includes/Settings.php:432
+#: includes/Settings.php:434
 msgctxt "Fields: Role Dropdown"
 msgid "Site Users"
 msgstr "اعضای سایت"
 
-#: includes/Settings.php:435
+#: includes/Settings.php:437
 msgctxt "Fields: Role Dropdown"
 msgid "Super Admins"
 msgstr "مدیران ارشد"
 
-#: includes/Settings.php:439
+#: includes/Settings.php:441
 msgctxt "Fields: Role Dropdown"
 msgid "Network Users"
 msgstr "اعضای شبکه"
 
-#: includes/Settings.php:478
+#: includes/Settings.php:483
 msgctxt "Settings: Option: Time in Minutes"
 msgid "5 Minutes"
 msgstr "۵ دقیقه"
 
-#: includes/Settings.php:479
+#: includes/Settings.php:484
 msgctxt "Settings: Option: Time in Minutes"
 msgid "10 Minutes"
 msgstr "۱۰ دقیقه"
 
-#: includes/Settings.php:480
+#: includes/Settings.php:485
 msgctxt "Settings: Option: Time in Minutes"
 msgid "15 Minutes"
 msgstr "۱۵ دقیقه"
 
-#: includes/Settings.php:481
+#: includes/Settings.php:486
 msgctxt "Settings: Option: Time in Minutes"
 msgid "30 Minutes"
 msgstr "۳۰ دقیقه"
 
-#: includes/Settings.php:482
+#: includes/Settings.php:487
 msgctxt "Settings: Option: Time in Minutes"
 msgid "60 Minutes"
 msgstr "۶۰ دقیقه"
 
-#: includes/Settings.php:483
+#: includes/Settings.php:488
 msgctxt "Settings: Option: Time in Minutes"
 msgid "2 Hours"
 msgstr "۲ ساعت"
 
-#: includes/Settings.php:484
+#: includes/Settings.php:489
 msgctxt "Settings: Option: Time in Minutes"
 msgid "3 Hours"
 msgstr "۳ ساعت"
 
-#: includes/Settings.php:485
+#: includes/Settings.php:490
 msgctxt "Settings: Option: Time in Minutes"
 msgid "4 Hours"
 msgstr "۴ ساعت"
 
-#: includes/Settings.php:486
+#: includes/Settings.php:491
 msgctxt "Settings: Option: Time in Minutes"
 msgid "8 Hours"
 msgstr "۸ ساعت"
 
-#: includes/Settings.php:487
+#: includes/Settings.php:492
 msgctxt "Settings: Option: Time in Minutes"
 msgid "24 Hours"
 msgstr "۲۴ ساعت"
 
 #. translators: `%s`: options
-#: includes/Settings.php:496
+#: includes/Settings.php:501
 #, php-format
 msgctxt "Settings: Dropdown Select Option None"
 msgid "&ndash; Select %s &ndash;"
 msgstr "&ndash; انتخاب %s &ndash;"
 
-#: includes/Settings.php:500
+#: includes/Settings.php:505
 msgctxt "Settings: Dropdown Select Option None"
 msgid "&ndash; Select &ndash;"
 msgstr "&ndash; انتخاب &ndash;"
 
 #. translators: `%s`: options
-#: includes/Settings.php:508
+#: includes/Settings.php:513
 #, php-format
 msgctxt "Settings: Dropdown Select Option All"
 msgid "&ndash; All %s &ndash;"
 msgstr "&ndash; همه %s &ndash;"
 
-#: includes/Settings.php:512
+#: includes/Settings.php:517
 msgctxt "Settings: Dropdown Select Option All"
 msgid "&ndash; All &ndash;"
 msgstr "&ndash; همه &ndash;"
 
-#: includes/Settings.php:518 includes/Settings.php:636
+#: includes/Settings.php:523 includes/Settings.php:641
 msgctxt "Settings"
 msgid "Enabled"
 msgstr "فعال"
 
-#: includes/Settings.php:519 includes/Settings.php:635
+#: includes/Settings.php:524 includes/Settings.php:640
 msgctxt "Settings"
 msgid "Disabled"
 msgstr "غیرفعال"
 
-#: includes/Settings.php:638
+#: includes/Settings.php:643
 msgctxt "Settings"
 msgid "No options!"
 msgstr "بدون گزینه!"
 
-#: includes/Settings.php:639
+#: includes/Settings.php:644
 msgctxt "Settings"
 msgid "You do not have access to change this option."
 msgstr "شما دسترسی لازم برای تغییر این گزینه را ندارید."
 
-#: includes/Utilities.php:114
-msgctxt "Utilities: Post Title"
-msgid "(untitled)"
-msgstr "(بدون عنوان)"
-
-#: includes/Utilities.php:205
+#: includes/Utilities.php:147
 msgctxt "Helper: Title Attribute"
 msgid "No Count"
 msgstr "بدون شمارش"
 
-#: includes/Utilities.php:212
+#: includes/Utilities.php:154
 msgctxt "Helper: Title Attribute"
 msgid "No Order"
 msgstr ""
 
-#: includes/Utilities.php:257
+#: includes/Utilities.php:199
 msgctxt "Utilities: Join Items Helper"
 msgid "&rdquo;"
 msgstr "&laquo;"
 
-#: includes/Utilities.php:258
+#: includes/Utilities.php:200
 msgctxt "Utilities: Join Items Helper"
 msgid "&ldquo; and &rdquo;"
 msgstr "&raquo; و &laquo;"
 
-#: includes/Utilities.php:260
+#: includes/Utilities.php:202
 msgctxt "Utilities: Join Items Helper"
 msgid "&ldquo;, &rdquo;"
 msgstr "&raquo;، &laquo;"
 
-#: includes/Utilities.php:263
+#: includes/Utilities.php:205
 msgctxt "Utilities: Join Items Helper"
 msgid "&ldquo;"
 msgstr "&raquo;"
 
-#: includes/Utilities.php:449
+#: includes/Utilities.php:382
 msgctxt "Utilities: Title"
 msgid "SSL Enabled"
 msgstr "SSL فعال"
 
-#: includes/Utilities.php:453
+#: includes/Utilities.php:386
 msgctxt "Utilities: Title"
 msgid "SSL Disabled"
 msgstr "SSL غیرفعال"
@@ -1908,6 +1903,10 @@ msgstr "از هر برچسبی برای لفافه‌بندی استفاده ک�
 msgctxt "Blocks: Post Title"
 msgid "Link to Post"
 msgstr "پیوند به نوشته"
+
+#~ msgctxt "Utilities: Post Title"
+#~ msgid "(untitled)"
+#~ msgstr "(بدون عنوان)"
 
 #~ msgctxt "BuddyPress Me: Component Name"
 #~ msgid "gNetwork Me"

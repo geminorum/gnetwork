@@ -1,13 +1,13 @@
 msgid ""
 msgstr ""
-"Project-Id-Version: gNetwork 3.19.0\n"
+"Project-Id-Version: gNetwork 3.19.1\n"
 "Report-Msgid-Bugs-To: https://github.com/geminorum/gnetwork/issues\n"
 "Last-Translator: NULL\n"
 "Language-Team: NULL\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-07-30T15:40:35+00:00\n"
+"POT-Creation-Date: 2026-11-25T23:10:27+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: gnetwork-admin\n"
@@ -103,112 +103,112 @@ msgctxt "Gateway: WCTestGateway"
 msgid "Payment method description that the customer will see on your website."
 msgstr ""
 
-#: includes/Module.php:277
+#: includes/Module.php:275
 msgctxt "Module Core: Menu Name"
 msgid "Overview"
 msgstr ""
 
-#: includes/Module.php:292
+#: includes/Module.php:290
 msgctxt "Module Core: Menu Name"
 msgid "Console"
 msgstr ""
 
-#: includes/Module.php:815
+#: includes/Module.php:813
 msgctxt "Module Core: Settings"
 msgid "Miscellaneous"
 msgstr ""
 
-#: includes/Module.php:820
+#: includes/Module.php:818
 msgctxt "Module Core: Settings"
 msgid "Styling"
 msgstr ""
 
-#: includes/Module.php:825
+#: includes/Module.php:823
 msgctxt "Module Core: Settings"
 msgid "Administration"
 msgstr ""
 
-#: includes/Module.php:830
+#: includes/Module.php:828
 msgctxt "Module Core: Settings"
 msgid "Front-end"
 msgstr ""
 
-#: includes/Module.php:835
+#: includes/Module.php:833
 msgctxt "Module Core: Settings"
 msgid "Overrides"
 msgstr ""
 
-#: includes/Module.php:840
+#: includes/Module.php:838
 msgctxt "Module Core: Settings"
 msgid "Services"
 msgstr ""
 
-#: includes/Module.php:845
+#: includes/Module.php:843
 msgctxt "Module Core: Settings"
 msgid "Economics"
 msgstr ""
 
-#: includes/Module.php:850
+#: includes/Module.php:848
 msgctxt "Module Core: Settings"
 msgid "Redirects"
 msgstr ""
 
-#: includes/Module.php:855
+#: includes/Module.php:853
 msgctxt "Module Core: Settings"
 msgid "Login"
 msgstr ""
 
-#: includes/Module.php:860
+#: includes/Module.php:858
 msgctxt "Module Core: Settings"
 msgid "Sign-up"
 msgstr ""
 
-#: includes/Module.php:865
+#: includes/Module.php:863
 msgctxt "Module Core: Settings"
 msgid "Dashboard"
 msgstr ""
 
-#: includes/Module.php:870
+#: includes/Module.php:868
 msgctxt "Module Core: Settings"
 msgid "Admin-bar"
 msgstr ""
 
-#: includes/Module.php:902
+#: includes/Module.php:900
 msgctxt "Module Core"
 msgid "Debug"
 msgstr ""
 
-#: includes/Module.php:934
+#: includes/Module.php:932
 msgctxt "Module Core: Help Tab Title"
 msgid "Extra Shortcodes"
 msgstr ""
 
-#: includes/Module.php:935
+#: includes/Module.php:933
 msgctxt "Module Core: Help Tab Content"
 msgid "These are extra shortcodes provided by this module:"
 msgstr ""
 
-#: includes/Module.php:942
+#: includes/Module.php:940
 msgctxt "Module Core: Help Tab Title"
 msgid "Saved Options"
 msgstr ""
 
-#: includes/Module.php:1085
+#: includes/Module.php:1083
 msgctxt "Module Core"
 msgid "Please refresh the page to generate the data."
 msgstr ""
 
-#: includes/Module.php:1101
+#: includes/Module.php:1099
 msgctxt "Module Core: Title Action"
 msgid "Click to refresh the content"
 msgstr ""
 
-#: includes/Module.php:1102
+#: includes/Module.php:1100
 msgctxt "Module Core: Title Action"
 msgid "Refresh"
 msgstr ""
 
-#: includes/Module.php:1398
+#: includes/Module.php:1396
 msgctxt "Tablelist: Filter"
 msgid "Search"
 msgstr ""
@@ -310,47 +310,47 @@ msgctxt "Modules: Admin: Site Overview"
 msgid "Below you can find various information about current site and contents."
 msgstr ""
 
-#: includes/Modules/Admin.php:455
+#: includes/Modules/Admin.php:461
 msgctxt "Modules: Admin: Site Overview"
 msgid "Available Shortcodes"
 msgstr ""
 
-#: includes/Modules/Admin.php:464
+#: includes/Modules/Admin.php:470
 msgctxt "Modules: Admin: Site Overview"
 msgid "Comment Counts"
 msgstr ""
 
-#: includes/Modules/Admin.php:473
+#: includes/Modules/Admin.php:479
 msgctxt "Modules: Admin: Site Overview"
 msgid "Authors & Roles"
 msgstr ""
 
-#: includes/Modules/Admin.php:482
+#: includes/Modules/Admin.php:488
 msgctxt "Modules: Admin: Site Overview"
 msgid "Attachment Mime-Types"
 msgstr ""
 
-#: includes/Modules/Admin.php:491
+#: includes/Modules/Admin.php:497
 msgctxt "Modules: Admin: Site Overview"
 msgid "jQuery Versions"
 msgstr ""
 
-#: includes/Modules/Admin.php:540
+#: includes/Modules/Admin.php:546
 msgctxt "Modules: Admin: Localize Script"
 msgid "Collapse All"
 msgstr ""
 
-#: includes/Modules/Admin.php:541
+#: includes/Modules/Admin.php:547
 msgctxt "Modules: Admin: Localize Script"
 msgid "Expand All"
 msgstr ""
 
-#: includes/Modules/Admin.php:542
+#: includes/Modules/Admin.php:548
 msgctxt "Modules: Admin: Localize Script"
 msgid "Reset"
 msgstr ""
 
-#: includes/Modules/Admin.php:563
+#: includes/Modules/Admin.php:569
 msgctxt "Modules: Admin"
 msgid "CODE IS POETRY"
 msgstr ""
@@ -546,396 +546,396 @@ msgctxt "Modules: Blacklist: Settings"
 msgid "Your site is scheduled for regularly blacklist updates from the pre-configured remote source."
 msgstr ""
 
-#: includes/Modules/Blog.php:125
+#: includes/Modules/Blog.php:126
 msgctxt "Modules: Menu Name"
 msgid "General"
 msgstr ""
 
-#: includes/Modules/Blog.php:172
+#: includes/Modules/Blog.php:173
 msgctxt "Modules: Blog: Settings"
 msgid "SSL"
 msgstr ""
 
-#: includes/Modules/Blog.php:173
+#: includes/Modules/Blog.php:174
 msgctxt "Modules: Blog: Settings"
 msgid "Enables SSL tools to support the network sites."
 msgstr ""
 
-#: includes/Modules/Blog.php:181
+#: includes/Modules/Blog.php:182
 msgctxt "Modules: Blog: Settings"
 msgid "Admin Language"
 msgstr ""
 
-#: includes/Modules/Blog.php:182
+#: includes/Modules/Blog.php:183
 msgctxt "Modules: Blog: Settings"
 msgid "Despite of the site language, always display admin in this locale."
 msgstr ""
 
-#: includes/Modules/Blog.php:183
+#: includes/Modules/Blog.php:184
 msgctxt "Modules: Blog: Settings"
 msgid "Site Default"
 msgstr ""
 
-#: includes/Modules/Blog.php:190
+#: includes/Modules/Blog.php:191
 msgctxt "Modules: Blog: Settings"
 msgid "Admin Chosen"
 msgstr ""
 
-#: includes/Modules/Blog.php:191
+#: includes/Modules/Blog.php:192
 msgctxt "Modules: Blog: Settings"
 msgid "Chosen is a jQuery plugin that makes long, unwieldy select boxes much more user-friendly."
 msgstr ""
 
-#: includes/Modules/Blog.php:197
+#: includes/Modules/Blog.php:198
 msgctxt "Modules: Blog: Settings"
 msgid "Thrift Mode"
 msgstr ""
 
-#: includes/Modules/Blog.php:198
+#: includes/Modules/Blog.php:199
 msgctxt "Modules: Blog: Settings"
 msgid "Trying to make your host happy!"
 msgstr ""
 
-#: includes/Modules/Blog.php:203
+#: includes/Modules/Blog.php:204
 msgctxt "Modules: Blog: Settings"
 msgid "No Found-Rows"
 msgstr ""
 
-#: includes/Modules/Blog.php:204
+#: includes/Modules/Blog.php:205
 msgctxt "Modules: Blog: Settings"
 msgid "Avoids query count for paginations."
 msgstr ""
 
-#: includes/Modules/Blog.php:211
+#: includes/Modules/Blog.php:212
 msgctxt "Modules: Blog: Settings"
 msgid "Heartbeat Mode"
 msgstr ""
 
-#: includes/Modules/Blog.php:212
+#: includes/Modules/Blog.php:213
 msgctxt "Modules: Blog: Settings"
 msgid "Controls the Heartbeat API locations."
 msgstr ""
 
-#: includes/Modules/Blog.php:214
-#: includes/Modules/Blog.php:227
+#: includes/Modules/Blog.php:215
+#: includes/Modules/Blog.php:228
 msgctxt "Modules: Blog: Settings: Option"
 msgid "Use default"
 msgstr ""
 
-#: includes/Modules/Blog.php:215
+#: includes/Modules/Blog.php:216
 msgctxt "Modules: Blog: Settings: Option"
 msgid "Disable everywhere"
 msgstr ""
 
-#: includes/Modules/Blog.php:216
+#: includes/Modules/Blog.php:217
 msgctxt "Modules: Blog: Settings: Option"
 msgid "Disable on Dashboard page"
 msgstr ""
 
-#: includes/Modules/Blog.php:217
+#: includes/Modules/Blog.php:218
 msgctxt "Modules: Blog: Settings: Option"
 msgid "Allow only on Post Edit pages"
 msgstr ""
 
-#: includes/Modules/Blog.php:224
+#: includes/Modules/Blog.php:225
 msgctxt "Modules: Blog: Settings"
 msgid "Heartbeat Frequency"
 msgstr ""
 
-#: includes/Modules/Blog.php:225
+#: includes/Modules/Blog.php:226
 msgctxt "Modules: Blog: Settings"
 msgid "Overrides the Heartbeat API frequency."
 msgstr ""
 
-#: includes/Modules/Blog.php:228
+#: includes/Modules/Blog.php:229
 msgctxt "Modules: Blog: Settings: Option"
 msgid "15 seconds"
 msgstr ""
 
-#: includes/Modules/Blog.php:229
+#: includes/Modules/Blog.php:230
 msgctxt "Modules: Blog: Settings: Option"
 msgid "20 seconds"
 msgstr ""
 
-#: includes/Modules/Blog.php:230
+#: includes/Modules/Blog.php:231
 msgctxt "Modules: Blog: Settings: Option"
 msgid "25 seconds"
 msgstr ""
 
-#: includes/Modules/Blog.php:231
+#: includes/Modules/Blog.php:232
 msgctxt "Modules: Blog: Settings: Option"
 msgid "30 seconds"
 msgstr ""
 
-#: includes/Modules/Blog.php:232
+#: includes/Modules/Blog.php:233
 msgctxt "Modules: Blog: Settings: Option"
 msgid "35 seconds"
 msgstr ""
 
-#: includes/Modules/Blog.php:233
+#: includes/Modules/Blog.php:234
 msgctxt "Modules: Blog: Settings: Option"
 msgid "40 seconds"
 msgstr ""
 
-#: includes/Modules/Blog.php:234
+#: includes/Modules/Blog.php:235
 msgctxt "Modules: Blog: Settings: Option"
 msgid "45 seconds"
 msgstr ""
 
-#: includes/Modules/Blog.php:235
+#: includes/Modules/Blog.php:236
 msgctxt "Modules: Blog: Settings: Option"
 msgid "50 seconds"
 msgstr ""
 
-#: includes/Modules/Blog.php:236
+#: includes/Modules/Blog.php:237
 msgctxt "Modules: Blog: Settings: Option"
 msgid "60 seconds"
 msgstr ""
 
-#: includes/Modules/Blog.php:244
+#: includes/Modules/Blog.php:245
 msgctxt "Modules: Blog: Settings"
 msgid "Autosave Interval"
 msgstr ""
 
 #. translators: `%s`: constant placeholder
-#: includes/Modules/Blog.php:247
+#: includes/Modules/Blog.php:248
 #, php-format
 msgctxt "Modules: Blog: Settings"
 msgid "Time in seconds that WordPress will save the currently editing posts. default is %s seconds."
 msgstr ""
 
-#: includes/Modules/Blog.php:256
+#: includes/Modules/Blog.php:257
 msgctxt "Modules: Blog: Settings"
 msgid "XML-RPC"
 msgstr ""
 
-#: includes/Modules/Blog.php:257
+#: includes/Modules/Blog.php:258
 msgctxt "Modules: Blog: Settings"
 msgid "Whether XML-RPC services are enabled on this site."
 msgstr ""
 
-#: includes/Modules/Blog.php:262
+#: includes/Modules/Blog.php:263
 msgctxt "Modules: Blog: Settings"
 msgid "WLW"
 msgstr ""
 
-#: includes/Modules/Blog.php:263
+#: includes/Modules/Blog.php:264
 msgctxt "Modules: Blog: Settings"
 msgid "Whether Windows Live Writer manifest enabled on this site."
 msgstr ""
 
-#: includes/Modules/Blog.php:269
+#: includes/Modules/Blog.php:270
 msgctxt "Modules: Blog: Settings"
 msgid "Emojis"
 msgstr ""
 
-#: includes/Modules/Blog.php:270
+#: includes/Modules/Blog.php:271
 msgctxt "Modules: Blog: Settings"
 msgid "Removes the extra code bloat used to add support for Emoji's in older browsers."
 msgstr ""
 
-#: includes/Modules/Blog.php:278
+#: includes/Modules/Blog.php:279
 msgctxt "Modules: Blog: Settings"
 msgid "Privacy Tools"
 msgstr ""
 
-#: includes/Modules/Blog.php:279
+#: includes/Modules/Blog.php:280
 msgctxt "Modules: Blog: Settings"
 msgid "Disables core's privacy tools including tools for exporting\\/erasing personal data."
 msgstr ""
 
-#: includes/Modules/Blog.php:286
+#: includes/Modules/Blog.php:287
 msgctxt "Modules: Blog: Settings"
 msgid "Admin Pointers"
 msgstr ""
 
-#: includes/Modules/Blog.php:287
+#: includes/Modules/Blog.php:288
 msgctxt "Modules: Blog: Settings"
 msgid "Removes all admin pointer tooltips."
 msgstr ""
 
-#: includes/Modules/Blog.php:294
+#: includes/Modules/Blog.php:295
 msgctxt "Modules: Blog: Settings"
 msgid "Global Styles"
 msgstr ""
 
-#: includes/Modules/Blog.php:295
+#: includes/Modules/Blog.php:296
 msgctxt "Modules: Blog: Settings"
 msgid "Removes all global style additions."
 msgstr ""
 
-#: includes/Modules/Blog.php:303
+#: includes/Modules/Blog.php:304
 msgctxt "Modules: Blog: Settings"
 msgid "Copyright Information"
 msgstr ""
 
-#: includes/Modules/Blog.php:304
+#: includes/Modules/Blog.php:305
 msgctxt "Modules: Blog: Settings"
 msgid "Defines an HTML meta tag as copyright manifest page for this site."
 msgstr ""
 
-#: includes/Modules/Blog.php:313
+#: includes/Modules/Blog.php:314
 msgctxt "Modules: Blog: Settings"
 msgid "Content Width"
 msgstr ""
 
-#: includes/Modules/Blog.php:314
+#: includes/Modules/Blog.php:315
 msgctxt "Modules: Blog: Settings"
 msgid "Overrides content width of the active theme. Leave empty to disable."
 msgstr ""
 
 #. translators: `%s`: content width placeholder
-#: includes/Modules/Blog.php:317
+#: includes/Modules/Blog.php:318
 #, php-format
 msgctxt "Modules: Blog: Settings"
 msgid "Current is %s"
 msgstr ""
 
-#: includes/Modules/Blog.php:324
+#: includes/Modules/Blog.php:325
 msgctxt "Modules: Blog: Settings"
 msgid "Meta Revised"
 msgstr ""
 
-#: includes/Modules/Blog.php:325
+#: includes/Modules/Blog.php:326
 msgctxt "Modules: Blog: Settings"
 msgid "Defines an HTML meta tag for last modified time of each post."
 msgstr ""
 
-#: includes/Modules/Blog.php:330
+#: includes/Modules/Blog.php:331
 msgctxt "Modules: Blog: Settings"
 msgid "No Index Attachments"
 msgstr ""
 
-#: includes/Modules/Blog.php:331
+#: includes/Modules/Blog.php:332
 msgctxt "Modules: Blog: Settings"
 msgid "Defines No Index/No Follow HTML meta tags for attachment pages."
 msgstr ""
 
-#: includes/Modules/Blog.php:337
+#: includes/Modules/Blog.php:338
 msgctxt "Modules: Blog: Settings"
 msgid "Theme Color"
 msgstr ""
 
-#: includes/Modules/Blog.php:338
+#: includes/Modules/Blog.php:339
 msgctxt "Modules: Blog: Settings"
 msgid "Defines color of the mobile browser address bar. Set to override the network."
 msgstr ""
 
-#: includes/Modules/Blog.php:346
+#: includes/Modules/Blog.php:347
 msgctxt "Modules: Blog: Settings"
 msgid "From Email"
 msgstr ""
 
-#: includes/Modules/Blog.php:347
+#: includes/Modules/Blog.php:348
 msgctxt "Modules: Blog: Settings"
 msgid "This site email address that emails should be sent from. Set to override the network."
 msgstr ""
 
-#: includes/Modules/Blog.php:353
+#: includes/Modules/Blog.php:354
 msgctxt "Modules: Blog: Settings"
 msgid "From Name"
 msgstr ""
 
-#: includes/Modules/Blog.php:354
+#: includes/Modules/Blog.php:355
 msgctxt "Modules: Blog: Settings"
 msgid "This site email name that emails should be sent from. Set to override the network."
 msgstr ""
 
-#: includes/Modules/Blog.php:362
+#: includes/Modules/Blog.php:363
 msgctxt "Modules: Blog: Settings"
 msgid "GA Override"
 msgstr ""
 
-#: includes/Modules/Blog.php:363
+#: includes/Modules/Blog.php:364
 msgctxt "Modules: Blog: Settings"
 msgid "This site Google Analytics tracking account. Set to override the network."
 msgstr ""
 
-#: includes/Modules/Blog.php:371
+#: includes/Modules/Blog.php:372
 msgctxt "Modules: Blog: Settings"
 msgid "Redirect URL"
 msgstr ""
 
-#: includes/Modules/Blog.php:372
+#: includes/Modules/Blog.php:373
 msgctxt "Modules: Blog: Settings"
 msgid "Redirects the site to a custom URL. Leave empty to disable."
 msgstr ""
 
-#: includes/Modules/Blog.php:379
+#: includes/Modules/Blog.php:380
 msgctxt "Modules: Blog: Settings"
 msgid "Redirect Status Code"
 msgstr ""
 
-#: includes/Modules/Blog.php:380
+#: includes/Modules/Blog.php:381
 msgctxt "Modules: Blog: Settings"
 msgid "HTTP status header code for redirection of this site."
 msgstr ""
 
-#: includes/Modules/Blog.php:395
+#: includes/Modules/Blog.php:396
 msgctxt "Modules: Blog: Settings"
 msgid "Numeric Shortlinks"
 msgstr ""
 
-#: includes/Modules/Blog.php:396
+#: includes/Modules/Blog.php:397
 msgctxt "Modules: Blog: Settings"
 msgid "Adds support for numeric/alpha-numeric shortlinks."
 msgstr ""
 
-#: includes/Modules/Blog.php:402
+#: includes/Modules/Blog.php:403
 msgctxt "Modules: Blog: Settings"
 msgid "Shortlink Type"
 msgstr ""
 
 #. translators: `%s`: short-link type placeholder
-#: includes/Modules/Blog.php:407
+#: includes/Modules/Blog.php:408
 #, php-format
 msgctxt "Modules: Blog: Settings"
 msgid "Numeric (%s)"
 msgstr ""
 
 #. translators: `%s`: short-link type placeholder
-#: includes/Modules/Blog.php:412
+#: includes/Modules/Blog.php:413
 #, php-format
 msgctxt "Modules: Blog: Settings"
 msgid "Alpha-Numeric (%s)"
 msgstr ""
 
-#: includes/Modules/Blog.php:421
+#: includes/Modules/Blog.php:422
 msgctxt "Modules: Blog: Settings"
 msgid "Log-in to Admin"
 msgstr ""
 
-#: includes/Modules/Blog.php:422
+#: includes/Modules/Blog.php:423
 msgctxt "Modules: Blog: Settings"
 msgid "Selected and above will redirect after successful log-in to admin."
 msgstr ""
 
-#: includes/Modules/Blog.php:431
+#: includes/Modules/Blog.php:432
 msgctxt "Modules: Blog: Settings"
 msgid "Copyright Notice"
 msgstr ""
 
-#: includes/Modules/Blog.php:432
+#: includes/Modules/Blog.php:433
 msgctxt "Modules: Blog: Settings"
 msgid "Displays as copyright notice on the footer on the front-end. Set to override the network."
 msgstr ""
 
-#: includes/Modules/Blog.php:438
+#: includes/Modules/Blog.php:439
 msgctxt "Modules: Blog: Settings"
 msgid "Log-in After"
 msgstr ""
 
-#: includes/Modules/Blog.php:439
+#: includes/Modules/Blog.php:440
 msgctxt "Modules: Blog: Settings"
 msgid "Full URL to redirect after successful log-in. Leave empty to use the home. Set to override the network."
 msgstr ""
 
-#: includes/Modules/Blog.php:445
+#: includes/Modules/Blog.php:446
 msgctxt "Modules: Blog: Settings"
 msgid "Log-out After"
 msgstr ""
 
-#: includes/Modules/Blog.php:446
+#: includes/Modules/Blog.php:447
 msgctxt "Modules: Blog: Settings"
 msgid "Full URL to redirect after compelete log-out. Leave empty to use the home. Set to override the network."
 msgstr ""
@@ -1591,7 +1591,7 @@ msgstr ""
 
 #: includes/Modules/Cleanup.php:188
 msgctxt "Modules: Cleanup: Settings"
-msgid "Purge Orphaned Terms"
+msgid "Purge Orphaned Relations"
 msgstr ""
 
 #: includes/Modules/Cleanup.php:195
@@ -1787,191 +1787,191 @@ msgid "Displays captcha field after comment form on the frontend."
 msgstr ""
 
 #. translators: `%s`: comment count
-#: includes/Modules/Comments.php:364
+#: includes/Modules/Comments.php:365
 #, php-format
 msgctxt "Modules: Comments: Total Comments Item"
 msgid "Comments in moderation: %s"
 msgstr ""
 
 #. translators: `%s`: comment count
-#: includes/Modules/Comments.php:366
+#: includes/Modules/Comments.php:367
 #, php-format
 msgctxt "Modules: Comments: Total Comments Item"
 msgid "Comments approved: %s"
 msgstr ""
 
 #. translators: `%s`: comment count
-#: includes/Modules/Comments.php:368
+#: includes/Modules/Comments.php:369
 #, php-format
 msgctxt "Modules: Comments: Total Comments Item"
 msgid "Comments in Spam: %s"
 msgstr ""
 
 #. translators: `%s`: comment count
-#: includes/Modules/Comments.php:370
+#: includes/Modules/Comments.php:371
 #, php-format
 msgctxt "Modules: Comments: Total Comments Item"
 msgid "Comments in Trash: %s"
 msgstr ""
 
 #. translators: `%s`: comment count
-#: includes/Modules/Comments.php:372
+#: includes/Modules/Comments.php:373
 #, php-format
 msgctxt "Modules: Comments: Total Comments Item"
 msgid "Total Comments: %s"
 msgstr ""
 
-#: includes/Modules/Commerce.php:49
+#: includes/Modules/Commerce.php:48
 msgctxt "Modules: Menu Name"
 msgid "Commerce"
 msgstr ""
 
-#: includes/Modules/Commerce.php:50
+#: includes/Modules/Commerce.php:49
 msgctxt "Modules: Menu Name"
 msgid "Products"
 msgstr ""
 
-#: includes/Modules/Commerce.php:75
+#: includes/Modules/Commerce.php:74
 msgctxt "Modules: Commerce: Settings"
 msgid "Hide Out-of-Stock Prices"
 msgstr ""
 
-#: includes/Modules/Commerce.php:76
+#: includes/Modules/Commerce.php:75
 msgctxt "Modules: Commerce: Settings"
 msgid "Hides prices of products that are out of stock."
 msgstr ""
 
-#: includes/Modules/Commerce.php:80
+#: includes/Modules/Commerce.php:79
 msgctxt "Modules: Commerce: Settings"
 msgid "Hide Prices on Shop Loops"
 msgstr ""
 
-#: includes/Modules/Commerce.php:81
+#: includes/Modules/Commerce.php:80
 msgctxt "Modules: Commerce: Settings"
 msgid "Hides prices of products on shop pages loops."
 msgstr ""
 
-#: includes/Modules/Commerce.php:85
+#: includes/Modules/Commerce.php:84
 msgctxt "Modules: Commerce: Settings"
 msgid "Hide Result Count"
 msgstr ""
 
-#: includes/Modules/Commerce.php:86
+#: includes/Modules/Commerce.php:85
 msgctxt "Modules: Commerce: Settings"
 msgid "Hides the result count text on shop pages loops."
 msgstr ""
 
-#: includes/Modules/Commerce.php:90
+#: includes/Modules/Commerce.php:89
 msgctxt "Modules: Commerce: Settings"
 msgid "Hide Catalog Ordering"
 msgstr ""
 
-#: includes/Modules/Commerce.php:91
+#: includes/Modules/Commerce.php:90
 msgctxt "Modules: Commerce: Settings"
 msgid "Hides the product sorting options on shop pages loops."
 msgstr ""
 
-#: includes/Modules/Commerce.php:96
+#: includes/Modules/Commerce.php:95
 msgctxt "Modules: Commerce: Settings"
 msgid "In Stock Custom String"
 msgstr ""
 
-#: includes/Modules/Commerce.php:97
+#: includes/Modules/Commerce.php:96
 msgctxt "Modules: Commerce: Settings"
 msgid "Changes default `In stock` message for customers. Leave empty to use defaults."
 msgstr ""
 
-#: includes/Modules/Commerce.php:103
+#: includes/Modules/Commerce.php:102
 msgctxt "Modules: Commerce: Settings"
 msgid "Out-of-Stock Custom String"
 msgstr ""
 
-#: includes/Modules/Commerce.php:104
+#: includes/Modules/Commerce.php:103
 msgctxt "Modules: Commerce: Settings"
 msgid "Changes default `Out of stock` message for customers. Leave empty to use defaults."
 msgstr ""
 
-#: includes/Modules/Commerce.php:111
+#: includes/Modules/Commerce.php:110
 msgctxt "Modules: Commerce: Settings"
 msgid "Quantity &times; Price"
 msgstr ""
 
-#: includes/Modules/Commerce.php:112
+#: includes/Modules/Commerce.php:111
 msgctxt "Modules: Commerce: Settings"
 msgid "Calculates subtotal on quantity increment by customer."
 msgstr ""
 
-#: includes/Modules/Commerce.php:116
+#: includes/Modules/Commerce.php:115
 msgctxt "Modules: Commerce: Settings"
 msgid "Mobile Number Field"
 msgstr ""
 
-#: includes/Modules/Commerce.php:117
+#: includes/Modules/Commerce.php:116
 msgctxt "Modules: Commerce: Settings"
 msgid "Adds extra required field for mobile number after checkout form."
 msgstr ""
 
-#: includes/Modules/Commerce.php:125
+#: includes/Modules/Commerce.php:124
 msgctxt "Modules: Commerce: Settings"
 msgid "No Products Found"
 msgstr ""
 
-#: includes/Modules/Commerce.php:126
+#: includes/Modules/Commerce.php:125
 msgctxt "Modules: Commerce: Settings"
 msgid "Adds a message on no products found page."
 msgstr ""
 
-#: includes/Modules/Commerce.php:134
+#: includes/Modules/Commerce.php:133
 msgctxt "Modules: Commerce: Settings"
 msgid "Fields"
 msgstr ""
 
-#: includes/Modules/Commerce.php:144
+#: includes/Modules/Commerce.php:143
 msgctxt "Modules: Commerce"
 msgid "Recalculate Stocks"
 msgstr ""
 
-#: includes/Modules/Commerce.php:208
+#: includes/Modules/Commerce.php:207
 msgctxt "Modules: Commerce: Column Title"
 msgid "ID"
 msgstr ""
 
-#: includes/Modules/Commerce.php:210
+#: includes/Modules/Commerce.php:209
 msgctxt "Modules: Commerce: Column Title"
 msgid "Status"
 msgstr ""
 
-#: includes/Modules/Commerce.php:225
+#: includes/Modules/Commerce.php:224
 msgctxt "Modules: Commerce: Column Title"
 msgid "Stock"
 msgstr ""
 
-#: includes/Modules/Commerce.php:241
+#: includes/Modules/Commerce.php:240
 msgctxt "Modules: Commerce: Column Title"
 msgid "Title"
 msgstr ""
 
-#: includes/Modules/Commerce.php:249
+#: includes/Modules/Commerce.php:248
 msgctxt "Modules: Commerce"
 msgid "Overview of Woocommerce Products"
 msgstr ""
 
-#: includes/Modules/Commerce.php:250
+#: includes/Modules/Commerce.php:249
 msgctxt "Modules: Commerce"
 msgid "No Products!"
 msgstr ""
 
-#: includes/Modules/Commerce.php:524
+#: includes/Modules/Commerce.php:523
 msgctxt "Modules: Commerce"
 msgid "Mobile contact:"
 msgstr ""
 
-#: includes/Modules/Commerce.php:527
+#: includes/Modules/Commerce.php:526
 msgctxt "Modules: Commerce"
 msgid "The mobile number associated with this user."
 msgstr ""
 
-#: includes/Modules/Commerce.php:542
+#: includes/Modules/Commerce.php:541
 msgctxt "Modules: Commerce: Action Title"
 msgid "Mobile:"
 msgstr ""
@@ -2330,30 +2330,35 @@ msgctxt "Modules: Dashboard: Space Quota"
 msgid "%s Space Used"
 msgstr ""
 
-#: includes/Modules/DB.php:21
+#: includes/Modules/DB.php:15
 msgctxt "Modules: Menu Name"
 msgid "Database"
 msgstr ""
 
-#: includes/Modules/DB.php:29
-#: includes/Modules/DB.php:48
+#: includes/Modules/DB.php:23
+#: includes/Modules/DB.php:42
 msgctxt "Modules: DB: Column Title"
 msgid "Table"
 msgstr ""
 
-#: includes/Modules/DB.php:49
+#: includes/Modules/DB.php:43
 msgctxt "Modules: DB: Column Title"
 msgid "Index"
 msgstr ""
 
-#: includes/Modules/DB.php:51
+#: includes/Modules/DB.php:45
 msgctxt "Modules: DB: Column Title"
 msgid "Columns"
 msgstr ""
 
-#: includes/Modules/DB.php:53
+#: includes/Modules/DB.php:47
 msgctxt "Modules: DB"
 msgid "Overview of Table Indexes"
+msgstr ""
+
+#: includes/Modules/DB.php:62
+msgctxt "Modules: DB: Site Overview"
+msgid "Database Summaries"
 msgstr ""
 
 #: includes/Modules/Debug.php:81
@@ -2366,479 +2371,479 @@ msgctxt "Modules: Menu Name"
 msgid "System Report"
 msgstr ""
 
-#: includes/Modules/Debug.php:87
+#. translators: `%s`: log file size
+#: includes/Modules/Debug.php:113
+#, php-format
+msgctxt "Modules: Debug"
+msgid "%s in Error Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:114
+msgctxt "Modules: Debug"
+msgid "Check Error Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:115
 msgctxt "Modules: Menu Name"
 msgid "Error Logs"
 msgstr ""
 
-#: includes/Modules/Debug.php:90
-#: includes/Modules/Debug.php:93
-#: includes/Modules/Debug.php:96
+#. translators: `%s`: log file size
+#: includes/Modules/Debug.php:121
+#: includes/Modules/Debug.php:129
+#: includes/Modules/Debug.php:137
+#, php-format
+msgctxt "Modules: Debug"
+msgid "%s in System Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:122
+#: includes/Modules/Debug.php:130
+#: includes/Modules/Debug.php:138
+msgctxt "Modules: Debug"
+msgid "Check System Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:123
+#: includes/Modules/Debug.php:131
+#: includes/Modules/Debug.php:139
 msgctxt "Modules: Menu Name"
 msgid "System Logs"
 msgstr ""
 
-#: includes/Modules/Debug.php:99
+#. translators: `%s`: log file size
+#: includes/Modules/Debug.php:145
+#, php-format
+msgctxt "Modules: Debug"
+msgid "%s in Failed Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:146
+msgctxt "Modules: Debug"
+msgid "Check Failed Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:147
 msgctxt "Modules: Menu Name"
 msgid "Failed Logs"
 msgstr ""
 
-#: includes/Modules/Debug.php:102
+#. translators: `%s`: log file size
+#: includes/Modules/Debug.php:153
+#, php-format
+msgctxt "Modules: Debug"
+msgid "%s in Not-Found Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:154
+msgctxt "Modules: Debug"
+msgid "Check Not-Found Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:155
 msgctxt "Modules: Menu Name"
 msgid "Not-Found Logs"
 msgstr ""
 
-#: includes/Modules/Debug.php:105
+#. translators: `%s`: log file size
+#: includes/Modules/Debug.php:161
+#, php-format
+msgctxt "Modules: Debug"
+msgid "%s in Search Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:162
+msgctxt "Modules: Debug"
+msgid "Check Search Logs"
+msgstr ""
+
+#: includes/Modules/Debug.php:163
 msgctxt "Modules: Menu Name"
 msgid "Search Logs"
 msgstr ""
 
-#: includes/Modules/Debug.php:123
+#: includes/Modules/Debug.php:187
 msgctxt "Modules: Debug"
 msgid "Clear Logs"
 msgstr ""
 
-#: includes/Modules/Debug.php:124
+#: includes/Modules/Debug.php:188
 msgctxt "Modules: Debug"
 msgid "Download Logs"
 msgstr ""
 
-#: includes/Modules/Debug.php:216
+#: includes/Modules/Debug.php:245
 msgctxt "Modules: Debug: System Report"
 msgid "Below you can find various raw information about the current server and WordPress installation."
 msgstr ""
 
-#: includes/Modules/Debug.php:220
+#: includes/Modules/Debug.php:249
 msgctxt "Modules: Debug: System Report"
 msgid "Currents"
 msgstr ""
 
-#: includes/Modules/Debug.php:225
+#: includes/Modules/Debug.php:254
 msgctxt "Modules: Debug: System Report"
 msgid "SERVER"
 msgstr ""
 
-#: includes/Modules/Debug.php:229
+#: includes/Modules/Debug.php:258
 msgctxt "Modules: Debug: System Report"
 msgid "gPlugin"
 msgstr ""
 
-#: includes/Modules/Debug.php:233
+#: includes/Modules/Debug.php:262
 msgctxt "Modules: Debug: System Report"
 msgid "htaccess"
 msgstr ""
 
-#: includes/Modules/Debug.php:237
+#: includes/Modules/Debug.php:266
 msgctxt "Modules: Debug: System Report"
 msgid "WP-Config"
 msgstr ""
 
-#: includes/Modules/Debug.php:241
+#: includes/Modules/Debug.php:270
 msgctxt "Modules: Debug: System Report"
 msgid "Network Custom"
 msgstr ""
 
-#: includes/Modules/Debug.php:245
+#: includes/Modules/Debug.php:274
 msgctxt "Modules: Debug: System Report"
 msgid "BuddyPress Custom"
 msgstr ""
 
-#: includes/Modules/Debug.php:249
+#: includes/Modules/Debug.php:278
 msgctxt "Modules: Debug: System Report"
 msgid "PHP Info"
 msgstr ""
 
-#: includes/Modules/Debug.php:253
+#: includes/Modules/Debug.php:282
 msgctxt "Modules: Debug: System Report"
 msgid "PHP Functions"
 msgstr ""
 
-#: includes/Modules/Debug.php:265
+#: includes/Modules/Debug.php:294
 msgctxt "Modules: Debug"
 msgid "Website Remote Tests"
 msgstr ""
 
-#: includes/Modules/Debug.php:266
+#: includes/Modules/Debug.php:295
 msgctxt "Modules: Debug"
 msgid "There are no tests available!"
 msgstr ""
 
 #. translators: `%s`: logs count
-#: includes/Modules/Debug.php:282
+#: includes/Modules/Debug.php:311
 #, php-format
 msgctxt "Modules: Debug: Log Box"
 msgid "The Last %s Logs, in reverse order"
 msgstr ""
 
 #. translators: `%s`: file size
-#: includes/Modules/Debug.php:307
+#: includes/Modules/Debug.php:336
 #, php-format
 msgctxt "Modules: Debug: Log Box"
 msgid "File Size: %s"
 msgstr ""
 
-#: includes/Modules/Debug.php:317
+#: includes/Modules/Debug.php:346
 msgctxt "Modules: Debug: Log Box"
 msgid "There was a problem reading the logs."
 msgstr ""
 
-#: includes/Modules/Debug.php:340
+#: includes/Modules/Debug.php:369
 msgctxt "Modules: Debug"
 msgid "Environment"
 msgstr ""
 
-#: includes/Modules/Debug.php:349
+#: includes/Modules/Debug.php:378
 msgctxt "Modules: Debug: Version Strings"
 msgid "WordPress"
 msgstr ""
 
-#: includes/Modules/Debug.php:350
+#: includes/Modules/Debug.php:379
 msgctxt "Modules: Debug: Version Strings"
 msgid "WordPress DB revision"
 msgstr ""
 
-#: includes/Modules/Debug.php:351
+#: includes/Modules/Debug.php:380
 msgctxt "Modules: Debug: Version Strings"
 msgid "TinyMCE"
 msgstr ""
 
-#: includes/Modules/Debug.php:352
+#: includes/Modules/Debug.php:381
 msgctxt "Modules: Debug: Version Strings"
 msgid "Required PHP"
 msgstr ""
 
-#: includes/Modules/Debug.php:353
+#: includes/Modules/Debug.php:382
 msgctxt "Modules: Debug: Version Strings"
 msgid "Required MySQL"
 msgstr ""
 
-#: includes/Modules/Debug.php:357
+#: includes/Modules/Debug.php:386
 msgctxt "Modules: Debug"
 msgid "Core Versions"
 msgstr ""
 
-#: includes/Modules/Debug.php:378
+#: includes/Modules/Debug.php:407
 msgctxt "Modules: Debug"
 msgid "No Instance of gPlugin found."
 msgstr ""
 
-#: includes/Modules/Debug.php:403
+#: includes/Modules/Debug.php:432
 msgctxt "Modules: Debug"
 msgid "Can not find the config file!"
 msgstr ""
 
-#: includes/Modules/Debug.php:412
+#: includes/Modules/Debug.php:441
 msgctxt "Modules: Debug"
 msgid "No custom file found."
 msgstr ""
 
-#: includes/Modules/Debug.php:421
+#: includes/Modules/Debug.php:450
 msgctxt "Modules: Debug"
 msgid "No bp custom file found."
 msgstr ""
 
-#: includes/Modules/Debug.php:427
+#: includes/Modules/Debug.php:456
 msgctxt "Modules: Debug"
 msgid "Stats of the Cache"
 msgstr ""
 
-#: includes/Modules/Debug.php:481
+#: includes/Modules/Debug.php:510
 msgctxt "Modules: Debug"
 msgid "Initial Constants"
 msgstr ""
 
-#: includes/Modules/Debug.php:510
+#: includes/Modules/Debug.php:539
 msgctxt "Modules: Debug"
 msgid "Plugin Paths"
 msgstr ""
 
-#: includes/Modules/Debug.php:534
+#: includes/Modules/Debug.php:563
 msgctxt "Modules: Debug"
 msgid "Current Time"
 msgstr ""
 
-#: includes/Modules/Debug.php:559
+#: includes/Modules/Debug.php:588
 msgctxt "Modules: Debug"
 msgid "IPs"
 msgstr ""
 
-#: includes/Modules/Debug.php:591
+#: includes/Modules/Debug.php:633
 msgctxt "Modules: Debug"
 msgid "SSL"
 msgstr ""
 
-#: includes/Modules/Debug.php:596
+#: includes/Modules/Debug.php:638
 msgctxt "Modules: Debug"
 msgid "Cert Locations"
 msgstr ""
 
-#: includes/Modules/Debug.php:614
+#: includes/Modules/Debug.php:656
 msgctxt "Modules: Debug"
 msgid "Disk Space"
 msgstr ""
 
-#: includes/Modules/Debug.php:645
+#: includes/Modules/Debug.php:687
 msgctxt "Modules: Debug"
 msgid "File & Upload"
 msgstr ""
 
-#: includes/Modules/Debug.php:655
+#: includes/Modules/Debug.php:697
 msgctxt "Modules: Debug: Server Vars Group"
 msgid "Server"
 msgstr ""
 
-#: includes/Modules/Debug.php:657
+#: includes/Modules/Debug.php:699
 msgctxt "Modules: Debug: Server Vars"
 msgid "Software"
 msgstr ""
 
-#: includes/Modules/Debug.php:658
-#: includes/Modules/Debug.php:680
+#: includes/Modules/Debug.php:700
+#: includes/Modules/Debug.php:722
 msgctxt "Modules: Debug: Server Vars"
 msgid "Name"
 msgstr ""
 
-#: includes/Modules/Debug.php:659
+#: includes/Modules/Debug.php:701
 msgctxt "Modules: Debug: Server Vars"
 msgid "Admin"
 msgstr ""
 
-#: includes/Modules/Debug.php:660
+#: includes/Modules/Debug.php:702
 msgctxt "Modules: Debug: Server Vars"
 msgid "Protocol"
 msgstr ""
 
-#: includes/Modules/Debug.php:661
+#: includes/Modules/Debug.php:703
 msgctxt "Modules: Debug: Server Vars"
 msgid "Port"
 msgstr ""
 
-#: includes/Modules/Debug.php:662
+#: includes/Modules/Debug.php:704
 msgctxt "Modules: Debug: Server Vars"
 msgid "Signature"
 msgstr ""
 
-#: includes/Modules/Debug.php:663
+#: includes/Modules/Debug.php:705
 msgctxt "Modules: Debug: Server Vars"
 msgid "Address"
 msgstr ""
 
-#: includes/Modules/Debug.php:668
+#: includes/Modules/Debug.php:710
 msgctxt "Modules: Debug: Server Vars Group"
 msgid "Request"
 msgstr ""
 
-#: includes/Modules/Debug.php:670
+#: includes/Modules/Debug.php:712
 msgctxt "Modules: Debug: Server Vars"
 msgid "Time"
 msgstr ""
 
-#: includes/Modules/Debug.php:671
+#: includes/Modules/Debug.php:713
 msgctxt "Modules: Debug: Server Vars"
 msgid "Time (Float)"
 msgstr ""
 
-#: includes/Modules/Debug.php:672
+#: includes/Modules/Debug.php:714
 msgctxt "Modules: Debug: Server Vars"
 msgid "Method"
 msgstr ""
 
-#: includes/Modules/Debug.php:673
-#: includes/Modules/Debug.php:683
+#: includes/Modules/Debug.php:715
+#: includes/Modules/Debug.php:725
 msgctxt "Modules: Debug: Server Vars"
 msgid "URI"
 msgstr ""
 
-#: includes/Modules/Debug.php:678
+#: includes/Modules/Debug.php:720
 msgctxt "Modules: Debug: Server Vars Group"
 msgid "Script"
 msgstr ""
 
-#: includes/Modules/Debug.php:681
+#: includes/Modules/Debug.php:723
 msgctxt "Modules: Debug: Server Vars"
 msgid "Filename"
 msgstr ""
 
-#: includes/Modules/Debug.php:682
+#: includes/Modules/Debug.php:724
 msgctxt "Modules: Debug: Server Vars"
 msgid "URL"
 msgstr ""
 
 #. translators: `%s`: function placeholder
-#: includes/Modules/Debug.php:741
+#: includes/Modules/Debug.php:783
 #, php-format
 msgctxt "Modules: Debug"
 msgid "%s has been disabled."
 msgstr ""
 
-#: includes/Modules/Debug.php:765
+#: includes/Modules/Debug.php:807
 msgctxt "Modules: Debug"
 msgid "System Versions"
 msgstr ""
 
 #. translators: `%s`: server info
-#: includes/Modules/Debug.php:770
-#: includes/Modules/Debug.php:777
+#: includes/Modules/Debug.php:812
+#: includes/Modules/Debug.php:819
 #, php-format
 msgctxt "Modules: Debug"
 msgid "Server: %s"
 msgstr ""
 
 #. translators: `%s`: database version
-#: includes/Modules/Debug.php:783
+#: includes/Modules/Debug.php:825
 #, php-format
 msgctxt "Modules: Debug"
 msgid "Database: %s"
 msgstr ""
 
 #. translators: `%s`: PHP version
-#: includes/Modules/Debug.php:789
+#: includes/Modules/Debug.php:831
 #, php-format
 msgctxt "Modules: Debug"
 msgid "PHP: %s"
 msgstr ""
 
-#: includes/Modules/Debug.php:795
+#: includes/Modules/Debug.php:837
 msgctxt "Modules: Debug"
 msgid "Loaded PHP Extensions"
 msgstr ""
 
-#: includes/Modules/Debug.php:800
+#: includes/Modules/Debug.php:842
 msgctxt "Modules: Debug"
 msgid "Missing PHP Extensions"
 msgstr ""
 
-#: includes/Modules/Debug.php:804
+#: includes/Modules/Debug.php:846
 msgctxt "Modules: Debug"
 msgid "Image Tools"
 msgstr ""
 
-#: includes/Modules/Debug.php:815
+#: includes/Modules/Debug.php:857
 msgctxt "Modules: Debug"
 msgid "Extra"
 msgstr ""
 
 #. translators: `%s`: function placeholder
-#: includes/Modules/Debug.php:841
+#: includes/Modules/Debug.php:883
 #, php-format
 msgctxt "Modules: Debug"
 msgid "%s available!"
 msgstr ""
 
 #. translators: `%s`: function placeholder
-#: includes/Modules/Debug.php:848
+#: includes/Modules/Debug.php:890
 #, php-format
 msgctxt "Modules: Debug"
 msgid "%s not available!"
 msgstr ""
 
-#: includes/Modules/Debug.php:979
-#: includes/Modules/Debug.php:997
+#: includes/Modules/Debug.php:1021
+#: includes/Modules/Debug.php:1039
 msgctxt "Modules: Debug"
 msgid "Your site is set to store errors but there are errors on checking the logs"
 msgstr ""
 
-#: includes/Modules/Debug.php:981
+#: includes/Modules/Debug.php:1023
 msgctxt "Modules: Debug"
 msgid "Additional tests shows that the log files are not accessible but with errors."
 msgstr ""
 
-#: includes/Modules/Debug.php:988
+#: includes/Modules/Debug.php:1030
 msgctxt "Modules: Debug"
 msgid "Your site is set to store errors but not accessible to site visitors"
 msgstr ""
 
-#: includes/Modules/Debug.php:990
+#: includes/Modules/Debug.php:1032
 msgctxt "Modules: Debug"
 msgid "Additional tests shows that the log files are not accessible to site visitors."
 msgstr ""
 
-#: includes/Modules/Debug.php:999
+#: includes/Modules/Debug.php:1041
 msgctxt "Modules: Debug"
 msgid "Additional tests shows that the log files are not accessible but redirecting!"
 msgstr ""
 
 #. translators: `%s`: log file size
-#: includes/Modules/Debug.php:1033
-#, php-format
-msgctxt "Modules: Debug"
-msgid "%s in Error Logs"
-msgstr ""
-
-#. translators: `%s`: log file size
-#: includes/Modules/Debug.php:1038
-#: includes/Modules/Debug.php:1043
-#: includes/Modules/Debug.php:1048
-#, php-format
-msgctxt "Modules: Debug"
-msgid "%s in System Logs"
-msgstr ""
-
-#. translators: `%s`: log file size
-#: includes/Modules/Debug.php:1053
-#, php-format
-msgctxt "Modules: Debug"
-msgid "%s in Failed Logs"
-msgstr ""
-
-#. translators: `%s`: log file size
-#: includes/Modules/Debug.php:1058
-#, php-format
-msgctxt "Modules: Debug"
-msgid "%s in Not-Found Logs"
-msgstr ""
-
-#. translators: `%s`: log file size
-#: includes/Modules/Debug.php:1063
-#, php-format
-msgctxt "Modules: Debug"
-msgid "%s in Search Logs"
-msgstr ""
-
-#. translators: `%s`: log file size
-#: includes/Modules/Debug.php:1071
+#: includes/Modules/Debug.php:1076
 #, php-format
 msgctxt "Modules: Debug"
 msgid "%s in WooCommerce Logs"
 msgstr ""
 
 #. translators: %1$s: quota percent, %2$s: full quota
-#: includes/Modules/Debug.php:1096
+#: includes/Modules/Debug.php:1102
 #, php-format
 msgctxt "Modules: Debug"
 msgid "%1$s of %2$s"
 msgstr ""
 
-#: includes/Modules/Debug.php:1122
-msgctxt "Modules: Debug"
-msgid "Extras"
-msgstr ""
-
 #: includes/Modules/Debug.php:1128
 msgctxt "Modules: Debug"
-msgid "Check Error Logs"
-msgstr ""
-
-#: includes/Modules/Debug.php:1134
-#: includes/Modules/Debug.php:1140
-#: includes/Modules/Debug.php:1146
-msgctxt "Modules: Debug"
-msgid "Check System Logs"
-msgstr ""
-
-#: includes/Modules/Debug.php:1152
-msgctxt "Modules: Debug"
-msgid "Check Failed Logs"
-msgstr ""
-
-#: includes/Modules/Debug.php:1158
-msgctxt "Modules: Debug"
-msgid "Check Not-Found Logs"
-msgstr ""
-
-#: includes/Modules/Debug.php:1164
-msgctxt "Modules: Debug"
-msgid "Check Search Logs"
+msgid "Extras"
 msgstr ""
 
 #: includes/Modules/Embed.php:50
@@ -3013,7 +3018,7 @@ msgctxt "Modules: Embed: Settings"
 msgid "There is no height setting because the height will adjust automatically based on the width. Instagram only allow a minimum width of %s pixels. Using a lower value will break the embed."
 msgstr ""
 
-#: includes/Modules/Embed.php:347
+#: includes/Modules/Embed.php:390
 msgctxt "Modules: Embed: Item With No Title"
 msgid "Untitled"
 msgstr ""
@@ -3028,32 +3033,42 @@ msgctxt "Modules: Extend"
 msgid "Site"
 msgstr ""
 
-#: includes/Modules/Extend.php:75
+#: includes/Modules/Extend.php:81
+msgctxt "Modules: Extend: Row Action"
+msgid "Dashboard"
+msgstr ""
+
+#: includes/Modules/Extend.php:87
+msgctxt "Modules: Extend: Row Action"
+msgid "Visit"
+msgstr ""
+
+#: includes/Modules/Extend.php:92
 msgctxt "Modules: Extend"
 msgid "Theme"
 msgstr ""
 
-#: includes/Modules/Extend.php:76
+#: includes/Modules/Extend.php:93
 msgctxt "Modules: Extend"
 msgid "Template"
 msgstr ""
 
-#: includes/Modules/Extend.php:79
+#: includes/Modules/Extend.php:96
 msgctxt "Modules: Extend"
 msgid "Plugins"
 msgstr ""
 
-#: includes/Modules/Extend.php:94
+#: includes/Modules/Extend.php:111
 msgctxt "Modules: Extend"
 msgid "Editorial"
 msgstr ""
 
-#: includes/Modules/Extend.php:104
+#: includes/Modules/Extend.php:121
 msgctxt "Modules: Extend"
 msgid "Overview of Current Active Theme and Plugins"
 msgstr ""
 
-#: includes/Modules/Extend.php:105
+#: includes/Modules/Extend.php:122
 msgctxt "Modules: Extend"
 msgid "No site found!"
 msgstr ""
@@ -3757,93 +3772,93 @@ msgid "Delete All"
 msgstr ""
 
 #. translators: `%s`: site name
-#: includes/Modules/Mail.php:535
+#: includes/Modules/Mail.php:539
 #, php-format
 msgctxt "Modules: Mail"
 msgid "[%s] Test Mail"
 msgstr ""
 
-#: includes/Modules/Mail.php:536
+#: includes/Modules/Mail.php:540
 msgctxt "Modules: Mail"
 msgid "This is a test email generated by the gNetwork Mail plugin."
 msgstr ""
 
-#: includes/Modules/Mail.php:540
+#: includes/Modules/Mail.php:544
 msgctxt "Modules: Mail"
 msgid "To"
 msgstr ""
 
-#: includes/Modules/Mail.php:545
+#: includes/Modules/Mail.php:549
 msgctxt "Modules: Mail"
 msgid "Subject"
 msgstr ""
 
-#: includes/Modules/Mail.php:549
+#: includes/Modules/Mail.php:553
 msgctxt "Modules: Mail"
 msgid "Message"
 msgstr ""
 
-#: includes/Modules/Mail.php:581
+#: includes/Modules/Mail.php:585
 msgctxt "Modules: Mail"
 msgid "Test message sent."
 msgstr ""
 
-#: includes/Modules/Mail.php:583
+#: includes/Modules/Mail.php:587
 msgctxt "Modules: Mail"
 msgid "The result was:"
 msgstr ""
 
-#: includes/Modules/Mail.php:588
+#: includes/Modules/Mail.php:592
 msgctxt "Modules: Mail"
 msgid "The SMTP debugging output:"
 msgstr ""
 
-#: includes/Modules/Mail.php:593
+#: includes/Modules/Mail.php:597
 msgctxt "Modules: Mail"
 msgid "The full phpmailer object properties:"
 msgstr ""
 
-#: includes/Modules/Mail.php:616
+#: includes/Modules/Mail.php:620
 msgctxt "Modules: Mail: Email Logs Table Column"
 msgid "Whom, When"
 msgstr ""
 
-#: includes/Modules/Mail.php:646
+#: includes/Modules/Mail.php:650
 msgctxt "Modules: Mail: Email Logs Table"
 msgid "User"
 msgstr ""
 
-#: includes/Modules/Mail.php:650
+#: includes/Modules/Mail.php:654
 msgctxt "Modules: Mail: Email Logs Table"
 msgid "Site"
 msgstr ""
 
-#: includes/Modules/Mail.php:656
+#: includes/Modules/Mail.php:660
 msgctxt "Modules: Mail: Email Logs Table"
 msgid "SMTP"
 msgstr ""
 
-#: includes/Modules/Mail.php:690
+#: includes/Modules/Mail.php:694
 msgctxt "Modules: Mail: Row Action"
 msgid "Download"
 msgstr ""
 
-#: includes/Modules/Mail.php:695
+#: includes/Modules/Mail.php:699
 msgctxt "Modules: Mail: Row Action"
 msgid "Delete"
 msgstr ""
 
-#: includes/Modules/Mail.php:701
+#: includes/Modules/Mail.php:705
 msgctxt "Modules: Mail: Email Logs Table Column"
 msgid "What"
 msgstr ""
 
-#: includes/Modules/Mail.php:708
+#: includes/Modules/Mail.php:712
 msgctxt "Modules: Mail: Email Logs Table Prefix"
 msgid "Subject"
 msgstr ""
 
-#: includes/Modules/Mail.php:733
+#: includes/Modules/Mail.php:737
 msgctxt "Modules: Mail"
 msgid "Overview of Email Logs"
 msgstr ""
@@ -3884,7 +3899,7 @@ msgid "Displays as admin notice while site is on maintenance mode."
 msgstr ""
 
 #: includes/Modules/Maintenance.php:73
-#: includes/Modules/Maintenance.php:213
+#: includes/Modules/Maintenance.php:214
 msgctxt "Modules: Maintenance"
 msgid "The Maintenance Mode is active."
 msgstr ""
@@ -3925,30 +3940,30 @@ msgid "Defines HTTP status header retry after."
 msgstr ""
 
 #. translators: `%s`: `maintenance.php` placeholder
-#: includes/Modules/Maintenance.php:112
+#: includes/Modules/Maintenance.php:113
 #, php-format
 msgctxt "Modules: Maintenance"
 msgid "Store as %s"
 msgstr ""
 
-#: includes/Modules/Maintenance.php:115
+#: includes/Modules/Maintenance.php:116
 msgctxt "Modules: Maintenance"
 msgid "Tries to store available layout as WordPress core maintenance template."
 msgstr ""
 
 #. translators: `%s`: maintenance page path
-#: includes/Modules/Maintenance.php:125
+#: includes/Modules/Maintenance.php:126
 #, php-format
 msgctxt "Modules: Maintenance: Settings"
 msgid "Current Layout: %s"
 msgstr ""
 
-#: includes/Modules/Maintenance.php:135
+#: includes/Modules/Maintenance.php:136
 msgctxt "Modules: Maintenance: Settings"
 msgid "There are no layouts available. We will use an internal instead."
 msgstr ""
 
-#: includes/Modules/Maintenance.php:215
+#: includes/Modules/Maintenance.php:216
 msgctxt "Modules: Maintenance"
 msgid "In Maintenance!"
 msgstr ""
@@ -3998,154 +4013,154 @@ msgctxt "Modules: Media"
 msgid "No additional image size registered."
 msgstr ""
 
-#: includes/Modules/Media.php:282
+#: includes/Modules/Media.php:283
 msgctxt "Modules: Media: Column Title"
 msgid "ID"
 msgstr ""
 
-#: includes/Modules/Media.php:285
+#: includes/Modules/Media.php:286
 msgctxt "Modules: Media: Column Title"
 msgid "Date"
 msgstr ""
 
-#: includes/Modules/Media.php:292
+#: includes/Modules/Media.php:293
 msgctxt "Modules: Media: Column Title"
 msgid "Type"
 msgstr ""
 
-#: includes/Modules/Media.php:302
+#: includes/Modules/Media.php:303
 msgctxt "Modules: Media: Column Title"
 msgid "Title"
 msgstr ""
 
-#: includes/Modules/Media.php:328
+#: includes/Modules/Media.php:329
 msgctxt "Modules: Media: Row Action"
 msgid "Edit"
 msgstr ""
 
-#: includes/Modules/Media.php:334
+#: includes/Modules/Media.php:335
 msgctxt "Modules: Media: Row Action"
 msgid "View"
 msgstr ""
 
-#: includes/Modules/Media.php:339
-#: includes/Modules/Media.php:943
+#: includes/Modules/Media.php:340
+#: includes/Modules/Media.php:920
 msgctxt "Modules: Media: Row Action"
 msgid "Cleaning &hellip;"
 msgstr ""
 
-#: includes/Modules/Media.php:340
-#: includes/Modules/Media.php:945
+#: includes/Modules/Media.php:341
+#: includes/Modules/Media.php:922
 msgctxt "Modules: Media: Row Action"
 msgid "Clean"
 msgstr ""
 
-#: includes/Modules/Media.php:345
+#: includes/Modules/Media.php:346
 msgctxt "Modules: Media: Row Action"
 msgid "Syncing &hellip;"
 msgstr ""
 
-#: includes/Modules/Media.php:346
+#: includes/Modules/Media.php:347
 msgctxt "Modules: Media: Row Action"
 msgid "Sync"
 msgstr ""
 
-#: includes/Modules/Media.php:351
+#: includes/Modules/Media.php:352
 msgctxt "Modules: Media: Row Action"
 msgid "Caching &hellip;"
 msgstr ""
 
-#: includes/Modules/Media.php:352
+#: includes/Modules/Media.php:353
 msgctxt "Modules: Media: Row Action"
 msgid "Cache"
 msgstr ""
 
-#: includes/Modules/Media.php:357
+#: includes/Modules/Media.php:358
 msgctxt "Modules: Media: Row Action"
 msgid "Correcting SSL &hellip;"
 msgstr ""
 
-#: includes/Modules/Media.php:358
+#: includes/Modules/Media.php:359
 msgctxt "Modules: Media: Row Action"
 msgid "Correct SSL"
 msgstr ""
 
-#: includes/Modules/Media.php:364
+#: includes/Modules/Media.php:365
 msgctxt "Modules: Media: Column Title"
 msgid "Attached Media"
 msgstr ""
 
-#: includes/Modules/Media.php:377
+#: includes/Modules/Media.php:382
 msgctxt "Modules: Media: Title Attr"
 msgid "Original Size"
 msgstr ""
 
-#: includes/Modules/Media.php:378
+#: includes/Modules/Media.php:383
 msgctxt "Modules: Media: Title Attr"
 msgid "Number of Sizes"
 msgstr ""
 
-#: includes/Modules/Media.php:427
+#: includes/Modules/Media.php:432
 msgctxt "Modules: Media: Column Title"
 msgid "In Content"
 msgstr ""
 
-#: includes/Modules/Media.php:438
+#: includes/Modules/Media.php:443
 msgctxt "Modules: Media: Title Attr"
 msgid "External Resource"
 msgstr ""
 
-#: includes/Modules/Media.php:439
+#: includes/Modules/Media.php:444
 msgctxt "Modules: Media: External Resource"
 msgid "Ex"
 msgstr ""
 
-#: includes/Modules/Media.php:465
+#: includes/Modules/Media.php:470
 msgctxt "Modules: Media"
 msgid "Overview of Posts with Attachments"
 msgstr ""
 
-#: includes/Modules/Media.php:466
+#: includes/Modules/Media.php:471
 msgctxt "Modules: Media"
 msgid "No Posts!"
 msgstr ""
 
-#: includes/Modules/Media.php:906
+#: includes/Modules/Media.php:882
 msgctxt "Modules: Media: Bulk Action"
 msgid "Clean Attachments"
 msgstr ""
 
-#: includes/Modules/Media.php:968
+#: includes/Modules/Media.php:945
 msgctxt "Modules: Media: Row Action"
 msgid "Cleaned"
 msgstr ""
 
-#: includes/Modules/Media.php:984
+#: includes/Modules/Media.php:961
 msgctxt "Modules: Media: Row Action"
 msgid "Already Cleaned!"
 msgstr ""
 
-#: includes/Modules/Media.php:986
+#: includes/Modules/Media.php:963
 msgctxt "Modules: Media: Row Action"
 msgid "Cleaned!"
 msgstr ""
 
-#: includes/Modules/Media.php:1002
+#: includes/Modules/Media.php:979
 msgctxt "Modules: Media: Row Action"
 msgid "Already Synced!"
 msgstr ""
 
-#: includes/Modules/Media.php:1004
+#: includes/Modules/Media.php:981
 msgctxt "Modules: Media: Row Action"
 msgid "Synced!"
 msgstr ""
 
-#: includes/Modules/Media.php:1017
+#: includes/Modules/Media.php:994
 msgctxt "Modules: Media: Row Action"
 msgid "Cached"
 msgstr ""
 
-#: includes/Modules/Media.php:1030
+#: includes/Modules/Media.php:1007
 msgctxt "Modules: Media: Row Action"
 msgid "SSL Corrected"
 msgstr ""
@@ -4165,70 +4180,70 @@ msgctxt "Modules: Mimes: Settings"
 msgid "Selected and above can access the mime tools."
 msgstr ""
 
-#: includes/Modules/Mimes.php:97
-#: includes/Modules/Mimes.php:143
+#: includes/Modules/Mimes.php:100
+#: includes/Modules/Mimes.php:146
 msgctxt "Modules: Mimes: Row Action"
 msgid "View Image URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:106
-#: includes/Modules/Mimes.php:149
+#: includes/Modules/Mimes.php:109
+#: includes/Modules/Mimes.php:152
 msgctxt "Modules: Mimes: Row Action"
 msgid "View Video URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:112
+#: includes/Modules/Mimes.php:115
 msgctxt "Modules: Mimes: Row Action"
 msgid "View Data File URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:118
+#: includes/Modules/Mimes.php:121
 msgctxt "Modules: Mimes: Row Action"
 msgid "View Spreadsheet URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:126
+#: includes/Modules/Mimes.php:129
 msgctxt "Modules: Mimes: Row Action"
 msgid "View Document URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:131
+#: includes/Modules/Mimes.php:134
 msgctxt "Modules: Mimes: Row Action"
 msgid "View HTML file URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:136
+#: includes/Modules/Mimes.php:139
 msgctxt "Modules: Mimes: Row Action"
 msgid "View Item URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:146
+#: includes/Modules/Mimes.php:149
 msgctxt "Modules: Mimes: Row Action"
 msgid "View Audio URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:152
+#: includes/Modules/Mimes.php:155
 msgctxt "Modules: Mimes: Row Action"
 msgid "View Application URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:155
+#: includes/Modules/Mimes.php:158
 msgctxt "Modules: Mimes: Row Action"
 msgid "View Text URL"
 msgstr ""
 
-#: includes/Modules/Mimes.php:176
+#: includes/Modules/Mimes.php:179
 msgctxt "Modules: Mimes: Post Mime Type"
 msgid "Text"
 msgstr ""
 
-#: includes/Modules/Mimes.php:177
+#: includes/Modules/Mimes.php:180
 msgctxt "Modules: Mimes: Post Mime Type"
 msgid "Manage Texts"
 msgstr ""
 
 #. translators: `%s`: media texts count
-#: includes/Modules/Mimes.php:179
+#: includes/Modules/Mimes.php:182
 #, php-format
 msgctxt "Modules: Mimes: Post Mime Type"
 msgid "Text <span class=\"count\">(%s)</span>"
@@ -4236,18 +4251,18 @@ msgid_plural "Texts <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Modules/Mimes.php:182
+#: includes/Modules/Mimes.php:185
 msgctxt "Modules: Mimes: Post Mime Type"
 msgid "Application"
 msgstr ""
 
-#: includes/Modules/Mimes.php:183
+#: includes/Modules/Mimes.php:186
 msgctxt "Modules: Mimes: Post Mime Type"
 msgid "Manage Applications"
 msgstr ""
 
 #. translators: `%s`: media applications count
-#: includes/Modules/Mimes.php:185
+#: includes/Modules/Mimes.php:188
 #, php-format
 msgctxt "Modules: Mimes: Post Mime Type"
 msgid "Application <span class=\"count\">(%s)</span>"
@@ -4555,144 +4570,144 @@ msgid "Notice"
 msgstr ""
 
 #: includes/Modules/Notice.php:48
-#: includes/Modules/Notify.php:89
+#: includes/Modules/Notify.php:93
 msgctxt "Modules: Notify: Settings"
 msgid "New User Email"
 msgstr ""
 
 #: includes/Modules/Notice.php:49
-#: includes/Modules/Notify.php:90
+#: includes/Modules/Notify.php:94
 msgctxt "Modules: Notify: Settings"
 msgid "Notifies the blog admin of a newly-registered user."
 msgstr ""
 
 #: includes/Modules/Notice.php:54
-#: includes/Modules/Notify.php:95
+#: includes/Modules/Notify.php:99
 msgctxt "Modules: Notify: Settings"
 msgid "Password Reset Email"
 msgstr ""
 
 #: includes/Modules/Notice.php:55
-#: includes/Modules/Notify.php:96
+#: includes/Modules/Notify.php:100
 msgctxt "Modules: Notify: Settings"
 msgid "Notifies the blog admin of a user changed password."
 msgstr ""
 
 #: includes/Modules/Notice.php:60
-#: includes/Modules/Notify.php:101
+#: includes/Modules/Notify.php:105
 msgctxt "Modules: Notify: Settings"
 msgid "User Password Changes"
 msgstr ""
 
 #: includes/Modules/Notice.php:61
-#: includes/Modules/Notify.php:102
+#: includes/Modules/Notify.php:106
 msgctxt "Modules: Notify: Settings"
 msgid "Notifies the user of his password changed."
 msgstr ""
 
 #: includes/Modules/Notice.php:66
-#: includes/Modules/Notify.php:107
+#: includes/Modules/Notify.php:111
 msgctxt "Modules: Notify: Settings"
 msgid "User Email Changes"
 msgstr ""
 
 #: includes/Modules/Notice.php:67
-#: includes/Modules/Notify.php:108
+#: includes/Modules/Notify.php:112
 msgctxt "Modules: Notify: Settings"
 msgid "Notifies the user of his email address changed."
 msgstr ""
 
 #: includes/Modules/Notice.php:72
-#: includes/Modules/Notify.php:113
+#: includes/Modules/Notify.php:117
 msgctxt "Modules: Notify: Settings"
 msgid "Admin Email Changes"
 msgstr ""
 
 #: includes/Modules/Notice.php:73
-#: includes/Modules/Notify.php:114
+#: includes/Modules/Notify.php:118
 msgctxt "Modules: Notify: Settings"
 msgid "Notifies the old site admin of the site admin email address changed."
 msgstr ""
 
 #: includes/Modules/Notice.php:84
-#: includes/Modules/Notify.php:135
+#: includes/Modules/Notify.php:139
 msgctxt "Modules: Notify: Settings"
 msgid "New User Email Subject"
 msgstr ""
 
 #: includes/Modules/Notice.php:85
-#: includes/Modules/Notify.php:136
+#: includes/Modules/Notify.php:140
 msgctxt "Modules: Notify: Settings"
 msgid "Subject of the notification email of new user signup. Leave empty to use defaults."
 msgstr ""
 
 #: includes/Modules/Notice.php:92
-#: includes/Modules/Notify.php:143
+#: includes/Modules/Notify.php:147
 msgctxt "Modules: Notify: Settings"
 msgid "New User Email Message"
 msgstr ""
 
 #: includes/Modules/Notice.php:93
-#: includes/Modules/Notify.php:144
+#: includes/Modules/Notify.php:148
 msgctxt "Modules: Notify: Settings"
 msgid "Message content of the notification email for new user sign-up. Leave empty to use defaults."
 msgstr ""
 
 #: includes/Modules/Notice.php:101
-#: includes/Modules/Notify.php:152
+#: includes/Modules/Notify.php:156
 msgctxt "Modules: Notify: Settings"
 msgid "New Blog Email Subject"
 msgstr ""
 
 #: includes/Modules/Notice.php:102
-#: includes/Modules/Notify.php:153
+#: includes/Modules/Notify.php:157
 msgctxt "Modules: Notify: Settings"
 msgid "Subject of the new blog notification email. Leave empty to use defaults."
 msgstr ""
 
 #: includes/Modules/Notice.php:109
-#: includes/Modules/Notify.php:160
+#: includes/Modules/Notify.php:164
 msgctxt "Modules: Notify: Settings"
 msgid "New Blog Email Message"
 msgstr ""
 
 #: includes/Modules/Notice.php:110
-#: includes/Modules/Notify.php:161
+#: includes/Modules/Notify.php:165
 msgctxt "Modules: Notify: Settings"
 msgid "Message content of the new blog notification email. Leave empty to use defaults."
 msgstr ""
 
-#: includes/Modules/Notify.php:63
+#: includes/Modules/Notify.php:67
 msgctxt "Modules: Menu Name"
 msgid "Notify"
 msgstr ""
 
-#: includes/Modules/Notify.php:126
+#: includes/Modules/Notify.php:130
 msgctxt "Modules: Notify: Settings"
 msgid "New Sites Email"
 msgstr ""
 
-#: includes/Modules/Notify.php:127
+#: includes/Modules/Notify.php:131
 msgctxt "Modules: Notify: Settings"
 msgid "Notifies the network administrator of a newly-registered site."
 msgstr ""
 
-#: includes/Modules/Notify.php:176
+#: includes/Modules/Notify.php:180
 msgctxt "Modules: Notify"
 msgid "Test Signup User Email"
 msgstr ""
 
-#: includes/Modules/Notify.php:177
+#: includes/Modules/Notify.php:181
 msgctxt "Modules: Notify"
 msgid "Sends a TEST confirmation request email to a user when they sign up for a new user account."
 msgstr ""
 
-#: includes/Modules/Notify.php:180
+#: includes/Modules/Notify.php:184
 msgctxt "Modules: Notify"
 msgid "Test Signup Blog Email"
 msgstr ""
 
-#: includes/Modules/Notify.php:181
+#: includes/Modules/Notify.php:185
 msgctxt "Modules: Notify"
 msgid "Sends a TEST confirmation request email to a user when they sign up for a new site."
 msgstr ""
@@ -5073,107 +5088,107 @@ msgctxt "Modules: Profile: Help Tab Title"
 msgid "Contact Methods"
 msgstr ""
 
-#: includes/Modules/Profile.php:382
+#: includes/Modules/Profile.php:386
 msgctxt "Modules: Profile"
 msgid "Sorry, you are not allowed to edit your profile."
 msgstr ""
 
-#: includes/Modules/Profile.php:467
+#: includes/Modules/Profile.php:477
 msgctxt "Modules: Profile"
 msgid "Account Information"
 msgstr ""
 
-#: includes/Modules/Profile.php:476
+#: includes/Modules/Profile.php:486
 msgctxt "Modules: Profile"
 msgid "Registration IP"
 msgstr ""
 
-#: includes/Modules/Profile.php:486
+#: includes/Modules/Profile.php:496
 msgctxt "Modules: Profile"
 msgid "Registration on"
 msgstr ""
 
-#: includes/Modules/Profile.php:502
+#: includes/Modules/Profile.php:512
 msgctxt "Modules: Profile"
 msgid "Last Login"
 msgstr ""
 
-#: includes/Modules/Profile.php:505
+#: includes/Modules/Profile.php:515
 msgctxt "Modules: Profile"
 msgid "Last Logins are Disabled."
 msgstr ""
 
-#: includes/Modules/Profile.php:511
+#: includes/Modules/Profile.php:521
 msgctxt "Modules: Profile"
 msgid "Administrative Options"
 msgstr ""
 
-#: includes/Modules/Profile.php:519
+#: includes/Modules/Profile.php:529
 msgctxt "Modules: Profile"
 msgid "Slug"
 msgstr ""
 
-#: includes/Modules/Profile.php:522
+#: includes/Modules/Profile.php:532
 msgctxt "Modules: Profile"
 msgid "This will be used in the URL of the user's page."
 msgstr ""
 
-#: includes/Modules/Profile.php:529
+#: includes/Modules/Profile.php:539
 msgctxt "Modules: Profile"
 msgid "Account Login"
 msgstr ""
 
-#: includes/Modules/Profile.php:533
+#: includes/Modules/Profile.php:543
 msgctxt "Modules: Profile"
 msgid "Disable user login with this account"
 msgstr ""
 
-#: includes/Modules/Profile.php:537
+#: includes/Modules/Profile.php:547
 msgctxt "Modules: Profile"
 msgid "Profile Edit"
 msgstr ""
 
-#: includes/Modules/Profile.php:541
+#: includes/Modules/Profile.php:551
 msgctxt "Modules: Profile"
 msgid "Ban this user to edit profile"
 msgstr ""
 
-#: includes/Modules/Profile.php:548
+#: includes/Modules/Profile.php:558
 msgctxt "Modules: Profile"
 msgid "Password Reset"
 msgstr ""
 
-#: includes/Modules/Profile.php:552
+#: includes/Modules/Profile.php:562
 msgctxt "Modules: Profile"
 msgid "Disable this account password reset via default login page"
 msgstr ""
 
-#: includes/Modules/Profile.php:633
+#: includes/Modules/Profile.php:643
 msgctxt "Modules: Profile"
 msgid "Site Options"
 msgstr ""
 
-#: includes/Modules/Profile.php:640
+#: includes/Modules/Profile.php:650
 msgctxt "Modules: Profile"
 msgid "Nickname for this site"
 msgstr ""
 
-#: includes/Modules/Profile.php:644
+#: includes/Modules/Profile.php:654
 msgctxt "Modules: Profile"
 msgid "This will be displayed as your name in this site only."
 msgstr ""
 
-#: includes/Modules/Profile.php:870
+#: includes/Modules/Profile.php:880
 msgctxt "Modules: Profile"
 msgid "Private Information"
 msgstr ""
 
-#: includes/Modules/Profile.php:874
+#: includes/Modules/Profile.php:884
 msgctxt "Modules: Profile"
 msgid "Identity Number"
 msgstr ""
 
-#: includes/Modules/Profile.php:880
+#: includes/Modules/Profile.php:890
 msgctxt "Modules: Profile"
 msgid "National Identity or Social Security Number for private use only."
 msgstr ""
@@ -6317,192 +6332,192 @@ msgctxt "Modules: Taxonomy: Column"
 msgid "Description"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:181
+#: includes/Modules/Taxonomy.php:183
 msgctxt "Modules: Taxonomy: Quick Edit Label"
 msgid "Description"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:254
-msgctxt "Modules: Taxonomy: Term Tab Title"
-msgid "Maintenance"
-msgstr ""
-
 #: includes/Modules/Taxonomy.php:256
 msgctxt "Modules: Taxonomy: Term Tab Title"
-msgid "Posts"
-msgstr ""
-
-#: includes/Modules/Taxonomy.php:257
-msgctxt "Modules: Taxonomy: Term Tab Title"
-msgid "Search"
+msgid "Maintenance"
 msgstr ""
 
 #: includes/Modules/Taxonomy.php:258
 msgctxt "Modules: Taxonomy: Term Tab Title"
+msgid "Posts"
+msgstr ""
+
+#: includes/Modules/Taxonomy.php:259
+msgctxt "Modules: Taxonomy: Term Tab Title"
+msgid "Search"
+msgstr ""
+
+#: includes/Modules/Taxonomy.php:260
+msgctxt "Modules: Taxonomy: Term Tab Title"
 msgid "Meta-data"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:261
+#: includes/Modules/Taxonomy.php:263
 msgctxt "Modules: Taxonomy: Term Tab Title"
 msgid "Tools"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:264
+#: includes/Modules/Taxonomy.php:266
 msgctxt "Modules: Taxonomy: Term Tab Title"
 msgid "Extras"
-msgstr ""
-
-#: includes/Modules/Taxonomy.php:316
-msgctxt "Modules: Taxonomy: Tab Tools"
-msgid "Similar Names"
 msgstr ""
 
 #: includes/Modules/Taxonomy.php:318
 msgctxt "Modules: Taxonomy: Tab Tools"
+msgid "Similar Names"
+msgstr ""
+
+#: includes/Modules/Taxonomy.php:320
+msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "These are terms with similar name to the current term"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:329
+#: includes/Modules/Taxonomy.php:331
 msgctxt "Modules: Taxonomy: Message"
 msgid "There are no terms available with similar name."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:336
+#: includes/Modules/Taxonomy.php:338
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Similar Descriptions"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:338
+#: includes/Modules/Taxonomy.php:340
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "These are terms with similar description to the current term"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:351
+#: includes/Modules/Taxonomy.php:353
 msgctxt "Modules: Taxonomy: Message"
 msgid "There are no terms available with similar description."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:355
+#: includes/Modules/Taxonomy.php:357
 msgctxt "Modules: Taxonomy: Message"
 msgid "There is no description available."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:384
+#: includes/Modules/Taxonomy.php:386
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Connected Posts"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:386
+#: includes/Modules/Taxonomy.php:388
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "These are posts connected to the current term"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:407
+#: includes/Modules/Taxonomy.php:409
 msgctxt "Modules: Taxonomy: Message"
 msgid "There are no connected posts available."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:464
+#: includes/Modules/Taxonomy.php:466
 msgctxt "Modules: Taxonomy: Tab Title"
 msgid "Maintenance"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:466
+#: includes/Modules/Taxonomy.php:468
 msgctxt "Modules: Taxonomy: Tab Title"
 msgid "Tools"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:469
+#: includes/Modules/Taxonomy.php:471
 msgctxt "Modules: Taxonomy: Tab Title"
 msgid "Extras"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:472
+#: includes/Modules/Taxonomy.php:474
 msgctxt "Modules: Taxonomy: Tab Title"
 msgid "Console"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:837
+#: includes/Modules/Taxonomy.php:836
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Default Terms"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:856
+#: includes/Modules/Taxonomy.php:855
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Select to install pre-configured terms for this taxonomy."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:859
+#: includes/Modules/Taxonomy.php:858
 msgctxt "Modules: Taxonomy: Tab Tools: Button"
 msgid "Install Defaults"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:866
+#: includes/Modules/Taxonomy.php:865
 msgctxt "Modules: Taxonomy: Message"
 msgid "There are no pre-defined terms available for this taxonomy."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:875
+#: includes/Modules/Taxonomy.php:874
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Import Terms"
 msgstr ""
 
 #. translators: `%s`: maximum file size
-#: includes/Modules/Taxonomy.php:893
+#: includes/Modules/Taxonomy.php:892
 #, php-format
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Upload a list of terms in CSV. Maximum size: <b>%s</b>"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:898
+#: includes/Modules/Taxonomy.php:897
 msgctxt "Modules: Taxonomy: Tab Tools: Button"
 msgid "Import from CSV"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:908
+#: includes/Modules/Taxonomy.php:907
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Export Terms"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:920
+#: includes/Modules/Taxonomy.php:919
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Select fields to include on the the exported CSV file."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:923
+#: includes/Modules/Taxonomy.php:922
 msgctxt "Modules: Taxonomy: Tab Tools: Button"
 msgid "Export in CSV"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:936
+#: includes/Modules/Taxonomy.php:935
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Delete Terms"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:949
+#: includes/Modules/Taxonomy.php:948
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Confirm deletion of all terms by entering the taxonomy name."
 msgstr ""
 
 #. translators: `%s`: default term name
-#: includes/Modules/Taxonomy.php:958
+#: includes/Modules/Taxonomy.php:957
 #, php-format
 msgctxt "Modules: Taxonomy: Info"
 msgid "The default term for this taxonomy is &ldquo;%s&rdquo; and will <b>not</b> be deleted."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:964
+#: includes/Modules/Taxonomy.php:963
 msgctxt "Modules: Taxonomy: Tab Tools: Button"
 msgid "Delete All Terms"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:986
+#: includes/Modules/Taxonomy.php:985
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Delete Empties"
 msgstr ""
 
 #. translators: `%s`: number of empty terms
-#: includes/Modules/Taxonomy.php:997
+#: includes/Modules/Taxonomy.php:996
 #, php-format
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Confirm deletion of %s empty term."
@@ -6510,35 +6525,35 @@ msgid_plural "Confirm deletion of %s empty terms."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Modules/Taxonomy.php:1001
-#: includes/Modules/Taxonomy.php:1041
+#: includes/Modules/Taxonomy.php:1000
+#: includes/Modules/Taxonomy.php:1040
 msgctxt "Modules: Taxonomy: Message"
 msgid "The terms that have children or description and the taxonomy default term are not counted."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1004
-#: includes/Modules/Taxonomy.php:1044
+#: includes/Modules/Taxonomy.php:1003
+#: includes/Modules/Taxonomy.php:1043
 msgctxt "Modules: Taxonomy: Message"
 msgid "The terms that have description and the taxonomy default term are not counted."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1007
+#: includes/Modules/Taxonomy.php:1006
 msgctxt "Modules: Taxonomy: Tab Tools: Button"
 msgid "Delete Empty Terms"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1014
+#: includes/Modules/Taxonomy.php:1013
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "There are no empty terms in this taxonomy."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1026
+#: includes/Modules/Taxonomy.php:1025
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Delete Onesies"
 msgstr ""
 
 #. translators: `%s`: number of one-count terms
-#: includes/Modules/Taxonomy.php:1037
+#: includes/Modules/Taxonomy.php:1036
 #, php-format
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "Confirm deletion of %s one-count term."
@@ -6546,272 +6561,272 @@ msgid_plural "Confirm deletion of %s one-count terms."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Modules/Taxonomy.php:1047
+#: includes/Modules/Taxonomy.php:1046
 msgctxt "Modules: Taxonomy: Tab Tools: Button"
 msgid "Delete One-Count Terms"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1054
+#: includes/Modules/Taxonomy.php:1053
 msgctxt "Modules: Taxonomy: Tab Tools"
 msgid "There are no one-count terms in this taxonomy."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1068
+#: includes/Modules/Taxonomy.php:1067
 msgctxt "Modules: Taxonomy: Tab Extra"
 msgid "i18n Reports"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1079
+#: includes/Modules/Taxonomy.php:1078
 msgctxt "Modules: Taxonomy: Tab Extra"
 msgid "Terms Stats"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1090
+#: includes/Modules/Taxonomy.php:1089
 msgctxt "Modules: Taxonomy: Tab Extra"
 msgid "Default Term"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1093
+#: includes/Modules/Taxonomy.php:1092
 msgctxt "Modules: Taxonomy: Message"
 msgid "There is no default term available for this taxonomy."
 msgstr ""
 
 #. translators: `%s`: default term name
-#: includes/Modules/Taxonomy.php:1113
+#: includes/Modules/Taxonomy.php:1105
 #, php-format
 msgctxt "Modules: Taxonomy: Info"
 msgid "The default term for this taxonomy is &ldquo;%s&rdquo;."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1128
+#: includes/Modules/Taxonomy.php:1120
 msgctxt "Modules: Taxonomy: Tab Extra"
 msgid "Taxonomy Object"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1175
+#: includes/Modules/Taxonomy.php:1167
 msgctxt "Modules: Taxonomy: Help Tab Content"
 msgid "These are extra bulk actions available for this taxonomy:"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1182
+#: includes/Modules/Taxonomy.php:1174
 msgctxt "Modules: Taxonomy: Help Tab Content"
 msgid "These are extra actions available for this term:"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1193
+#: includes/Modules/Taxonomy.php:1185
 msgctxt "Modules: Taxonomy: Help Tab Title"
 msgid "Extra Actions"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1215
+#: includes/Modules/Taxonomy.php:1207
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Set Default"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1216
+#: includes/Modules/Taxonomy.php:1208
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Unset Default"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1219
+#: includes/Modules/Taxonomy.php:1211
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Set Parent"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1221
+#: includes/Modules/Taxonomy.php:1213
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Merge"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1222
+#: includes/Modules/Taxonomy.php:1214
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Split"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1223
+#: includes/Modules/Taxonomy.php:1215
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Change Taxonomy"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1224
+#: includes/Modules/Taxonomy.php:1216
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Clone to Taxonomy"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1225
+#: includes/Modules/Taxonomy.php:1217
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Format i18n"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1226
+#: includes/Modules/Taxonomy.php:1218
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Format Ordinal"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1227
+#: includes/Modules/Taxonomy.php:1219
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Assign Parents"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1228
+#: includes/Modules/Taxonomy.php:1220
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Empty Posts"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1229
+#: includes/Modules/Taxonomy.php:1221
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Empty Description"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1230
+#: includes/Modules/Taxonomy.php:1222
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Update Count"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1233
+#: includes/Modules/Taxonomy.php:1225
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Rewrite Slug"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1234
+#: includes/Modules/Taxonomy.php:1226
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Transliterate Slug"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1237
+#: includes/Modules/Taxonomy.php:1229
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Delete Empty"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1240
+#: includes/Modules/Taxonomy.php:1232
 msgctxt "Modules: Taxonomy: Bulk Action"
 msgid "Delete Onesie"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1261
+#: includes/Modules/Taxonomy.php:1251
 msgctxt "Modules: Taxonomy"
 msgid "Caution"
 msgstr ""
 
 #. translators: `%s`: taxonomy label
-#: includes/Modules/Taxonomy.php:1266
+#: includes/Modules/Taxonomy.php:1256
 #, php-format
 msgctxt "Modules: Taxonomy: Info"
 msgid "This is the default term for &ldquo;%s&rdquo; taxonomy."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1277
+#: includes/Modules/Taxonomy.php:1267
 msgctxt "Modules: Taxonomy"
 msgid "Extra Actions"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1281
+#: includes/Modules/Taxonomy.php:1271
 msgctxt "Modules: Taxonomy"
 msgid "&ndash; Select Action &ndash;"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1370
+#: includes/Modules/Taxonomy.php:1369
 msgctxt "Settings: Message"
 msgid "Terms updated."
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1375
+#: includes/Modules/Taxonomy.php:1374
 msgctxt "Settings: Message"
 msgid "Terms not updated."
 msgstr ""
 
 #. translators: `%s`: merge/split into input
-#: includes/Modules/Taxonomy.php:1864
 #: includes/Modules/Taxonomy.php:1872
+#: includes/Modules/Taxonomy.php:1880
 #, php-format
 msgctxt "Modules: Taxonomy"
 msgid "into: %s"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1866
+#: includes/Modules/Taxonomy.php:1874
 msgctxt "Modules: Taxonomy"
 msgid "Name, Slug or ID"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1874
+#: includes/Modules/Taxonomy.php:1882
 msgctxt "Modules: Taxonomy"
 msgid "Delimiter"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1929
+#: includes/Modules/Taxonomy.php:1937
 msgctxt "Modules: Taxonomy: Term Field"
 msgid "Name"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1930
+#: includes/Modules/Taxonomy.php:1938
 msgctxt "Modules: Taxonomy: Term Field"
 msgid "Slug"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1931
+#: includes/Modules/Taxonomy.php:1939
 msgctxt "Modules: Taxonomy: Term Field"
 msgid "Description"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1932
+#: includes/Modules/Taxonomy.php:1940
 msgctxt "Modules: Taxonomy: Term Field"
 msgid "Parent"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1933
+#: includes/Modules/Taxonomy.php:1941
 msgctxt "Modules: Taxonomy: Term Field"
 msgid "Parent Name"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1934
+#: includes/Modules/Taxonomy.php:1942
 msgctxt "Modules: Taxonomy: Term Field"
 msgid "Parent Slug"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:1935
+#: includes/Modules/Taxonomy.php:1943
 msgctxt "Modules: Taxonomy: Term Field"
 msgid "Count"
 msgstr ""
 
 #. translators: `%s`: taxonomy term name
-#: includes/Modules/Taxonomy.php:2087
+#: includes/Modules/Taxonomy.php:2101
 #, php-format
 msgctxt "Modules: Taxonomy: Action"
 msgid "Copy Shortlink for &#8220;%s&#8221;"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:2090
+#: includes/Modules/Taxonomy.php:2104
 msgctxt "Modules: Taxonomy: Action"
 msgid "Shortlink"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:2102
-#: includes/Modules/Taxonomy.php:2143
+#: includes/Modules/Taxonomy.php:2116
+#: includes/Modules/Taxonomy.php:2157
 msgctxt "Modules: Taxonomy: Column Title"
 msgid "ID"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:2104
+#: includes/Modules/Taxonomy.php:2118
 msgctxt "Modules: Taxonomy: Column Title"
 msgid "Post-Type"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:2117
+#: includes/Modules/Taxonomy.php:2131
 msgctxt "Modules: Taxonomy: Column Title"
 msgid "Post"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:2145
+#: includes/Modules/Taxonomy.php:2159
 msgctxt "Modules: Taxonomy: Column Title"
 msgid "Taxonomy"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:2158
+#: includes/Modules/Taxonomy.php:2172
 msgctxt "Modules: Taxonomy: Column Title"
 msgid "Term"
 msgstr ""
 
-#: includes/Modules/Taxonomy.php:2173
+#: includes/Modules/Taxonomy.php:2187
 msgctxt "Modules: Taxonomy: Column Title"
 msgid "Count"
 msgstr ""
@@ -7645,21 +7660,21 @@ msgid "gNetwork Extras: %s"
 msgstr ""
 
 #. translators: `%s`: total user number
-#: includes/Modules/User.php:543
+#: includes/Modules/User.php:546
 #, php-format
 msgctxt "Modules: User"
 msgid "There are %s total users"
 msgstr ""
 
 #. translators: `%1$s`: role user number, `%2$s`: role name
-#: includes/Modules/User.php:550
+#: includes/Modules/User.php:553
 #, php-format
 msgctxt "Modules: User"
 msgid "%1$s are %2$s"
 msgstr ""
 
 #. translators: `%s`: spam users count
-#: includes/Modules/User.php:790
+#: includes/Modules/User.php:798
 #, php-format
 msgctxt "Modules: User"
 msgid "Marked as Spam <span class=\"count\">(%s)</span>"
@@ -7667,74 +7682,74 @@ msgid_plural "Marked as Spams <span class=\"count\">(%s)</span>"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Modules/User.php:797
+#: includes/Modules/User.php:805
 msgctxt "Modules: User"
 msgid "Marked as Spam"
 msgstr ""
 
-#: includes/Modules/User.php:830
+#: includes/Modules/User.php:838
 msgctxt "Modules: User"
 msgid "Extra"
 msgstr ""
 
-#: includes/Modules/User.php:836
+#: includes/Modules/User.php:844
 msgctxt "Modules: User"
 msgid "Timestamps"
 msgstr ""
 
-#: includes/Modules/User.php:860
+#: includes/Modules/User.php:868
 msgctxt "Modules: User"
 msgid "Name"
 msgstr ""
 
-#: includes/Modules/User.php:874
+#: includes/Modules/User.php:882
 msgctxt "Modules: User"
 msgid "Custom Name"
 msgstr ""
 
 #. translators: `%1$s`: blog name, `%2$s`: custom display name
-#: includes/Modules/User.php:877
+#: includes/Modules/User.php:885
 #, php-format
 msgctxt "Modules: User: Custom Name"
 msgid "In %1$s as: %2$s"
 msgstr ""
 
-#: includes/Modules/User.php:887
+#: includes/Modules/User.php:895
 msgctxt "Modules: User"
 msgid "Mobile"
 msgstr ""
 
-#: includes/Modules/User.php:888
+#: includes/Modules/User.php:896
 msgctxt "Modules: User"
 msgid "Click to Call"
 msgstr ""
 
-#: includes/Modules/User.php:894
+#: includes/Modules/User.php:902
 msgctxt "Modules: User"
 msgid "Email"
 msgstr ""
 
-#: includes/Modules/User.php:901
+#: includes/Modules/User.php:909
 msgctxt "Modules: User"
 msgid "URL"
 msgstr ""
 
-#: includes/Modules/User.php:923
+#: includes/Modules/User.php:931
 msgctxt "Modules: User"
 msgid "Registered"
 msgstr ""
 
-#: includes/Modules/User.php:927
+#: includes/Modules/User.php:935
 msgctxt "Modules: User"
 msgid "Last Login"
 msgstr ""
 
-#: includes/Modules/User.php:937
+#: includes/Modules/User.php:945
 msgctxt "Modules: User"
 msgid "Last Activity"
 msgstr ""
 
-#: includes/Modules/User.php:945
+#: includes/Modules/User.php:953
 msgctxt "Modules: User"
 msgid "Register IP"
 msgstr ""
@@ -7999,54 +8014,54 @@ msgctxt "Provider: FTP: Settings"
 msgid "The File Transfer Protocol (FTP) is a standard network protocol used for the transfer of computer files between a client and server on a computer network."
 msgstr ""
 
-#: includes/Providers/Kavenegar.php:28
+#: includes/Providers/Kavenegar.php:30
 msgctxt "Provider: Kavenegar"
 msgid "Kavenegar"
 msgstr ""
 
-#: includes/Providers/Kavenegar.php:46
+#: includes/Providers/Kavenegar.php:48
 msgctxt "Provider: Kavenegar"
 msgid "API Key"
 msgstr ""
 
-#: includes/Providers/Kavenegar.php:47
+#: includes/Providers/Kavenegar.php:49
 msgctxt "Provider: Kavenegar"
 msgid "Key for communication between this site and Kavenegar."
 msgstr ""
 
-#: includes/Providers/Kavenegar.php:53
+#: includes/Providers/Kavenegar.php:55
 msgctxt "Provider: Kavenegar"
 msgid "From Number"
 msgstr ""
 
-#: includes/Providers/Kavenegar.php:54
+#: includes/Providers/Kavenegar.php:56
 msgctxt "Provider: Kavenegar"
 msgid "Specifies the phone number that messages should be sent from. If you leave this blank, the default number will be used."
 msgstr ""
 
-#: includes/Providers/Kavenegar.php:59
+#: includes/Providers/Kavenegar.php:61
 msgctxt "Provider: Kavenegar"
 msgid "Admin Numbers"
 msgstr ""
 
-#: includes/Providers/Kavenegar.php:68
+#: includes/Providers/Kavenegar.php:70
 msgctxt "Provider: Kavenegar: Settings"
 msgid "Kavenegar"
 msgstr ""
 
-#: includes/Providers/Kavenegar.php:69
+#: includes/Providers/Kavenegar.php:71
 msgctxt "Provider: Kavenegar: Settings"
 msgid "Kavenegar is a Persian SMS Provider."
 msgstr ""
 
 #. translators: `%s`: rial
-#: includes/Providers/Kavenegar.php:116
+#: includes/Providers/Kavenegar.php:118
 #, php-format
 msgctxt "Provider: Kavenegar"
 msgid "%s Rials for SMS"
 msgstr ""
 
-#: includes/Providers/Kavenegar.php:123
+#: includes/Providers/Kavenegar.php:125
 msgctxt "Provider: Kavenegar"
 msgid "Charge SMS Credits!"
 msgstr ""
@@ -8140,77 +8155,77 @@ msgid_plural "%s Telegram Members"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Settings.php:51
+#: includes/Settings.php:52
 msgctxt "Settings: Header Title"
 msgid "Network Extras"
 msgstr ""
 
-#: includes/Settings.php:58
+#: includes/Settings.php:59
 msgctxt "Settings: Header Title: Link Title Attr"
 msgid "Plugin Changelog"
 msgstr ""
 
-#: includes/Settings.php:73
+#: includes/Settings.php:80
 msgctxt "Settings: Header Title"
 msgid "Extras"
 msgstr ""
 
-#: includes/Settings.php:527
+#: includes/Settings.php:532
 msgctxt "Settings: Setting Title"
 msgid "Extra Shortcodes"
 msgstr ""
 
-#: includes/Settings.php:528
+#: includes/Settings.php:533
 msgctxt "Settings: Setting Desc"
 msgid "Registers this modules's extra shortcodes."
 msgstr ""
 
-#: includes/Settings.php:536
+#: includes/Settings.php:541
 msgctxt "Settings: Setting Title"
 msgid "Extra Blocktypes"
 msgstr ""
 
-#: includes/Settings.php:537
+#: includes/Settings.php:542
 msgctxt "Settings: Setting Desc"
 msgid "Registers this modules's extra blocktypes."
 msgstr ""
 
-#: includes/Settings.php:546
+#: includes/Settings.php:551
 msgctxt "Settings: Setting Title"
 msgid "Editor Buttons"
 msgstr ""
 
-#: includes/Settings.php:547
+#: includes/Settings.php:552
 msgctxt "Settings: Setting Desc"
 msgid "Displays extra buttons on post content editor."
 msgstr ""
 
-#: includes/Settings.php:555
+#: includes/Settings.php:560
 msgctxt "Settings: Setting Title"
 msgid "Dashboard Widget"
 msgstr ""
 
-#: includes/Settings.php:556
+#: includes/Settings.php:561
 msgctxt "Settings: Setting Desc"
 msgid "Adds a widget to this site dashboard."
 msgstr ""
 
-#: includes/Settings.php:565
+#: includes/Settings.php:570
 msgctxt "Settings: Setting Title"
 msgid "Access Level"
 msgstr ""
 
-#: includes/Settings.php:566
+#: includes/Settings.php:571
 msgctxt "Settings: Setting Desc"
 msgid "Selected and above can view the dashboard widget."
 msgstr ""
 
-#: includes/Settings.php:576
+#: includes/Settings.php:581
 msgctxt "Settings: Setting Title"
 msgid "Widget Introduction"
 msgstr ""
 
-#: includes/Settings.php:577
+#: includes/Settings.php:582
 msgctxt "Settings: Setting Desc"
 msgid "Message to display before contents on admin dashbaord widget."
 msgstr ""
@@ -8222,57 +8237,57 @@ msgctxt "Utilities: Update Notice"
 msgid "A new version of %1$s is available. Please update to version %2$s to ensure compatibility with your WordPress."
 msgstr ""
 
-#: includes/Utilities.php:464
+#: includes/Utilities.php:397
 msgctxt "Utilities: Remote Content"
 msgid "Import from a remote content."
 msgstr ""
 
-#: includes/Utilities.php:465
+#: includes/Utilities.php:398
 msgctxt "Utilities: Remote Content"
 msgid "Import"
 msgstr ""
 
-#: includes/Utilities.php:477
+#: includes/Utilities.php:410
 msgctxt "Utilities: Remote Content"
 msgid "See the remote content."
 msgstr ""
 
-#: includes/Utilities.php:489
+#: includes/Utilities.php:422
 msgctxt "Utilities"
 msgid "Logging data disabled by constant."
 msgstr ""
 
-#: includes/Utilities.php:495
-#: includes/Utilities.php:539
+#: includes/Utilities.php:428
+#: includes/Utilities.php:472
 msgctxt "Utilities"
 msgid "Log folder not exists or writable."
 msgstr ""
 
-#: includes/Utilities.php:500
+#: includes/Utilities.php:433
 msgctxt "Utilities"
 msgid "Create Log Folder"
 msgstr ""
 
 #. translators: `%s`: log folder path
-#: includes/Utilities.php:509
+#: includes/Utilities.php:442
 #, php-format
 msgctxt "Utilities"
 msgid "Log folder exists and writable on: %s"
 msgstr ""
 
 #. translators: `%s`: `.htaccess`
-#: includes/Utilities.php:516
+#: includes/Utilities.php:449
 #, php-format
 msgctxt "Utilities"
 msgid "Warning: %s not found!"
 msgstr ""
 
-#: includes/Utilities.php:523
+#: includes/Utilities.php:456
 msgctxt "Utilities"
 msgid "Secure Log Folder"
 msgstr ""
 
-#: includes/Utilities.php:532
+#: includes/Utilities.php:465
 msgctxt "Utilities"
 msgid "Data logs are disabled."
 msgstr ""
