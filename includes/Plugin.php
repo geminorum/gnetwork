@@ -98,7 +98,7 @@ class Plugin extends WordPress\Plugin
 			// reset some stuff
 			'WP_STAGE'       => 'production',
 			// `'NOBLOGREDIRECT' => '%siteurl%',` // @SEE: https://core.trac.wordpress.org/ticket/21573
-			'SAVEQUERIES'    => FALSE,
+			'SAVEQUERIES'    => FALSE, // DB Query logging disabled.
 			'ERRORLOGFILE'   => WP_CONTENT_DIR.'/dberror.log',
 
 			'FS_CHMOD_DIR'  => ( 0755 & ~ umask() ),

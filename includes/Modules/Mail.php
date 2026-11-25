@@ -430,6 +430,8 @@ class Mail extends gNetwork\Module
 	 */
 	public function is_email_address_unsafe( $unsafe, $email )
 	{
+		global $gNetworkEmailChecker;
+
 		if ( $unsafe )
 			return $unsafe;
 
@@ -437,8 +439,10 @@ class Mail extends gNetwork\Module
 		 * @package `mattketmo/email-checker`
 		 * @source https://github.com/MattKetmo/EmailChecker
 		 */
-		$checker = new \EmailChecker\EmailChecker();
-		return ! $checker->isValid( $email );
+		if ( empty( $gNetworkEmailChecker ) )
+			$gNetworkEmailChecker = new \EmailChecker\EmailChecker();
+
+		return ! $gNetworkEmailChecker->isValid( $email );
 	}
 
 	// TODO: display failed status: `$contents['phpmailer_exception_code']`

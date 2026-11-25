@@ -106,6 +106,8 @@ class Locale extends gNetwork\Module
 
 	// @SEE: `pre_load_textdomain` filter: https://make.wordpress.org/core/2023/07/14/i18n-improvements-in-6-3/
 	// @SEE: `pre_load_script_translations` filter
+	// @SEE https://wp-kama.com/2996/new-l10n-php
+	// @SEE `load_translation_file`
 	public function load_textdomain_mofile( string $mofile, string $domain ): string
 	{
 		static $filtered = [];

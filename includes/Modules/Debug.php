@@ -613,7 +613,20 @@ class Debug extends gNetwork\Module
 			if ( isset( $_SERVER[$key] ) )
 				$summary[$key] = Core\HTML::escape( $_SERVER[$key] );
 
-		$summary['curl.cainfo']    = ini_get( 'curl.cainfo' );
+		/**
+		 * A default value for the `CURLOPT_CAINFO` option.
+		 * This is required to be an absolute path.
+		 */
+		$summary['curl.cainfo'] = ini_get( 'curl.cainfo' );
+
+		/**
+		 * The location of a Certificate Authority (CA) file on the local
+		 * filesystem to use when verifying the identity of SSL/TLS peers.
+		 * Most users should not specify a value for this directive as PHP will
+		 * attempt to use the OS-managed cert stores in its absence.
+		 * If specified, this value may still be overridden on a per-stream
+		 * basis via the `cafile` SSL stream context option.
+		 */
 		$summary['openssl.cafile'] = ini_get( 'openssl.cafile' );
 
 		echo '<div class="-wrap card -floated" dir="ltr">';

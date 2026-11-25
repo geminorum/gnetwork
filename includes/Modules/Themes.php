@@ -422,7 +422,7 @@ class Themes extends gNetwork\Module
 
 			$this->filter( 'prologue_poweredby_link' );
 
-		// FALLBACK: for gP2 child theme: https://github.com/geminorum/gp2/
+		// FALLBACK: for `gP2` child theme: https://github.com/geminorum/gp2/
 		} else if ( $this->isTheme( 'p2' ) ) {
 
 			$this->filter( 'prologue_poweredby_link' );

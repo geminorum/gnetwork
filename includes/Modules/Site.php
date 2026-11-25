@@ -509,7 +509,7 @@ class Site extends gNetwork\Module
 		'template',
 		'stylesheet',
 		'active_plugins',
-		'post_count', // TODO: attachment count: must count media before hand
+		'post_count', // TODO: attachment count: must count media beforehand!
 		// 'blog_charset',
 		// 'blog_public',
 		// 'db_version',

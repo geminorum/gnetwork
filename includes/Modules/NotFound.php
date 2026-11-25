@@ -115,8 +115,8 @@ class NotFound extends gNetwork\Module
 				Core\HTML::code( Core\Link::get(
 					Core\URL::relative( $location ),
 					$location,
-					TRUE
-				) )
+					TRUE,
+				) ),
 			) );
 	}
 
@@ -241,24 +241,24 @@ class NotFound extends gNetwork\Module
 
 			$page_404 = (int) $this->options['page_404'];
 
-			// get our custom 404 post object. We need to assign
-			// $post global in order to force get_post() to work
+			// Getting our custom 404 post object. We need to assign
+			// `$post` global in order to force `get_post()` to work
 			// during page template resolving.
 			$post = get_post( $page_404 );
 
-			// populate the posts array with our 404 page object
+			// Populate the posts array with our 404 page object.
 			$wp_query->posts = [ $post ];
 
-			// set the query object to enable support for custom page templates
+			// set the query object to enable support for custom page templates.
 			$wp_query->queried_object_id = $page_404;
 			$wp_query->queried_object    = $post;
 
-			// set post counters to avoid loop errors
+			// Set post counters to avoid loop errors.
 			$wp_query->post_count    = 1;
 			$wp_query->found_posts   = 1;
 			$wp_query->max_num_pages = 0;
 
-			// return the page.php template instead of 404.php
+			// Return the `page.php` template instead of `404.php`.
 			return get_page_template();
 		}
 

@@ -17,7 +17,7 @@ class User extends gNetwork\Module
 	protected function setup_actions()
 	{
 		if ( GNETWORK_LARGE_NETWORK_IS ) {
-			$this->filter( 'wp_is_large_network', 3, 9 );
+			$this->filter( 'wp_is_large_network', 4, 9 );
 			$this->filter( 'wp_is_large_user_count', 3, 9 );
 		}
 
@@ -496,7 +496,7 @@ class User extends gNetwork\Module
 		// TODO: display page content as overview
 	}
 
-	public function wp_is_large_network( $is, $using, $count )
+	public function wp_is_large_network( bool $is, string $using, int $count, ?int $network_id ): bool
 	{
 		return 'users' === $using
 			? ( $count > GNETWORK_LARGE_NETWORK_IS )
@@ -504,18 +504,21 @@ class User extends gNetwork\Module
 	}
 
 	// @since WP 6.0.0
-	public function wp_is_large_user_count( $is, $count, $network_id )
+	public function wp_is_large_user_count( bool $is, int $count, ?int $network_id ): bool
 	{
 		return $count > GNETWORK_LARGE_NETWORK_IS;
 	}
 
-	public function wp_is_application_passwords_available_for_user( $available, $user )
+	public function wp_is_application_passwords_available_for_user( bool $available, object $user ): bool
 	{
-		if ( 'none' == $this->options['apppass_accesscap'] )
+		if ( 'none' === $this->options['apppass_accesscap'] )
 			return FALSE;
 
 		// NO-NEED: we check this before adding the filter
-		if ( in_array( $this->options['apppass_accesscap'], [ '_member_of_network', '_member_of_site'] ) )
+		if ( in_array( $this->options['apppass_accesscap'], [
+			'_member_of_network',
+			'_member_of_site',
+		], TRUE ) )
 			return $available;
 
 		return user_can( $user, $this->options['apppass_accesscap'] );
@@ -523,7 +526,7 @@ class User extends gNetwork\Module
 
 	// TODO: add stand-alone widget for roles and counts
 	// TODO: maybe move to `Editorial`
-	public function activity_box_end()
+	public function activity_box_end(): void
 	{
 		if ( current_user_can( 'list_users' ) && ! WordPress\User::isLargeCount() )
 			echo $this->wrap( $this->count_users(), '-count-users' );
@@ -541,7 +544,7 @@ class User extends gNetwork\Module
 		$html = sprintf(
 			/* translators: `%s`: total user number */
 			_x( 'There are %s total users', 'Modules: User', 'gnetwork-admin' ),
-			Core\Number::format( $result['total_users'] )
+			Core\Number::format( $result['total_users'] ),
 		);
 
 		foreach ( $result['avail_roles'] as $role => $count )
@@ -549,7 +552,7 @@ class User extends gNetwork\Module
 				/* translators: `%1$s`: role user number, `%2$s`: role name */
 				_x( '%1$s are %2$s', 'Modules: User', 'gnetwork-admin' ),
 				Core\Number::format( $count ),
-				array_key_exists( $role, $roles ) ? $roles[$role] : Core\HTML::code( $role )
+				array_key_exists( $role, $roles ) ? $roles[$role] : Core\HTML::code( $role ),
 			);
 
 		return Core\HTML::tag( 'p', $html.'.' );
@@ -563,7 +566,7 @@ class User extends gNetwork\Module
 	 * @param bool $strict
 	 * @return string
 	 */
-	public function sanitize_user( $username, $raw_username, $strict )
+	public function sanitize_user( string $username, string $raw_username, bool $strict ): string
 	{
 		if ( GNETWORK_DISABLE_USERNAME_CHECKS )
 			return $username;
@@ -588,9 +591,9 @@ class User extends gNetwork\Module
 	 *
 	 * @param bool $valid
 	 * @param string $username
-	 * @return string
+	 * @return bool
 	 */
-	public function validate_username( $valid, $username )
+	public function validate_username( bool $valid, string $username ): bool
 	{
 		if ( ! $valid || GNETWORK_DISABLE_USERNAME_CHECKS )
 			return $valid;
@@ -621,7 +624,7 @@ class User extends gNetwork\Module
 	 *
 	 * @param array $usernames Array of disallowed usernames.
 	 */
-	public function illegal_user_logins( $usernames )
+	public function illegal_user_logins( array $usernames ): array
 	{
 		if ( GNETWORK_DISABLE_USERNAME_CHECKS )
 			return $usernames;
@@ -647,8 +650,13 @@ class User extends gNetwork\Module
 	}
 
 	// @REF: https://medium.com/@omarkasem/login-with-phone-number-in-woocommerce-wordpress-f7d6d07964d8
-	public function authenticate( $user, $username, $password )
-	{
+	public function authenticate(
+		?object $user,
+		string  $username,
+		#[\SensitiveParameter]
+		string  $password,
+	): ?object {
+
 		if ( $user instanceof \WP_User || empty( $username ) || empty( $password ) )
 			return $user;
 

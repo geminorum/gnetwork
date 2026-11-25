@@ -37,14 +37,14 @@ class Network extends gNetwork\Module
 			'manage_network',
 			'plugins.php?plugin_status=active',
 			'',
-			1
+			1,
 		);
 
 		add_submenu_page( 'plugins.php',
 			_x( 'Upload', 'Modules: Network: Page Menu', 'gnetwork-admin' ),
 			_x( 'Upload', 'Modules: Network: Page Menu', 'gnetwork-admin' ),
 			'manage_network',
-			'plugin-install.php?tab=upload'
+			'plugin-install.php?tab=upload',
 		);
 
 		$hook = add_menu_page(
@@ -54,7 +54,7 @@ class Network extends gNetwork\Module
 			$this->base,
 			[ $this, 'settings_page' ],
 			'dashicons-screenoptions',
-			120
+			120,
 		);
 
 		$tools = add_submenu_page( 'index.php',
@@ -62,7 +62,7 @@ class Network extends gNetwork\Module
 			_x( 'Extras', 'Modules: Network: Page Menu', 'gnetwork-admin' ),
 			'manage_network_options',
 			$this->base.'-tools',
-			[ $this, 'tools_page' ]
+			[ $this, 'tools_page' ],
 		);
 
 		add_action( 'load-'.$hook, [ $this, 'settings_load' ] );
@@ -79,7 +79,7 @@ class Network extends gNetwork\Module
 					$args['title'],
 					$args['cap'],
 					$this->base.'&sub='.$sub,
-					[ $this, 'settings_page' ]
+					[ $this, 'settings_page' ],
 				);
 
 		$GLOBALS['submenu'][$this->base][0] = [
@@ -251,7 +251,7 @@ class Network extends gNetwork\Module
 		}
 	}
 
-	public function bulk_actions( $actions )
+	public function bulk_actions( array $actions ): array
 	{
 		$new = [ 'resetadminemail' => _x( 'Reset Admin Email', 'Modules: Network: Bulk Action', 'gnetwork-admin' ) ];
 
@@ -331,7 +331,7 @@ class Network extends gNetwork\Module
 
 		return sprintf( $message,
 			Core\Number::format( self::req( 'count', 0 ) ),
-			Core\HTML::code( get_network_option( NULL, 'admin_email' ) )
+			Core\HTML::code( get_network_option( NULL, 'admin_email' ) ),
 		);
 	}
 
@@ -341,7 +341,7 @@ class Network extends gNetwork\Module
 
 		return Utilities::getCounted( self::req( 'count', 0 ),
 			/* translators: `%s`: enabled sites count */
-			_x( '%s site(s) SSL Enabled', 'Modules: Network: Message', 'gnetwork-admin' )
+			_x( '%s site(s) SSL Enabled', 'Modules: Network: Message', 'gnetwork-admin' ),
 		);
 	}
 
@@ -351,11 +351,11 @@ class Network extends gNetwork\Module
 
 		return Utilities::getCounted( self::req( 'count', 0 ),
 			/* translators: `%s`: disabled sites count */
-			_x( '%s site(s) SSL Disabled', 'Modules: Network: Message', 'gnetwork-admin' )
+			_x( '%s site(s) SSL Disabled', 'Modules: Network: Message', 'gnetwork-admin' ),
 		);
 	}
 
-	public function wpmu_blogs_columns( $columns )
+	public function wpmu_blogs_columns( array $columns ): array
 	{
 		$columns = Core\Arraay::insert( $columns, [
 			$this->classs( 'ssl' ) => _x( 'SSL', 'Modules: Network: Column', 'gnetwork-admin' ),

@@ -275,6 +275,7 @@ class ShortCodes extends gNetwork\Module
 			'post_type'    => $args['type'],
 			'echo'         => FALSE,
 			'depth'        => 1,
+			// 'exclude'      => [],
 			'title_li'     => '',
 			'item_spacing' => 'discard',
 			'sort_column'  => 'menu_order, post_title',
@@ -1384,7 +1385,7 @@ class ShortCodes extends gNetwork\Module
 			return NULL;
 
 		// The attachment exists?!
-		if ( $args['id'] && ( $attachment = WordPress\Post::get( $args['id'] ) ) )
+		if ( $args['id'] && ( $attachment = WordPress\Post::get( (int) $args['id'] ) ) )
 			$args['id'] = $attachment->ID;
 
 		else

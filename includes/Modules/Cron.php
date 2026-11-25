@@ -296,7 +296,7 @@ class Cron extends gNetwork\Module
 				/* translators: `%1$s`: constant placeholder, `%2$s`: current time */
 				_x( 'The %1$s constant is set to true as of %2$s. WP-Cron is disabled and will not run automatically.', 'Modules: CRON', 'gnetwork' ),
 				Core\HTML::code( 'DISABLE_WP_CRON' ),
-				gNetwork\Datetime::htmlCurrent()
+				gNetwork\Datetime::htmlCurrent(),
 			) );
 
 		if ( defined( 'ALTERNATE_WP_CRON' ) && ALTERNATE_WP_CRON )
@@ -304,7 +304,7 @@ class Cron extends gNetwork\Module
 				/* translators: `%1$s`: constant placeholder, `%2$s`: current time */
 				_x( 'The %1$s constant is set to true as of %2$s. We cannot determine the status of the WP-Cron system.', 'Modules: CRON', 'gnetwork' ),
 				Core\HTML::code( 'ALTERNATE_WP_CRON' ),
-				gNetwork\Datetime::htmlCurrent()
+				gNetwork\Datetime::htmlCurrent(),
 			) );
 
 		$args = [
@@ -323,7 +323,7 @@ class Cron extends gNetwork\Module
 			return new Core\Error( 'unexpected_http_response_code', sprintf(
 				/* translators: `%s`: error code */
 				_x( 'Unexpected HTTP response code: %s', 'Modules: CRON', 'gnetwork' ),
-				$response
+				$response,
 			) );
 
 		return TRUE;
@@ -375,7 +375,7 @@ class Cron extends gNetwork\Module
 		if ( $ready = count( self::getCronReady() ) )
 			$title = Utilities::getCounted( $ready,
 				/* translators: `%s`: ready actions count */
-				_nx( '%s Ready Cron-job', '%s Ready Cron-jobs', $ready, 'Modules: CRON', 'gnetwork-admin' )
+				_nx( '%s Ready Cron-job', '%s Ready Cron-jobs', $ready, 'Modules: CRON', 'gnetwork-admin' ),
 			);
 
 		else
@@ -394,7 +394,7 @@ class Cron extends gNetwork\Module
 				'class' => '-corn-missing',
 			], Utilities::getCounted( $missing,
 				/* translators: `%s`: missing actions count */
-				_nx( '%s Corn-job Missing Action', '%s Corn-job Missing Actions', $missing, 'Modules: CRON', 'gnetwork-admin' )
+				_nx( '%s Corn-job Missing Action', '%s Corn-job Missing Actions', $missing, 'Modules: CRON', 'gnetwork-admin' ),
 			) );
 
 		return $items;
@@ -550,13 +550,13 @@ class Cron extends gNetwork\Module
 			Utilities::getCounted(
 				count( self::getCronReady() ),
 				/* translators: `%s`: events count */
-				_x( 'With %s event(s) ready to be run.', 'Modules: CRON', 'gnetwork-admin' )
-			)
+				_x( 'With %s event(s) ready to be run.', 'Modules: CRON', 'gnetwork-admin' ),
+			),
 		);
 	}
 
-	// adds once monthly to the existing schedules
-	public function cron_schedules( $schedules )
+	// Adds once monthly to the existing schedules.
+	public function cron_schedules( array $schedules ): array
 	{
 		return array_merge( $schedules, [
 			'monthly' => [
@@ -568,7 +568,7 @@ class Cron extends gNetwork\Module
 
 	public function do_clean_revisions()
 	{
-		// NOTE: the constant may late defined!
+		// NOTE: the constant maybe late defined!
 		if ( ! WP_POST_REVISIONS )
 			return;
 

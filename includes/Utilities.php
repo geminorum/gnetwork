@@ -307,25 +307,16 @@ class Utilities extends Core\Base
 		return $string ? @\URLify::filter( $string, $length, Core\L10n::getISO639( $locale ), TRUE, FALSE ) : $string;
 	}
 
+	#[\Deprecated( 'Fuck IpInfo.io' )]
 	public static function IPinfo()
 	{
-		global $gNetworkIPinfo;
-
-		if ( empty( $gNetworkIPinfo ) )
-			$gNetworkIPinfo = new \DavidePastore\Ipinfo\Ipinfo();
-
-		return $gNetworkIPinfo;
+		return NULL;
 	}
 
-	// @REF: https://github.com/DavidePastore/ipinfo
+	#[\Deprecated( 'Fuck IpInfo.io' )]
 	public static function getIPinfo( $ip = NULL )
 	{
-		$ipinfp = self::IPinfo();
-
-		if ( is_null( $ip ) )
-			return $ipinfp->getYourOwnIpDetails();
-
-		return $ipinfp->getFullIpDetails( $ip );
+		return '';
 	}
 
 	// @SEE: https://github.com/FGRibreau/mailchecker

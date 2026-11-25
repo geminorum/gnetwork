@@ -63,7 +63,7 @@ class Blacklist extends gNetwork\Module
 					'description' => sprintf(
 						/* translators: `%s`: IP range example */
 						_x( "Comma or line-seperated IP Ranges or individual IPs to block.\nex: %s", 'Modules: Blacklist: Settings', 'gnetwork-admin' ),
-						Core\HTML::code( '1.6.0.0-1.7.255.255, 1.2.3/24, 1.2.3.4/255.255.255.0, 1.8.0.0, 1.8.0.1' )
+						Core\HTML::code( '1.6.0.0-1.7.255.255, 1.2.3/24, 1.2.3.4/255.255.255.0, 1.8.0.0, 1.8.0.1' ),
 					),
 					'field_class' => [ 'regular-text', 'code-text', 'textarea-autosize' ],
 					'after'       => defined( 'GNETWORK_BLACKLIST_REMOTE_CONTENT' )

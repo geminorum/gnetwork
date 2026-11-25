@@ -277,6 +277,10 @@ class Provider extends Core\Base
 
 		try {
 
+			/**
+			 * @package `econea/nusoap`
+			 * @source https://github.com/contributte/nusoap
+			 */
 			$client = new \nusoap_client( $this->soap_wsdl, 'wsdl' );
 			$client->soap_defencoding = 'UTF-8'; // FIXME: test this!
 			$client->decode_utf8      = FALSE; // FIXME: test this!

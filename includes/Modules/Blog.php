@@ -246,7 +246,7 @@ class Blog extends gNetwork\Module
 				'description' => sprintf(
 					/* translators: `%s`: constant placeholder */
 					_x( 'Time in seconds that WordPress will save the currently editing posts. default is %s seconds.', 'Modules: Blog: Settings', 'gnetwork-admin' ),
-					Core\HTML::code( AUTOSAVE_INTERVAL )
+					Core\HTML::code( AUTOSAVE_INTERVAL ),
 				),
 				'min_attr'    => '20',
 				'default'     => '120',
@@ -316,7 +316,7 @@ class Blog extends gNetwork\Module
 			'after'       => ! empty( $GLOBALS['content_width'] ) && ! $this->options['content_width'] ? Settings::fieldAfterText( sprintf(
 				/* translators: `%s`: content width placeholder */
 				_x( 'Current is %s', 'Modules: Blog: Settings', 'gnetwork-admin' ),
-				Core\HTML::code( $GLOBALS['content_width'] )
+				Core\HTML::code( $GLOBALS['content_width'] ),
 			) ) : FALSE,
 		];
 
@@ -403,15 +403,15 @@ class Blog extends gNetwork\Module
 			'title'   => _x( 'Shortlink Type', 'Modules: Blog: Settings', 'gnetwork-admin' ),
 			'default' => 'numeric',
 			'values'  => [
-				'numeric'   => sprintf(
+				'numeric' => sprintf(
 					/* translators: `%s`: short-link type placeholder */
 					_x( 'Numeric (%s)', 'Modules: Blog: Settings', 'gnetwork-admin' ),
-					Core\URL::home( '123' )
+					Core\URL::home( '123' ),
 				),
 				'bijection' => sprintf(
 					/* translators: `%s`: short-link type placeholder */
 					_x( 'Alpha-Numeric (%s)', 'Modules: Blog: Settings', 'gnetwork-admin' ),
-					Core\URL::home( 'd3E' )
+					Core\URL::home( 'd3E' ),
 				),
 			],
 		];
@@ -647,7 +647,7 @@ class Blog extends gNetwork\Module
 
 	public function init_late_check()
 	{
-		// no need for redirect option check
+		// No need for redirect option check!
 		$this->blog_redirect( FALSE );
 	}
 
@@ -711,7 +711,7 @@ class Blog extends gNetwork\Module
 		return get_home_url();
 	}
 
-	public function set_content_width( $width )
+	public function set_content_width( int|string $width ): false|int
 	{
 		global $content_width;
 
@@ -721,7 +721,7 @@ class Blog extends gNetwork\Module
 		return $content_width = (int) $width;
 	}
 
-	public function export_wp()
+	public function export_wp(): void
 	{
 		// phpcs:ignore: Squiz.PHP.DiscouragedFunctions.Discouraged
 		@set_time_limit( 0 );
@@ -732,12 +732,12 @@ class Blog extends gNetwork\Module
 		$this->filter( 'wxr_export_skip_postmeta', 3, 12 );
 	}
 
-	public function export_wp_filename( $filename, $sitename, $date )
+	public function export_wp_filename( string $filename, string $sitename, string $date ): string
 	{
 		return Core\File::prepName( sprintf( '%s.xml', self::req( 'content', 'all' ) ) );
 	}
 
-	public function wxr_export_skip_postmeta( $skip, $metakey, $metaobject )
+	public function wxr_export_skip_postmeta( bool $skip, string $metakey, object $metaobject ): bool
 	{
 		return in_array( $metakey, [
 			'_edit_last',
@@ -747,10 +747,10 @@ class Blog extends gNetwork\Module
 			'_pingme',
 			'_encloseme',
 			'_trackbackme',
-		], TRUE ) ? TRUE : $skip;
+		], TRUE ) ?: $skip;
 	}
 
-	public function wp_headers( $headers )
+	public function wp_headers( array $headers ): array
 	{
 		unset( $headers['X-Pingback'] );
 		return $headers;

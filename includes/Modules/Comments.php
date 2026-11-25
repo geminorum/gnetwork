@@ -187,10 +187,10 @@ class Comments extends gNetwork\Module
 
 			foreach ( $textareas as $textarea => $buttons )
 				$this->scripts[] = 'quicktags({id:"'.$textarea.'",buttons:"'.implode( ',', $buttons ).'"});';
-				// $this->scripts[] = 'window.quicktags({id:"'.$textarea.'",buttons:"'.implode( ',', $buttons ).'"});';
+				// `$this->scripts[] = 'window.quicktags({id:"'.$textarea.'",buttons:"'.implode( ',', $buttons ).'"});';`
 
 			$this->scripts[] = 'QTags.addButton("quote","quote","<blockquote>","<\/blockquote>","quote");';
-			// $this->scripts[] = 'window.edButton("quote","quote","<blockquote>","</blockquote>","quote");';
+			// `$this->scripts[] = 'window.edButton("quote","quote","<blockquote>","</blockquote>","quote");';`
 
 			add_action( 'wp_footer', [ $this, 'print_scripts' ], 99 );
 			wp_enqueue_script( 'quicktags' );
@@ -233,9 +233,9 @@ class Comments extends gNetwork\Module
 			'akismet_history',
 			'akismet_user',
 			'akismet_user_result',
-			// 'akismet_error',
-			// 'akismet_as_submitted',
-			// 'akismet_pro_tip',
+			// `'akismet_error',`
+			// `'akismet_as_submitted',`
+			// `'akismet_pro_tip',`
 		];
 
 		if ( in_array( $meta_key, $to_filter ) )
@@ -401,7 +401,7 @@ class Comments extends gNetwork\Module
 				wp_die( sprintf(
 					/* translators: `%s`: comment links count */
 					_x( 'Comment has <strong>over %s links</strong>. Please reduce number of those.', 'Modules: Comments', 'gnetwork' ),
-					$this->links_limit
+					$this->links_limit,
 				) );
 
 			else
