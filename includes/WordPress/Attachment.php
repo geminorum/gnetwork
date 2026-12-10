@@ -17,9 +17,9 @@ class Attachment extends Core\Base
 	 * @return null|array
 	 */
 	public static function list(
-		mixed   $parent    = NULL,
-		?string $mime_type = NULL,
-		?array  $fallback  = [],
+		mixed             $parent    = NULL,
+		null|string|array $mime_type = NULL,
+		?array            $fallback  = [],
 	): ?array {
 
 		if ( ! $post = Post::get( $parent ) )
@@ -65,12 +65,12 @@ class Attachment extends Core\Base
 	/**
 	 * Retrieves the URL for editing a given attachment.
 	 *
-	 * @param int|object $attachment
+	 * @param mixed $attachment
 	 * @param array $extra
-	 * @param mixed $fallback
-	 * @return string
+	 * @param false|string $fallback
+	 * @return false|string
 	 */
-	public static function edit( $attachment, $extra = [], $fallback = FALSE )
+	public static function edit( mixed $attachment, array $extra = [], false|string $fallback = FALSE ): false|string
 	{
 		return Post::edit( $attachment, $extra, $fallback );
 	}
@@ -78,11 +78,11 @@ class Attachment extends Core\Base
 	/**
 	 * Retrieves mime type given an attachment ID or attachment object.
 	 *
-	 * @param null|int|object $attachment
-	 * @param mixed $fallback
-	 * @return string
+	 * @param mixed $attachment
+	 * @param false|string $fallback
+	 * @return false|string
 	 */
-	public static function type( $attachment = NULL, $fallback = FALSE )
+	public static function type( mixed $attachment = NULL, false|string $fallback = FALSE ): false|string
 	{
 		if ( $post = Post::get( $attachment ) )
 			return $post->post_mime_type;
@@ -93,17 +93,21 @@ class Attachment extends Core\Base
 	/**
 	 * Retrieves attachment title given an attachment ID or attachment object.
 	 *
-	 * @param null|int|object $attachment
-	 * @param null|string $fallback
+	 * @param mixed $attachment
+	 * @param null|false|string $fallback
 	 * @param bool $filter
-	 * @return string
+	 * @return null|false|string
 	 */
-	public static function title( $attachment = NULL, $fallback = NULL, $filter = TRUE )
-	{
+	public static function title(
+		mixed             $attachment = NULL,
+		null|false|string $fallback   = NULL,
+		bool              $filter     = TRUE,
+	): null|false|string {
+
 		return Post::title( $attachment, $fallback, $filter );
 	}
 
-	public static function caption( $attachment = NULL, $fallback = FALSE )
+	public static function caption( mixed $attachment = NULL, false|string $fallback = FALSE ): false|string
 	{
 		if ( $post = Post::get( $attachment ) )
 			return wp_get_attachment_caption( $post->ID );
@@ -115,11 +119,12 @@ class Attachment extends Core\Base
 	 * Retrieves attachment rest route given an attachment ID or attachment object.
 	 *
 	 * @param mixed $post
+	 * @param null|string $suffix
 	 * @return false|string $route
 	 */
-	public static function getRestRoute( mixed $post = NULL ): false|string
+	public static function getRestRoute( mixed $post = NULL, ?string $suffix = NULL ): false|string
 	{
-		return Post::getRestRoute( $post );
+		return Post::getRestRoute( $post, $suffix );
 	}
 
 	// old: `->get_attachment_urls()`

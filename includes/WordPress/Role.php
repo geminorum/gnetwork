@@ -37,7 +37,7 @@ class Role extends Core\Base
 		return get_role( $role ) ?: FALSE;
 	}
 
-	public static function capabilities( string $role, array|false $fallback = [] ): array|false
+	public static function capabilities( string $role, false|array $fallback = [] ): false|array
 	{
 		if ( ! $object = self::object( $role ) )
 			return $fallback;

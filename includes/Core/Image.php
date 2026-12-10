@@ -11,7 +11,7 @@ class Image extends Base
 	 *
 	 * @param string $filename
 	 * @param array $image_info
-	 * @return array|false
+	 * @return false|array
 	 */
 	public static function size( $filename, &$image_info = NULL )
 	{
@@ -258,7 +258,7 @@ class Image extends Base
 			$destination . '/favicon-48x48.png' => 48,
 		];
 
-		// Generate a 16px version internally for the ICO (no standalone PNG needed).
+		// Generate a `16px` version internally for the `ICO` (no standalone PNG needed).
 		$source_32 = $destination . '/favicon-32x32.png';
 		$ico_16_path = null;
 

@@ -6,7 +6,6 @@ use geminorum\gNetwork\Core;
 
 class Comment extends Core\Base
 {
-
 	/**
 	 * Retrieves comment data given a comment ID or comment object.
 	 * NOTE: simplified version of `get_comment()`
@@ -46,42 +45,10 @@ class Comment extends Core\Base
 		return FALSE;
 	}
 
-	/**
-	 * Retrieves meta-data for a given comment.
-	 *
-	 * @param mixed $comment
-	 * @param false|array $keys `false` for all meta
-	 * @param bool $single
-	 * @return false|array
-	 */
-	public static function getMeta( mixed $comment, array|false $keys = FALSE, bool $single = TRUE ): false|array
+	#[\Deprecated( 'USE `WordPress\CommentMeta::all()`' )]
+	public static function getMeta( mixed $comment, false|array $keys = FALSE, bool $single = TRUE ): false|array
 	{
-		if ( ! $comment = self::get( $comment ) )
-			return FALSE;
-
-		$list = [];
-
-		if ( FALSE === $keys ) {
-
-			if ( $single ) {
-
-				foreach ( (array) get_metadata( 'comment', $comment->comment_ID ) as $key => $meta )
-					$list[$key] = maybe_unserialize( $meta[0] );
-
-			} else {
-
-				foreach ( (array) get_metadata( 'comment', $comment->comment_ID ) as $key => $meta )
-					foreach ( $meta as $offset => $value )
-						$list[$key][$offset] = maybe_unserialize( $value );
-			}
-
-		} else {
-
-			foreach ( $keys as $key => $default )
-				$list[$key] = get_metadata( 'comment', $comment->comment_ID, $key, $single ) ?: $default;
-		}
-
-		return $list;
+		return CommentMeta::all( $comment, $keys, $single );
 	}
 
 	/**
@@ -95,7 +62,9 @@ class Comment extends Core\Base
 		if ( ! $comment = self::get( $comment ) )
 			return FALSE;
 
-		return sprintf( '/wp/v2/comments/%d', $comment->comment_ID );
+		return sprintf( '/wp/v2/comments/%d',
+			$comment->comment_ID,
+		);
 	}
 
 	public static function setKarma( int|string $karma, mixed $comment = NULL ): false|int
@@ -108,7 +77,7 @@ class Comment extends Core\Base
 		$result = $wpdb->update(
 			$wpdb->comments,
 			[ 'comment_karma' => $karma               ],
-			[ 'comment_ID'    => $comment->comment_ID ]
+			[ 'comment_ID'    => $comment->comment_ID ],
 		);
 
 		if ( FALSE === $result )

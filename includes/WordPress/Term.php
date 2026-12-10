@@ -71,10 +71,10 @@ class Term extends Core\Base
 	 * Retrieves the user capability for a given term.
 	 * NOTE: caches the results
 	 *
-	 * @param  mixed       $term
-	 * @param  null|string $capability
-	 * @param  int|null    $user_id
-	 * @param  bool        $fallback
+	 * @param mixed $term
+	 * @param null|string $capability
+	 * @param null|int $user_id
+	 * @param bool $fallback
 	 * @return bool
 	 */
 	public static function can( mixed $term, ?string $capability, ?int $user_id = NULL, bool $fallback = FALSE ): bool
@@ -118,12 +118,12 @@ class Term extends Core\Base
 	 * Retrieves term title given a term ID or term object.
 	 * @old `Taxonomy::getTermTitle()`
 	 *
-	 * @param int|object $term
-	 * @param string $fallback
+	 * @param mixed $term
+	 * @param null|false|string $fallback
 	 * @param bool $filter
 	 * @return string
 	 */
-	public static function title( $term, $fallback = NULL, $filter = TRUE )
+	public static function title( mixed $term, null|false|string $fallback = NULL, bool $filter = TRUE ): null|false|string
 	{
 		if ( ! $term = self::get( $term ) )
 			return '';
@@ -148,13 +148,13 @@ class Term extends Core\Base
 	 * Retrieves term parent titles given a term ID or term object.
 	 * NOTE: parent post-type can be different
 	 *
-	 * @param null|int|object $term
+	 * @param mixed $term
 	 * @param string $suffix
-	 * @param string|bool $linked
+	 * @param false|string $linked
 	 * @param string $separator
 	 * @return string
 	 */
-	public static function getParentTitles( $term, $suffix = '', $linked = FALSE, $separator = NULL )
+	public static function getParentTitles( mixed $term, string $suffix = '', false|string $linked = FALSE, ?string $separator = NULL ): string
 	{
 		if ( ! $term = self::get( $term ) )
 			return $suffix;
@@ -190,16 +190,22 @@ class Term extends Core\Base
 		if ( empty( $parents ) )
 			return $suffix;
 
-		return Strings::getJoined( array_reverse( $parents ), '', $suffix ? $separator.$suffix : '', '', $separator );
+		return Strings::getJoined(
+			array_reverse( $parents ),
+			'',
+			$suffix ? ( $separator.$suffix ) : '',
+			'',
+			$separator,
+		);
 	}
 
 	/**
 	 * Retrieves term taxonomy given a term ID or term object.
 	 *
-	 * @param null|int|string|object $term
-	 * @return string
+	 * @param mixed $term
+	 * @return false|string
 	 */
-	public static function taxonomy( $term )
+	public static function taxonomy( mixed $term ): false|string
 	{
 		if ( $object = self::get( $term ) )
 			return $object->taxonomy;
@@ -210,11 +216,11 @@ class Term extends Core\Base
 	/**
 	 * Retrieves term link given a term ID or term object.
 	 *
-	 * @param null|int|string|object $term
-	 * @param null|string $fallback
-	 * @return string
+	 * @param mixed $term
+	 * @param null|false|string $fallback
+	 * @return null|false|string
 	 */
-	public static function link( $term, $fallback = NULL )
+	public static function link( mixed $term, null|false|string $fallback = NULL ): null|false|string
 	{
 		if ( ! $term = self::get( $term ) )
 			return $fallback;
@@ -230,12 +236,12 @@ class Term extends Core\Base
 	 * @ref `get_edit_term_link()`
 	 * @old `WordPress::getEditTaxLink()`
 	 *
-	 * @param int|object $term
+	 * @param mixed $term
 	 * @param array $extra
-	 * @param mixed $fallback
-	 * @return string
+	 * @param null|false|string $fallback
+	 * @return null|false|string
 	 */
-	public static function edit( $term, $extra = [], $fallback = FALSE )
+	public static function edit( mixed $term, array $extra = [], null|false|string $fallback = FALSE ): null|false|string
 	{
 		if ( ! $term = self::get( $term ) )
 			return $fallback;
@@ -248,7 +254,12 @@ class Term extends Core\Base
 			'tag_ID'   => $term->term_id,
 		], $extra ), admin_url( 'term.php' ) );
 
-		return apply_filters( 'get_edit_term_link', $link, $term->term_id, $term->taxonomy, '' );
+		return apply_filters( 'get_edit_term_link',
+			$link,
+			$term->term_id,
+			$term->taxonomy,
+			'',
+		);
 	}
 
 	/**
@@ -257,18 +268,20 @@ class Term extends Core\Base
 	 *
 	 * @param mixed $term
 	 * @param array $extra
-	 * @param false|string $fallback
-	 * @return false|string
+	 * @param null|false|string $fallback
+	 * @return null|false|string
 	 */
-	public static function shortlink( mixed $term, $extra = [], false|string $fallback = FALSE ): false|string
+	public static function shortlink( mixed $term, $extra = [], null|false|string $fallback = FALSE ): null|false|string
 	{
 		if ( ! $term = self::get( $term ) )
 			return $fallback;
 
-		return add_query_arg( array_merge( [ 't' => $term->term_id ], $extra ), get_bloginfo( 'url' ) );
+		return add_query_arg( array_merge( [
+			't' => $term->term_id,
+		], $extra ), get_bloginfo( 'url' ) );
 	}
 
-	public static function endpointURL( string $endpoint, mixed $term, ?string $data = NULL, array $extra = [], false|string $fallback = FALSE ): false|string
+	public static function endpointURL( string $endpoint, mixed $term, ?string $data = NULL, array $extra = [], null|false|string $fallback = FALSE ): null|false|string
 	{
 		if ( ! $term = self::get( $term ) )
 			return $fallback;
@@ -289,16 +302,20 @@ class Term extends Core\Base
 	/**
 	 * Retrieves a contextual link given a term id or term object.
 	 *
-	 * @param null|int|object $term
+	 * @param mixed $term
 	 * @param null|string $context
 	 * @return false|string
 	 */
-	public static function overview( $term, $context = NULL )
+	public static function overview( mixed $term, ?string $context = NULL ): false|string
 	{
 		if ( ! $term = self::get( $term ) )
 			return FALSE;
 
-		$filtered = apply_filters( 'nucleus_term_overview_pre_link', NULL, $term, $context );
+		$filtered = apply_filters( 'nucleus_term_overview_pre_link',
+			NULL,
+			$term,
+			$context,
+		);
 
 		if ( ! is_null( $filtered ) )
 			return $filtered;
@@ -315,12 +332,12 @@ class Term extends Core\Base
 	/**
 	 * Generates HTML link for given term.
 	 *
-	 * @param null|int|string|object $term
+	 * @param mixed $term
 	 * @param null|false|string $title
-	 * @param bool|string $fallback
-	 * @return false|string
+	 * @param null|false|string $fallback
+	 * @return null|false|string
 	 */
-	public static function htmlLink( $term, $title = NULL, $fallback = FALSE )
+	public static function htmlLink( mixed $term, null|false|string $title = NULL, null|false|string $fallback = FALSE ): null|false|string
 	{
 		if ( ! $term = self::get( $term ) )
 			return $fallback;
@@ -335,9 +352,6 @@ class Term extends Core\Base
 		if ( FALSE === $title )
 			return $url;
 
-		if ( is_null( $title ) )
-			$title = sanitize_term_field( 'name', $term->name, $term->term_id, $term->taxonomy, 'display' );
-
 		return Core\HTML::tag( 'a', [
 			'href'  => $url,
 			'class' => [ '-term', '-term-link' ],
@@ -345,17 +359,23 @@ class Term extends Core\Base
 				'term_id'  => $term->term_id,
 				'taxonomy' => $term->taxonomy,
 			],
-		], $title );
+		], $title ?? sanitize_term_field(
+			'name',
+			$term->name,
+			$term->term_id,
+			$term->taxonomy,
+			'display',
+		) );
 	}
 
 	/**
 	 * Retrieves a contextual summary given a term ID or term object.
 	 *
-	 * @param null|int|object $term
+	 * @param mixed $term
 	 * @param null|string $context
 	 * @return false|array
 	 */
-	public static function summary( $term, $context = NULL )
+	public static function summary( mixed $term, ?string $context = NULL ): false|array
 	{
 		if ( ! $term = self::get( $term ) )
 			return FALSE;
@@ -393,13 +413,13 @@ class Term extends Core\Base
 	 * @param int $parent
 	 * @return false|int
 	 */
-	public static function exists( $term, $taxonomy = '', $parent = NULL )
+	public static function exists( int|string $term, string $taxonomy = '', ?int $parent = NULL ): false|int
 	{
 		if ( ! $term )
 			return FALSE;
 
 		if ( $exists = term_exists( $term, $taxonomy, $parent ) )
-			return $exists['term_id'];
+			return self::get( (int) $exists['term_id'] );
 
 		return FALSE;
 	}
@@ -408,10 +428,10 @@ class Term extends Core\Base
 	 * Checks if a term is publicly viewable.
 	 * @source: `is_term_publicly_viewable()` @since WP 6.1.0
 	 *
-	 * @param int|string|object $term
+	 * @param mixed $term
 	 * @return bool
 	 */
-	public static function viewable( $term )
+	public static function viewable( mixed $term ): bool
 	{
 		if ( ! $term = self::get( $term ) )
 			return FALSE;
@@ -425,12 +445,12 @@ class Term extends Core\Base
 	 * Also accepts term and taxonomy objects
 	 * and checks if it's a different taxonomy.
 	 *
-	 * @param int|object $term
-	 * @param string|object $taxonomy
+	 * @param mixed $term
+	 * @param mixed $taxonomy
 	 * @param bool $clean_taxonomy
 	 * @return bool
 	 */
-	public static function setTaxonomy( $term, $taxonomy, $clean_taxonomy = TRUE )
+	public static function setTaxonomy( mixed $term, mixed $taxonomy, bool $clean_taxonomy = TRUE ): bool
 	{
 		global $wpdb;
 
@@ -453,46 +473,13 @@ class Term extends Core\Base
 		return $success;
 	}
 
-	/**
-	 * Retrieves meta-data for a given term.
-	 * @OLD: `Taxonomy::getTermMeta()`
-	 *
-	 * @param object|int $term
-	 * @param bool|array $keys `false` for all meta
-	 * @param bool $single
-	 * @return array
-	 */
-	public static function getMeta( $term, $keys = FALSE, $single = TRUE )
+	#[\Deprecated( 'USE `WordPress\TermMeta::all()`' )]
+	public static function getMeta( mixed $term, false|array $keys = FALSE, bool $single = TRUE ): false|array
 	{
-		if ( ! $term = self::get( $term ) )
-			return FALSE;
-
-		$list = [];
-
-		if ( FALSE === $keys ) {
-
-			if ( $single ) {
-
-				foreach ( (array) get_metadata( 'term', $term->term_id ) as $key => $meta )
-					$list[$key] = maybe_unserialize( $meta[0] );
-
-			} else {
-
-				foreach ( (array) get_metadata( 'term', $term->term_id ) as $key => $meta )
-					foreach ( $meta as $offset => $value )
-						$list[$key][$offset] = maybe_unserialize( $value );
-			}
-
-		} else {
-
-			foreach ( $keys as $key => $default )
-				$list[$key] = get_metadata( 'term', $term->term_id, $key, $single ) ?: $default;
-		}
-
-		return $list;
+		return TermMeta::all( $term, $keys, $single );
 	}
 
-	public static function add( $term, $taxonomy, $sanitize = TRUE )
+	public static function add( mixed $term, string $taxonomy, mixed $sanitize = TRUE ): mixed
 	{
 		if ( ! Taxonomy::exists( $taxonomy ) )
 			return FALSE;
@@ -508,6 +495,17 @@ class Term extends Core\Base
 			$slug = $sanitize;
 
 		return wp_insert_term( $term, $taxonomy, [ 'slug' => $slug ] );
+	}
+
+	public static function prop( mixed $term, string $prop = 'name', ?string $fallback = '' ): ?string
+	{
+		if ( ! $term = self::get( $term ) )
+			return $fallback;
+
+		if ( isset( $term->{$prop} ) )
+			return $term->{$prop};
+
+		return $fallback;
 	}
 
 	/**
@@ -534,13 +532,14 @@ class Term extends Core\Base
 	/**
 	 * Retrieves term rest route given a term ID or term object.
 	 *
-	 * @param int|object $term_or_id
-	 * @param string $taxonomy
+	 * @param mixed $term
+	 * @param null|string $taxonomy
+	 * @param null|string $suffix
 	 * @return false|string
 	 */
-	public static function getRestRoute( mixed $term_or_id, ?string $taxonomy = NULL ): false|string
+	public static function getRestRoute( mixed $term, ?string $taxonomy = NULL, ?string $suffix = NULL ): false|string
 	{
-		if ( ! $term = self::get( $term_or_id, $taxonomy ?: '' ) )
+		if ( ! $term = self::get( $term, $taxonomy ?: '' ) )
 			return FALSE;
 
 		if ( ! $object = Taxonomy::object( $term ) )
@@ -549,31 +548,34 @@ class Term extends Core\Base
 		if ( ! $object->show_in_rest )
 			return FALSE;
 
-		return sprintf( '/%s/%s/%d',
+		return sprintf( '/%s/%s/%d%s',
 			$object->rest_namespace,
 			$object->rest_base ?: $object->name,
-			$term->term_id
+			$term->term_id,
+			$suffix ? sprintf( '/%s', trim( $suffix, '/' ) ) : '',
 		);
 	}
 
-	public static function image( $term, $context = NULL, $size = NULL, $thumbnail_id = NULL )
+	public static function image( mixed $term, ?string $context = NULL, mixed $size = NULL, ?int $thumbnail_id = NULL ): false|string
 	{
 		if ( ! $term = self::get( $term ) )
 			return FALSE;
 
-		$filtered = apply_filters( 'nucleus_term_image_pre_src', NULL, $term, $context, $size, $thumbnail_id );
+		$filtered = apply_filters( 'nucleus_term_image_pre_src',
+			NULL,
+			$term,
+			$context,
+			$size,
+			$thumbnail_id,
+		);
 
 		if ( ! is_null( $filtered ) )
 			return $filtered;
 
-		if ( is_null( $thumbnail_id ) )
-			$thumbnail_id = Taxonomy::getThumbnailID( $term->term_id );
-
-		if ( ! $thumbnail_id )
+		if ( ! $thumbnail_id ??= Taxonomy::getThumbnailID( $term->term_id ) )
 			return FALSE;
 
-		if ( is_null( $size ) )
-			$size = Media::getAttachmentImageDefaultSize( NULL, $term->taxonomy );
+		$size ??= Media::getAttachmentImageDefaultSize( NULL, $term->taxonomy );
 
 		if ( ! $image = image_downsize( $thumbnail_id, $size ) )
 			return FALSE;
@@ -586,18 +588,19 @@ class Term extends Core\Base
 
 	/**
 	 * Returns default term information to use when populating the `New Term` form.
-	 * @source `get_default_post_to_edit()`
 	 *
 	 * @param string $taxonomy
 	 * @return object
 	 */
-	public static function defaultToEdit( $taxonomy )
+	public static function defaultToEdit( string $taxonomy ): object
 	{
-		$term              = new \stdClass();
-		$term->taxonomy    = $taxonomy;
-		$term->term_id     = 0;
-		$term->count       = 0;
-		$term              = new \WP_Term( $term );
+		$term           = new \stdClass();
+		$term->taxonomy = $taxonomy;
+		$term->term_id  = 0;
+		$term->count    = 0;
+
+		$term = new \WP_Term( $term );
+
 		$term->parent      = (int)    esc_html( self::unslash( self::req( 'parent' ) ) );
 		$term->name        = (string) esc_html( self::unslash( self::req( 'name'   ) ) );
 		$term->slug        = (string) esc_html( self::unslash( self::req( 'slug'   ) ) );
@@ -614,7 +617,7 @@ class Term extends Core\Base
 	 * @param array $data
 	 * @return false|int
 	 */
-	public static function update( $term, $data = [] )
+	public static function update( mixed $term, array $data = [] ): false|int
 	{
 		if ( ! $term = self::get( $term ) )
 			return FALSE;
@@ -661,13 +664,13 @@ class Term extends Core\Base
 	/**
 	 * Performs term count update immediately.
 	 *
-	 * @param mixed $term_or_id
-	 * @param string $taxonomy
+	 * @param mixed $term
+	 * @param null|string $taxonomy
 	 * @return bool
 	 */
-	public static function updateCount( $term_or_id, $taxonomy = NULL )
+	public static function updateCount( mixed $term, ?string $taxonomy = NULL ): bool
 	{
-		if ( ! $term = self::get( $term_or_id, $taxonomy ?: '' ) )
+		if ( ! $term = self::get( $term, $taxonomy ?: '' ) )
 			return FALSE;
 
 		return wp_update_term_count_now( [ $term->term_id ], $term->taxonomy );
@@ -681,7 +684,7 @@ class Term extends Core\Base
 	 * @param string $target
 	 * @return false|object
 	 */
-	public static function updateTaxonomy( $term, $target )
+	public static function updateTaxonomy( mixed $term, string $target ): false|object
 	{
 		global $wpdb;
 
@@ -696,7 +699,7 @@ class Term extends Core\Base
 			[ 'taxonomy' => $target ],
 			[ 'term_taxonomy_id' => $term->term_id ],
 			[ '%s' ],
-			[ '%d' ]
+			[ '%d' ],
 		);
 
 		if ( ! $update )

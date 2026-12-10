@@ -923,7 +923,7 @@ class HTML extends Base
 
 	public static function linkStyleSheet(
 		string $url,
-		string|array|false $version = FALSE,
+		false|string|array $version = FALSE,
 		false|string $media = 'all',
 		bool $verbose = TRUE,
 	): true {
@@ -1058,7 +1058,7 @@ class HTML extends Base
 	}
 
 	// @REF: https://make.wordpress.org/core/2019/04/02/admin-tabs-semantic-improvements-in-5-2/
-	public static function tabsList( array|false $tabs, array $atts = [] ): bool
+	public static function tabsList( false|array $tabs, array $atts = [] ): bool
 	{
 		if ( empty( $tabs ) )
 			return FALSE;
@@ -1139,9 +1139,9 @@ class HTML extends Base
 	}
 
 	public static function tableList(
-		array|false $columns,
-		array $data = [],
-		array $atts = [],
+		false|array $columns,
+		array       $data = [],
+		array       $atts = [],
 	): string|bool {
 
 		if ( empty( $columns ) )
@@ -1155,9 +1155,11 @@ class HTML extends Base
 			'title'        => NULL,
 			'before'       => FALSE,
 			'after'        => FALSE,
+			'table_class'  => NULL,
 			'return_empty' => FALSE,   // Whether to return the empty results of data // NOTE: default is better to be `FALSE` for help the caller
 			'row_prep'     => FALSE,   // Callback to prep each row data
 			'row_class'    => FALSE,   // Callback to filter each row class
+			'row_id_prop'  => FALSE,   // Defines the property or key for current row
 			'callback'     => FALSE,   // for all cells
 			'sanitize'     => TRUE,    // using `sanitizeDisplay()`
 			'search'       => FALSE,   // 'before', // 'after', // FIXME: add search box
@@ -1192,7 +1194,11 @@ class HTML extends Base
 			echo '</div>';
 		}
 
-		echo '</div><table class="widefat fixed base-table-list"><thead><tr>';
+		echo '</div><table class="'.self::prepClass( [
+			'widefat',
+			'fixed',
+			'base-table-list',
+		], $args['table_class'] ).'"><thead><tr>';
 
 			foreach ( $columns as $key => $column ) {
 
@@ -1250,6 +1256,7 @@ class HTML extends Base
 				if ( FALSE === $row )
 					continue;
 
+				$row_data  = [];
 				$row_class = [ '-row', '-row-'.$index ];
 
 				if ( self::empty( $row ) )
@@ -1261,7 +1268,19 @@ class HTML extends Base
 				if ( $args['row_class'] )
 					$row_class = call_user_func_array( $args['row_class'], [ $row_class, $row, $index, $args ] );
 
-				echo '<tr class="'.self::prepClass( $row_class ).'">';
+				if ( $args['row_id_prop'] ) {
+
+					if ( is_object( $row ) && property_exists( $row, $args['row_id_prop'] ) )
+						$row_data['id'] = $row->{$args['row_id_prop']} ?: 'null';
+
+					else if ( is_array( $row ) && \array_key_exists( $args['row_id_prop'], $row ) )
+						$row_data['id'] = $row[$args['row_id_prop']] ?: 'null';
+
+					else
+						$row_data['id'] = 'null';
+				}
+
+				echo '<tr class="'.self::prepClass( $row_class ).'"'.self::propData( $row_data ).'>';
 
 				foreach ( $columns as $offset => $column ) {
 
@@ -1356,7 +1375,7 @@ class HTML extends Base
 						self::tableActions( call_user_func_array(
 							$actions,
 							// `( mixed $value, mixed $row, string|array $column, int|string $index, int|string $key, array $args )`
-							[ $value, $row, $column, $index, $key, $args ]
+							[ $value, $row, $column, $index, $key, $args ],
 						) );
 
 					echo '</'.$cell.'>';
@@ -1402,7 +1421,7 @@ class HTML extends Base
 		return $args['return_empty'] ? $empty : TRUE;
 	}
 
-	public static function tableActions( array|false $actions, $verbose = TRUE ): string|bool
+	public static function tableActions( false|array $actions, $verbose = TRUE ): string|bool
 	{
 		if ( ! $actions || ! is_array( $actions ) )
 			return FALSE;
@@ -1624,7 +1643,7 @@ class HTML extends Base
 	}
 
 	public static function menu(
-		array|false    $menu,
+		false|array    $menu,
 		callable|false $callback = FALSE,
 		string         $list     = 'ul',
 		false|string   $children = 'children',
@@ -1734,6 +1753,9 @@ class HTML extends Base
 
 		$icon ??= 'wordpress-alt';
 
+		if ( '' === $icon )
+			return '';
+
 		if ( ! Text::starts( $icon, 'dashicons-' ) )
 			$icon = self::dsh( 'dashicons', $icon );
 
@@ -1744,7 +1766,7 @@ class HTML extends Base
 		], $atts ), NULL );
 	}
 
-	public static function radioSelect( array|false $list, array $atts = [] ): string
+	public static function radioSelect( false|array $list, array $atts = [] ): string
 	{
 		$html = '';
 
@@ -1838,7 +1860,7 @@ class HTML extends Base
 	}
 
 	// TODO: support `optgroup`: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/optgroup
-	public static function dropdown( array|false $list, array $atts = [] ): string
+	public static function dropdown( false|array $list, array $atts = [] ): string
 	{
 		$html = '';
 
@@ -1907,7 +1929,7 @@ class HTML extends Base
 		], $html );
 	}
 
-	public static function multiSelect( array|false $list, array $atts = [] ): string
+	public static function multiSelect( false|array $list, array $atts = [] ): string
 	{
 		$html = '';
 

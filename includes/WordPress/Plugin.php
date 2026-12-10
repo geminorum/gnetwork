@@ -130,7 +130,7 @@ class Plugin extends Core\Base
 				$this->__url,
 				$this->__file,
 				$this->__ver,
-				$this->__hash
+				$this->__hash,
 			);
 	}
 

@@ -476,11 +476,11 @@ class PostType extends Core\Base
 
 	// TODO: use db query
 	public static function getRandomPostID(
-		string|array $posttype,
-		bool $has_thumbnail = FALSE,
-		bool $object = FALSE,
-		null|string|array $statuses = 'publish',
-	): false|int {
+		string|array      $posttype,
+		bool              $has_thumbnail = FALSE,
+		bool              $object        = FALSE,
+		null|string|array $statuses      = 'publish',
+	): false|int|object {
 
 		$args = [
 			'post_type'      => $posttype,
@@ -546,6 +546,18 @@ class PostType extends Core\Base
 		return $fallback;
 	}
 
+	public static function features( string|array $posttypes, string $feature, array $excluded = [] ): mixed
+	{
+		$supported = get_post_types_by_support( $feature );
+
+		foreach ( (array) $posttypes as $posttype )
+			if ( in_array( $posttype, $supported )
+				&& ! in_array( $posttype, $excluded ) )
+				return TRUE;
+
+		return FALSE;
+	}
+
 	public static function isThumbnail( int $attachment_id, ?string $metakey = '_thumbnail_id' ): false|array
 	{
 		if ( ! $attachment_id )
@@ -570,37 +582,41 @@ class PostType extends Core\Base
 
 	// Must add `add_thickbox()` for thick-box
 	// @SEE: `Scripts::enqueueThickBox()`
-	public static function htmlFeaturedImage( $post_id, $size = NULL, $link = TRUE, $metakey = NULL )
-	{
-		if ( is_null( $size ) )
-			$size = Media::getAttachmentImageDefaultSize( get_post_type( $post_id ) );
+	public static function htmlFeaturedImage(
+		int               $post_id,
+		null|string|array $size    = NULL,
+		bool              $link    = TRUE,
+		?string           $metakey = NULL,
+	): string {
 
 		return Media::htmlAttachmentImage(
 			self::getThumbnailID( $post_id, $metakey ),
-			$size,
+			$size ?? Media::getAttachmentImageDefaultSize( get_post_type( $post_id ) ),
 			$link,
-			[ 'post' => $post_id ],
-			'-featured'
+			[
+				'post' => $post_id,
+			],
+			'-featured',
 		);
 	}
 
-	public static function getThumbnailID( $post_id, $metakey = NULL )
+	public static function getThumbnailID( int $post_id, ?string $metakey = NULL ): false|int
 	{
 		if ( is_null( $metakey ) )
 			return get_post_thumbnail_id( $post_id );
 
-		if ( $metakey )
-			// NOTE: this is a core filter @since WP 5.9.0
-			// @old `geditorial_get_post_thumbnail_id`
-			return apply_filters( 'post_thumbnail_id',
-				( (int) get_post_meta( $post_id, $metakey, TRUE ) ) ?: FALSE,
-				get_post( $post_id )
-			);
+		if ( ! $metakey )
+			return FALSE;
 
-		return FALSE;
+		// @old `geditorial_get_post_thumbnail_id`
+		// NOTE: this is a core filter @since WP 5.9.0
+		return apply_filters( 'post_thumbnail_id',
+			( (int) get_post_meta( $post_id, $metakey, TRUE ) ) ?: FALSE,
+			get_post( $post_id ),
+		);
 	}
 
-	public static function supportBlocks( $posttype )
+	public static function supportBlocks( mixed $posttype ): bool
 	{
 		if ( ! function_exists( 'use_block_editor_for_post_type' ) )
 			return FALSE;
@@ -611,7 +627,7 @@ class PostType extends Core\Base
 		return use_block_editor_for_post_type( $object->name );
 	}
 
-	public static function current( $default = NULL )
+	public static function current( ?string $default = NULL ): ?string
 	{
 		global $post, $typenow, $pagenow, $current_screen;
 
@@ -665,7 +681,10 @@ class PostType extends Core\Base
 		if ( ! $object->show_in_rest )
 			return FALSE;
 
-		$route = sprintf( '/%s/%s', $object->rest_namespace, $object->rest_base );
+		$route = sprintf( '/%s/%s',
+			$object->rest_namespace,
+			$object->rest_base,
+		);
 
 		// NOTE: core filter
 		return apply_filters( 'rest_route_for_post_type_items', $route, $object );

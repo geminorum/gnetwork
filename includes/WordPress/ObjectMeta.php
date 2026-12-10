@@ -34,6 +34,32 @@ class ObjectMeta extends Core\Base
 		return count( $NucleusObjectMetaRegistry[static::META_TYPE] );
 	}
 
+	/**
+	 * Registers a meta key.
+	 *
+	 * It is recommended to register meta keys for a specific combination of
+	 * object type and object subtype. If passing an object subtype is omitted,
+	 * the meta key will be registered for the entire object type. However, it
+	 * can be partly overridden in case a more specific meta key of the same
+	 * name exists for the same object type and a subtype. If an object type
+	 * does not support any subtypes, such as blogs, users, or comments, you
+	 * should commonly call this function without passing a subtype.
+	 *
+	 * @param string $key
+	 * @param array $arguments
+	 * @return bool
+	 */
+	public static function register( string $key, false|array $arguments = [] ): bool
+	{
+		if ( ! $key )
+			return FALSE;
+
+		if ( FALSE === $arguments )
+			return FALSE;
+
+		return \register_meta( static::META_TYPE, $key, $arguments );
+	}
+
 	public static function get( string $key = '', mixed $object = NULL, mixed $default = NULL ): mixed
 	{
 		if ( ! $object = self::_getObject( $object ) )
@@ -78,6 +104,48 @@ class ObjectMeta extends Core\Base
 		return (bool) update_metadata( static::META_TYPE, $object->{static::OBJECT_ID_PROP}, $key, $value );
 	}
 
+	/**
+	 * Retrieves meta-data for a given object.
+	 * @OLD: `Post::getMeta()`
+	 * @OLD: `Taxonomy::getTermMeta()`
+	 * @OLD: `Term::getMeta()`
+	 * @OLD: `Comment::getMeta()`
+	 *
+	 * @param mixed $object
+	 * @param bool|array $keys `false` for all meta
+	 * @param bool $single
+	 * @return false|array
+	 */
+	public static function all( mixed $object, false|array $keys = FALSE, bool $single = TRUE ): false|array
+	{
+		if ( ! $object = self::_getObject( $object ) )
+			return FALSE;
+
+		$list = [];
+
+		if ( FALSE === $keys ) {
+
+			if ( $single ) {
+
+				foreach ( (array) get_metadata( static::META_TYPE, $object->{static::OBJECT_ID_PROP} ) as $key => $meta )
+					$list[$key] = maybe_unserialize( $meta[0] );
+
+			} else {
+
+				foreach ( (array) get_metadata( static::META_TYPE, $object->{static::OBJECT_ID_PROP} ) as $key => $meta )
+					foreach ( $meta as $offset => $value )
+						$list[$key][$offset] = maybe_unserialize( $value );
+			}
+
+		} else {
+
+			foreach ( $keys as $key => $default )
+				$list[$key] = get_metadata( static::META_TYPE, $object->{static::OBJECT_ID_PROP}, $key, $single ) ?: $default;
+		}
+
+		return $list;
+	}
+
 	// @REF: https://github.com/scribu/wp-custom-field-taxonomies
 	// FIXME: must limit to the selected post-types
 	// @OLD: `WordPress\Database::getPostMetaKeys()`
@@ -117,21 +185,24 @@ class ObjectMeta extends Core\Base
 		if ( ! $table = self::_dbtable() )
 			return [];
 
+		if ( ! $column = static::TABLE_ID_COLUMN ?? FALSE )
+			return [];
+
 		if ( absint( $limit ?: 0 ) )
 			$query = $wpdb->prepare( "
-				SELECT {static::TABLE_ID_COLUMN}, GROUP_CONCAT( meta_value ) as meta
+				SELECT {$column}, GROUP_CONCAT( meta_value ) as meta
 				FROM {$table}
 				WHERE meta_key = %s
-				GROUP BY {static::TABLE_ID_COLUMN}
+				GROUP BY {$column}
 				LIMIT %d
 			", $meta_key, (int) $limit );
 
 		else
 			$query = $wpdb->prepare( "
-				SELECT {static::TABLE_ID_COLUMN}, GROUP_CONCAT( meta_value ) as meta
+				SELECT {$column}, GROUP_CONCAT( meta_value ) as meta
 				FROM {$table}
 				WHERE meta_key = %s
-				GROUP BY {static::TABLE_ID_COLUMN}
+				GROUP BY {$column}
 			", $meta_key );
 
 		return $wpdb->get_results( $query );
@@ -247,8 +318,11 @@ class ObjectMeta extends Core\Base
 		if ( isset( $NucleusObjectMetaRegistry[static::META_TYPE][$key][$group][$value] ) )
 			return $NucleusObjectMetaRegistry[static::META_TYPE][$key][$group][$value];
 
+		if ( ! $column = static::TABLE_ID_COLUMN ?? FALSE )
+			return FALSE;
+
 		$query = $wpdb->prepare( "
-			SELECT {static::TABLE_ID_COLUMN}
+			SELECT {$column}
 			FROM {$table}
 			WHERE meta_key = %s
 			AND meta_value = %s
@@ -284,8 +358,11 @@ class ObjectMeta extends Core\Base
 		if ( ! $table = self::_dbtable() )
 			return FALSE;
 
+		if ( ! $column = static::TABLE_ID_COLUMN ?? FALSE )
+			return FALSE;
+
 		$query = $wpdb->prepare( "
-			SELECT {static::TABLE_ID_COLUMN}, meta_value
+			SELECT {$column}, meta_value
 			FROM {$table}
 			WHERE meta_key = %s
 			AND meta_value IN ( '".implode( "', '", esc_sql( $filtered ) )."' )

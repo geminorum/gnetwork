@@ -2199,7 +2199,7 @@ class Text extends Base
 	 *  will be composed of multiple graphemes instead of a single
 	 *  graphemes.
 	 *
-	 * @return array|false
+	 * @return false|array
 	 */
 	public static function splitGrapheme( string $string, int $length = 1 ): false|array
 	{

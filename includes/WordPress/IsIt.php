@@ -6,6 +6,11 @@ use geminorum\gNetwork\Core;
 
 class IsIt extends Core\Base
 {
+	public static function term( false|int|string|array $term = '' ): bool
+	{
+		return ( is_tax( $term ) || is_tag( $term ) || is_category( $term ) );
+	}
+
 	/**
 	 * Checks compatibility with the current WordPress version.
 	 * @source `is_wp_version_compatible()`

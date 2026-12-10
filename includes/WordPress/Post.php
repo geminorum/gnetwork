@@ -571,9 +571,10 @@ class Post extends Core\Base
 	 * Retrieves post rest route given a post ID or post object.
 	 *
 	 * @param mixed $post
+	 * @param null|string $suffix
 	 * @return false|string
 	 */
-	public static function getRestRoute( mixed $post = NULL ): false|string
+	public static function getRestRoute( mixed $post = NULL, ?string $suffix = NULL ): false|string
 	{
 		if ( ! $post = self::get( $post ) )
 			return FALSE;
@@ -584,10 +585,11 @@ class Post extends Core\Base
 		if ( ! $object->show_in_rest )
 			return FALSE;
 
-		return sprintf( '/%s/%s/%d',
+		return sprintf( '/%s/%s/%d%s',
 			$object->rest_namespace,
 			$object->rest_base ?: $object->name,
 			$post->ID,
+			$suffix ? sprintf( '/%s', trim( $suffix, '/' ) ) : '',
 		);
 	}
 
@@ -683,43 +685,10 @@ class Post extends Core\Base
 		);
 	}
 
-	/**
-	 * Retrieves meta-data for a given post.
-	 * TODO: migrate to `WordPress\ObjectMeta`
-	 *
-	 * @param mixed $post
-	 * @param bool|array $keys `false` for all meta
-	 * @param bool $single
-	 * @return false|array
-	 */
+	#[\Deprecated( 'USE `WordPress\PostMeta::all()`' )]
 	public static function getMeta( mixed $post, false|array $keys = FALSE, bool $single = TRUE ): false|array
 	{
-		if ( ! $post = self::get( $post ) )
-			return FALSE;
-
-		$list = [];
-
-		if ( FALSE === $keys ) {
-
-			if ( $single ) {
-
-				foreach ( (array) get_metadata( 'post', $post->ID ) as $key => $meta )
-					$list[$key] = maybe_unserialize( $meta[0] );
-
-			} else {
-
-				foreach ( (array) get_metadata( 'post', $post->ID ) as $key => $meta )
-					foreach ( $meta as $offset => $value )
-						$list[$key][$offset] = maybe_unserialize( $value );
-			}
-
-		} else {
-
-			foreach ( $keys as $key => $default )
-				$list[$key] = get_metadata( 'post', $post->ID, $key, $single ) ?: $default;
-		}
-
-		return $list;
+		return PostMeta::all( $post, $keys, $single );
 	}
 
 	/**

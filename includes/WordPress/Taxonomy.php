@@ -1461,10 +1461,10 @@ class Taxonomy extends Core\Base
 		}, self::listTerms( $taxonomy, 'all', $extra ) );
 	}
 
-	#[\Deprecated( 'USE `WordPress\Term::getMeta()`' )]
-	public static function getTermMeta( mixed $term, $keys = FALSE, $single = TRUE )
+	#[\Deprecated( 'USE `WordPress\TermMeta::all()`' )]
+	public static function getTermMeta( mixed $term, false|array $keys = FALSE, bool $single = TRUE ): false|array
 	{
-		return Term::getMeta( $term, $keys, $single );
+		return TermMeta::all( $term, $keys, $single );
 	}
 
 	public static function addSupport( string $taxonomy, string|array $features ): void
@@ -1594,7 +1594,10 @@ class Taxonomy extends Core\Base
 		if ( ! $object->show_in_rest )
 			return FALSE;
 
-		return sprintf( '/%s/%s', $object->rest_namespace, $object->rest_base );
+		return sprintf( '/%s/%s',
+			$object->rest_namespace,
+			$object->rest_base,
+		);
 	}
 
 	public static function disableTermCounting()

@@ -4,6 +4,8 @@ defined( 'ABSPATH' ) || die( header( 'HTTP/1.0 403 Forbidden' ) );
 
 class File extends Base
 {
+	const FS_CHMOD_DIR  = 0777 | 0755;
+	const FS_CHMOD_FILE = 0777 | 0644;
 
 	/**
 	 * Checks whether a file or directory exists.
@@ -634,7 +636,7 @@ class File extends Base
 	// @SEE: https://en.wikipedia.org/wiki/Binary_prefix
 	// @SEE: https://en.wikipedia.org/wiki/International_System_of_Units#Prefixes
 	// @USAGE: `File::prefixSI( disk_free_space( '.' ) )`
-	public static function prefixSI( $bytes, $poweroftwo = TRUE )
+	public static function prefixSI( int|float $bytes, bool $poweroftwo = TRUE ): string
 	{
 		if ( $poweroftwo ) {
 
@@ -724,9 +726,9 @@ class File extends Base
 		return TRUE;
 	}
 
-	public static function emptyDir( $path, $put_access_deny = FALSE )
+	public static function emptyDir( mixed $path, bool $put_access_deny = FALSE ): bool
 	{
-		if ( ! $path )
+		if ( ! $path = Text::force( $path ) )
 			return FALSE;
 
 		try {
@@ -941,102 +943,23 @@ class File extends Base
 		return TRUE;
 	}
 
-	// NOTE: WTF: this method has no use for any kind of data!
-	// @REF: https://www.hashbangcode.com/article/remove-last-line-file-php
-	public static function processCSVbyLine_STUPID( $file, $callback )
-	{
-		$handle = fopen( $file, 'r' );
-		$size   = filesize( $file );
-		$break  = FALSE;
-		$start  = FALSE;
-		$bite   = 50; // the number of bytes to look at
-
-		// Puts pointer to the end of the file
-		fseek( $handle, 0, SEEK_END );
-
-		while ( FALSE === $break && FALSE === $start ) {
-
-			$pos = ftell( $handle ); // get the current file position
-
-			if ( $pos < $bite ) {
-
-				// if the position is less than a bite then go to the start of the file
-				rewind( $handle );
-
-			} else {
-
-				// move back $bite characters into the file
-				fseek( $handle, -$bite, SEEK_CUR );
-			}
-
-			// read $bite characters of the file into a string
-			$string = fread( $handle, $bite )
-				or die ( "Can't read from file ".$file."." ); // FIXME
-
-			// if we happen to have read to the end of the file then we need to ignore
-			// the last line as this will be a newline character
-			if ( $pos + $bite >= $size)
-				$string = substr_replace( $string, '', -1 );
-
-			// since we `fread()` forward into the file we need to back up $bite characters
-			if ( $pos < $bite )
-				// if the position is less than a bite then go to the start of the file
-				rewind( $handle );
-			else
-				// move back $bite characters into the file
-				fseek( $handle, -$bite, SEEK_CUR );
-
-			// is there a line break in the string we read?
-			if ( is_int( $lb = strrpos( $string, "\n" ) ) ) {
-				// set $break to true so that we break out of the loop
-				$break = TRUE;
-				// the last line in the file is right after the line break
-				$line_end = ftell( $handle ) + $lb + 1;
-
-				self::_log( $line_end );
-			}
-
-			self::_log( $string );
-
-			// break out of the loop if we are at the beginning of the file
-			if ( 0 == ftell( $handle ) )
-				$start = TRUE;
-		}
-
-		if ( TRUE === $break ) {
-
-			// if we have found a line break then read the file into a string
-			// to writing without the last line
-			rewind( $handle );
-			$file_minus_lastline = fread( $handle, $line_end );
-
-			fclose( $handle );
-
-			// open the file in write mode and truncate it
-			$handle = fopen( $file, 'w+' );
-			fputs( $handle, $file_minus_lastline );
-			fclose( $handle );
-
-		} else {
-
-			// close the file, nothing else to do.
-			fclose( $handle );
-		}
-	}
-
 	// @REF: https://paulund.co.uk/html5-download-attribute
-	public static function download( string $path, ?string $name = NULL, string $mime = 'application/octet-stream' ): bool
-	{
+	public static function download(
+		string  $path,
+		?string $name = NULL,
+		string  $mime = 'application/octet-stream',
+	): bool {
+
 		if ( ! self::readable( $path ) )
 			return FALSE;
 
 		if ( ! is_file( $path ) )
 			return FALSE;
 
-		// @ini_set( 'zlib.output_compression', 'Off' );
-		// @ini_set( 'zlib.output_handler', '' );
-		// @ini_set( 'output_buffering', 'Off' );
-		// @ini_set( 'output_handler', '' );
+		// `@ini_set( 'zlib.output_compression', 'Off' );`
+		// `@ini_set( 'zlib.output_handler', '' );`
+		// `@ini_set( 'output_buffering', 'Off' );`
+		// `@ini_set( 'output_handler', '' );`
 
 		header( 'Content-Description: File Transfer' );
 		header( 'Pragma: public' ); // required
@@ -1089,7 +1012,7 @@ class File extends Base
 		return self::putContents(
 			$filename,
 			sprintf( '<?php return %s;', var_export( $data, TRUE ) ),
-			$path
+			$path,
 		);
 	}
 
@@ -1117,40 +1040,6 @@ class File extends Base
 			$filename.= '-'.$suffix;
 
 		return $filename;
-	}
-
-	// @REF: https://www.tutorialsmade.com/find-string-get-line-number-file-using-php/
-	public static function find_line_number_by_string( $filename, $search, $case_sensitive = FALSE )
-	{
-		$line_number = '';
-
-		if ( $file_handler = fopen( $filename, "r" ) ) {
-
-			$i = 0;
-
-			while ( $line = fgets( $file_handler ) ) {
-
-				$i++;
-
-				// case-sensitive is false by default
-				if ( FALSE === $case_sensitive ) {
-					$search = strtolower( $search );  //convert file and search string
-					$line   = strtolower( $line );    //to lowercase
-				}
-
-				// Finds the string and store it in an array.
-				if ( FALSE !== strpos( $line, $search ) )
-					$line_number.= $i.",";
-			}
-
-			fclose( $file_handler );
-
-		} else {
-
-			return "File not exists, Please check the file path or filename";
-		}
-
-		return $line_number ? substr( $line_number, 0, -1 ) : "No match found";
 	}
 
 	/**
@@ -1189,7 +1078,7 @@ class File extends Base
 
 	// @REF: https://htaccessbook.com/access-control-apache-2-4/
 	// @SEE: https://httpd.apache.org/docs/current/howto/access.html
-	public static function htaccessProtect()
+	public static function htaccessProtect(): string
 	{
 		return <<<HTACCESS
 <Files ~ ".*\..*">
@@ -1216,10 +1105,10 @@ class File extends Base
 HTACCESS;
 	}
 
-	public static function htaccessProtectLogs()
+	public static function htaccessProtectLogs(): string
 	{
 		return <<<HTACCESS
-# BEGIN PROTECT DIR
+# BEGIN PROTECT DIRECTORY
 Options -Indexes
 
 <FilesMatch "\.htaccess|debug\.log|error_log">
@@ -1243,7 +1132,7 @@ Options -Indexes
 		</IfModule>
 	</IfModule>
 </FilesMatch>
-# END PROTECT DIR
+# END PROTECT DIRECTORY
 HTACCESS;
 	}
 }
