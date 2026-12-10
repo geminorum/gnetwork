@@ -981,6 +981,9 @@ JS;
 		if ( ! current_user_can( $object->cap->delete_terms ) )
 			return;
 
+		if ( ! $this->filters( 'display_delete_empties', TRUE, $taxonomy, $object ) )
+			return;
+
 		echo $this->wrap_open( '-tab-tools-delete-empties card -toolbox-card' );
 			Core\HTML::h4( _x( 'Delete Empties', 'Modules: Taxonomy: Tab Tools', 'gnetwork-admin' ), 'title' );
 
@@ -1019,6 +1022,9 @@ JS;
 	public function tab_maintenance_content_delete_onesies( string $taxonomy, object $object ): void
 	{
 		if ( ! current_user_can( $object->cap->delete_terms ) )
+			return;
+
+		if ( ! $this->filters( 'display_delete_onesies', TRUE, $taxonomy, $object ) )
 			return;
 
 		echo $this->wrap_open( '-tab-tools-delete-onesies card -toolbox-card' );
