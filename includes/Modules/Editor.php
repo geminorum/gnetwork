@@ -32,7 +32,8 @@ class Editor extends gNetwork\Module
 
 		$this->filter( 'mce_css', 1, 999 );
 		$this->action( 'wp_enqueue_editor' );
-		$this->action( 'enqueue_block_assets' ); // or `enqueue_block_editor_assets`
+		$this->action( 'enqueue_block_editor_assets' );
+		$this->action( 'enqueue_block_assets' );
 	}
 
 	public function init_late()
@@ -70,11 +71,19 @@ class Editor extends gNetwork\Module
 		Scripts::enqueueScript( 'editor.all', [ 'jquery', 'media-editor', 'underscore' ] );
 	}
 
+	// NOTE: this is specifically for adding styles that impact the editor interface. (e.g., the block sidebar or toolbar)
+	public function enqueue_block_editor_assets()
+	{
+		wp_enqueue_style( static::BASE.'-editor-interface', GNETWORK_URL.'assets/css/editor.interface.css', [], GNETWORK_HASH );
+		wp_style_add_data( static::BASE.'-editor-interface', 'rtl', 'replace' );
+	}
+
 	// @REF: https://developer.wordpress.org/block-editor/tutorials/javascript/extending-the-block-editor/
+	// NOTE: this is for styling editor content
 	public function enqueue_block_assets()
 	{
-		wp_enqueue_style( static::BASE.'-blocks', GNETWORK_URL.'assets/css/editor.blocks.css', [], GNETWORK_HASH );
-		wp_style_add_data( static::BASE.'-blocks', 'rtl', 'replace' );
+		wp_enqueue_style( static::BASE.'-editor-blocks', GNETWORK_URL.'assets/css/editor.blocks.css', [], GNETWORK_HASH );
+		wp_style_add_data( static::BASE.'-editor-blocks', 'rtl', 'replace' );
 	}
 
 	public function wp_link_query_args( $query )
