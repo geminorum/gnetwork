@@ -14,10 +14,31 @@
 ////////////////////////////////////////////////////////////////////////////////
 #wpadminbar {
   li#wp-admin-bar-wp-logo {
-    > .ab-item .ab-icon::before {
-      content: "\f319" / '';
-      top: 3px;
+    > .ab-item {
+      width: 20px;
+
+      .ab-icon::before {
+        content: "\f319" / '';
+        top: 3px;
+      }
     }
+  }
+
+  .quicklinks li .blavatar {
+    display: inline-block;
+    vertical-align: middle;
+    /* stylelint-disable-next-line font-family-no-missing-generic-family-keyword */
+    font: 400 16px / 1 dashicons !important;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    color: #f0f0f1;
+  }
+
+  .quicklinks li div.blavatar::before,
+  .quicklinks li img.blavatar {
+    height: 16px;
+    width: 16px;
+    margin: 0 8px 2px -2px;
   }
 }
 
@@ -26,12 +47,16 @@
     li#wp-admin-bar-wp-logo {
       display: block; // on small screen core hides this
 
-      > .ab-item .ab-icon {
-        width: 46px; // same as height;
+      > .ab-item {
+        width: auto;
 
-        &::before {
-          top: -2px;
-          left: 0 #{"/*!rtl:2px;*/"};
+        .ab-icon {
+          width: 46px; // same as height;
+
+          &::before {
+            top: 5px;
+            left: #{"/*!rtl:2.5px*/"}0;
+          }
         }
       }
     }

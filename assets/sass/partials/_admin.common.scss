@@ -201,6 +201,11 @@ ul.categorychecklist {
 ////////////////////////////////////////////////////////////////////////////////
 
 #wpfooter {
+  p {
+    font-size: smaller;
+    line-height: $spacer;
+  }
+
   a.-powered {
     text-decoration: none;
     color: $gray-light;

@@ -15,6 +15,19 @@ $spacer: 1rem !default;
 table.wp-list-table, // WordPress Core
 table.base-table-list { // Plugin Core
 
+  .row-actions {
+    span.-row-action-icon {
+      font-size: unset;
+      font-weight: unset;
+      vertical-align: sub;
+      height: auto;
+      width: auto;
+
+      // &.dashicons {}
+      // &.-iconsvg {}
+    }
+  }
+
   .column-title {
 
     // a.row-title {}
@@ -152,6 +165,11 @@ table.wp-list-table { // WordPress Core
 
   .inline-edit-col {
     // .input-text-wrap {}
+    > ul.cat-checklist {
+      &:empty {
+        // display: none; // NOTE: the empty is usually not empty!
+      }
+    }
   }
 
   .inline-edit-row {
@@ -219,6 +237,59 @@ div.base-table-wrap {
     th {
       /*rtl:ignore*/
       text-align: left;
+    }
+  }
+
+  .postbox.-metabox-has-base-table & {
+    margin: -13px -13px 1rem -13px;
+
+    table.base-table-list {
+      tr th {
+        height: $spacer;
+      }
+
+      tr th,
+      tr td {
+        padding: 4px 5px;
+        font-size: smaller;
+      }
+
+      .row-actions {
+        font-size: xx-small;
+      }
+    }
+
+    th.-column.-thumbnail {
+      width: 50px;
+
+      span.-column-icon {
+        margin: 0 auto;
+
+        &::before {
+          content: "\f128";
+        }
+      }
+    }
+
+    td.-cell.-thumbnail {
+      // padding: 10px 0 0;
+      padding: 2px 0 0;
+      text-align: center;
+
+      a {
+        display: inline-block;
+
+        &:focus {
+          box-shadow: none !important;
+        }
+      }
+
+      img {
+        width: auto;
+        height: auto;
+        max-width: 46px; // WIDTH - padding horizontal
+        max-height: 133px; // 3:5
+      }
     }
   }
 }
@@ -415,6 +486,13 @@ table.base-table-list {
         /*rtl:ignore*/
         direction: ltr;
       }
+    }
+
+    &.-has-code {
+      /*rtl:ignore*/
+      direction: ltr;
+      /*rtl:ignore*/
+      text-align: left;
     }
   }
 

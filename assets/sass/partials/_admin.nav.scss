@@ -8,6 +8,9 @@
 // .wrap.-settings-wrap {} // only wants to affect ours!
 
 .nav-tab-wrapper {  // WordPress Core
+
+  overflow-x: clip;
+
   .nav-tab.-has-navicon,
   .nav-tab.-has-not-navicon {
     display: flex;

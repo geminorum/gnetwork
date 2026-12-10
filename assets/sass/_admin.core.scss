@@ -121,7 +121,7 @@ $spacer: 1rem !default;
           /* stylelint-disable-next-line font-family-no-missing-generic-family-keyword */
           font: 400 20px / 1.5 dashicons;
           display: inline-block;
-          padding: 5px 0 0 5px;
+          padding: 0 0 0 5px;
           vertical-align: top;
           -webkit-font-smoothing: antialiased;
         }
@@ -158,6 +158,14 @@ $spacer: 1rem !default;
     div.wrap > a.page-title-action.-has-icon:not(.-only-icon) {
       padding-left: 10px;
       padding-right: 10px;
+    }
+
+    #screen-options-link-wrap {
+      #show-settings-link {
+        &::before {
+          padding-top: 5px;
+        }
+      }
     }
   }
 
