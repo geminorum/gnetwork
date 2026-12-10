@@ -101,6 +101,21 @@
   },
   "cssnano": {
     "dev": {
+      "options": {},
+      "disable": [
+        "discardComments"
+      ]
+    },
+    "build": {
+      "options": {
+        "discardComments": {
+          "removeAll": true
+        }
+      }
+    }
+  },
+  "cssnano-old": {
+    "dev": {
       "preset": [
         "default", {
           "svgo": false,

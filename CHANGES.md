@@ -1,4 +1,8 @@
-### [3.19.1] - 2026-07-30
+# gNetwork Change Log
+All notable changes to this project will be documented in this file.
+This project adheres to [Semantic Versioning](http://semver.org/).
+
+## [3.19.1] - 2026-07-30
 * module/blog: remove privacy cleanup hook
 * module/commerce: filter for validate phone hook
 * module/debug: support new core constants
@@ -1338,7 +1342,6 @@
 * main/settings: new taxonomies field type
 * main/wordpress: helper instead of deprecated is super admin
 * main/utilities: more date helpers
-* main/utilities: api for [ipinfo.io](http://ipinfo.io/) via [DavidePastore/ipinfo](https://github.com/DavidePastore/ipinfo)
 * module/admin: check if register admin ui
 * module/admin: register menu only on blog admin
 * module/admin: context for localized strings on overview
