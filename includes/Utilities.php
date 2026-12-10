@@ -165,7 +165,7 @@ class Utilities extends Core\Base
 		$gNetworkMustache = new \Mustache\Engine( [
 			'template_class_prefix' => sprintf( '__%s_', static::BASE ),
 
-			'cache_file_mode' => FS_CHMOD_FILE,
+			'cache_file_mode' => self::const( 'FS_CHMOD_FILE', Core\File::FS_CHMOD_FILE ),
 			'cache'           => get_temp_dir(),   // $base.'assets/views/cache',
 
 			'loader'          => new \Mustache\Loader\FilesystemLoader( $base.'assets/views' ),

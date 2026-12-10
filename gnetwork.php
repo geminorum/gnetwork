@@ -53,7 +53,7 @@ if ( version_compare( GNETWORK_MIN_PHP, PHP_VERSION, '>=' ) ) {
 			GNETWORK_URL,
 			GNETWORK_FILE,
 			GNETWORK_VERSION,
-			GNETWORK_HASH
+			GNETWORK_HASH,
 		);
 	}
 

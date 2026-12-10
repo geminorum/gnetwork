@@ -101,7 +101,7 @@ class Support extends gNetwork\Module
 		$html = sprintf(
 			/* translators: `%s`: support provider name */
 			_x( 'Please use this form to report encountered bugs, issues and other support requests directly to %s.', 'Modules: Support', 'gnetwork-admin' ),
-			$this->get_option_fallback( 'provider_name', gNetwork()->brand( 'name' ) )
+			$this->get_option_fallback( 'provider_name', gNetwork()->brand( 'name' ) ),
 		);
 
 		$html.= ' '._x( 'Note that a response e-mail will be sent to the address associated with your profile.', 'Modules: Support', 'gnetwork-admin' );
@@ -196,7 +196,7 @@ class Support extends gNetwork\Module
 			/* translators: `%1$s`: site placeholder, `%2$s`: subject placeholder */
 			_x( '[%1$s] Support Ticket: %2$s', 'Modules: Support: Template', 'gnetwork' ),
 			'{{site}}',
-			'{{subject}}'
+			'{{subject}}',
 		);
 	}
 
@@ -205,7 +205,7 @@ class Support extends gNetwork\Module
 		$template = sprintf(
 			/* translators: `%s`: domain placeholder */
 			_x( 'A new support ticket has been submitted at %s. Details follow:', 'Modules: Support: Template', 'gnetwork' ),
-			'{{domain}}'
+			'{{domain}}',
 		);
 
 		$template.= "\n\n";
@@ -213,14 +213,14 @@ class Support extends gNetwork\Module
 			/* translators: `%1$s`: display name placeholder, `%2$s`: email placeholder */
 			_x( 'From: %1$s (%2$s)', 'Modules: Support: Template', 'gnetwork' ),
 			'{{display_name}}',
-			'{{email}}'
+			'{{email}}',
 		);
 
 		$template.= "\n";
 		$template.= sprintf(
 			/* translators: `%s`: topic placeholder */
 			_x( 'Related to: %s', 'Modules: Support: Template', 'gnetwork' ),
-			'{{topic}}'
+			'{{topic}}',
 		);
 
 		$template.= "\n\n";
@@ -232,13 +232,13 @@ class Support extends gNetwork\Module
 		$template.= sprintf(
 			/* translators: `%s`: domain placeholder */
 			_x( '%s &mdash; Technical Support', 'Modules: Support: Template', 'gnetwork' ),
-			'{{domain}}'
+			'{{domain}}',
 		);
 
 		return $template;
 	}
 
-	private function do_submit_report( $data )
+	private function do_submit_report( array $data )
 	{
 		$parsed = self::parsed( [
 			'report_subject' => _x( '[UNTITLED]', 'Modules: Support: Defaults', 'gnetwork' ),
@@ -282,7 +282,7 @@ class Support extends gNetwork\Module
 		return sprintf(
 			/* translators: `%s`: email address */
 			_x( 'E-mail could not be sent, please contact support directly: %s', 'Modules: Support: Ajax', 'gnetwork' ),
-			Settings::fieldAfterEmail( $email )
+			Settings::fieldAfterEmail( $email ),
 		);
 	}
 }

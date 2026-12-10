@@ -567,13 +567,17 @@ class Login extends gNetwork\Module
 		}
 	}
 
-	public function login_title( $login_title, $title )
+	public function login_title( string $login_title, string $title ): string
 	{
-		/* translators: %1$s: page title, %2$s: site name */
-		return sprintf( _x( '%1$s &lsaquo; %2$s', 'Modules: Login: HTML Title', 'gnetwork' ), $title, get_bloginfo( 'name', 'display' ) );
+		return sprintf(
+			/* translators: `%1$s`: page title, `%2$s`: site name */
+			_x( '%1$s &lsaquo; %2$s', 'Modules: Login: HTML Title', 'gnetwork' ),
+			$title,
+			get_bloginfo( 'name', 'display' ),
+		);
 	}
 
-	public function login_body_class( $classes, $action )
+	public function login_body_class( array $classes, $action ): array
 	{
 		if ( wp_is_mobile() )
 			$classes[] = 'mobile';

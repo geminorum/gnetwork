@@ -43,7 +43,7 @@ class ShortCodes extends gNetwork\Module
 
 	public function init_late()
 	{
-		// $this->register_blocktypes();
+		// `$this->register_blocktypes();`
 		$this->register_shortcodes();
 
 		if ( is_admin() ) {
@@ -51,9 +51,9 @@ class ShortCodes extends gNetwork\Module
 			add_action( 'gnetwork_tinymce_strings', [ $this, 'tinymce_strings' ] );
 
 			Admin::registerTinyMCE( 'gnetworkref', 'assets/js/tinymce/ref', 2 );
-			// Admin::registerTinyMCE( 'gnetworkemail', 'assets/js/tinymce/email', 2 );
-			// Admin::registerTinyMCE( 'gnetworksearch', 'assets/js/tinymce/search', 2 );
-			// Admin::registerTinyMCE( 'gnetworkgpeople', 'assets/js/tinymce/gpeople', 2 );
+			// `Admin::registerTinyMCE( 'gnetworkemail', 'assets/js/tinymce/email', 2 );`
+			// `Admin::registerTinyMCE( 'gnetworksearch', 'assets/js/tinymce/search', 2 );`
+			// `Admin::registerTinyMCE( 'gnetworkgpeople', 'assets/js/tinymce/gpeople', 2 );`
 
 		} else {
 
@@ -132,13 +132,13 @@ class ShortCodes extends gNetwork\Module
 			'reflist-m'   => 'shortcode_reflist_manual',
 			'qrcode'      => 'shortcode_qrcode',
 			'search'      => 'shortcode_search',
-			// 'last-edited' => 'shortcode_last_edited', // DEPRECATED: use Editorial `Modified` Module
-			// 'lastupdate'  => 'shortcode_last_edited', // DEPRECATED: use Editorial `Modified` Module
+			// `'last-edited' => 'shortcode_last_edited',` // DEPRECATED: use Editorial `Modified` Module
+			// `'lastupdate'  => 'shortcode_last_edited',` // DEPRECATED: use Editorial `Modified` Module
 			'redirect'    => 'shortcode_redirect',
 			'menu'        => 'shortcode_menu',
 			'post-title'  => 'shortcode_post_title',
-			// 'post-excerpt' => 'shortcode_post_excerpt', // TODO
-			// 'post-content'  => 'shortcode_post_content', // TODO: https://gist.github.com/wpscholar/84376bb44afabdfa9d93e83b0c87abb8
+			// `'post-excerpt' => 'shortcode_post_excerpt',` // TODO
+			// `'post-content'  => 'shortcode_post_content',` // TODO: https://gist.github.com/wpscholar/84376bb44afabdfa9d93e83b0c87abb8
 			'post-link'   => 'shortcode_permalink',
 			'permalink'   => 'shortcode_permalink',
 		];
@@ -275,7 +275,7 @@ class ShortCodes extends gNetwork\Module
 			'post_type'    => $args['type'],
 			'echo'         => FALSE,
 			'depth'        => 1,
-			// 'exclude'      => [],
+			// `'exclude'      => [],`
 			'title_li'     => '',
 			'item_spacing' => 'discard',
 			'sort_column'  => 'menu_order, post_title',
@@ -334,8 +334,8 @@ class ShortCodes extends gNetwork\Module
 		return self::shortcodeWrap( '<ul>'.$siblings.'</ul>', 'siblings', $args );
 	}
 
-	// FIXME: move to gEditorial Terms (using api)
-	// USAGE: [in-term tax="category" slug="uncategorized" order="menu_order" /]
+	// FIXME: move to `gEditorial` Terms (using API)
+	// USAGE: `[in-term tax="category" slug="uncategorized" order="menu_order" /]`
 	// EDITED: 4/5/2016, 5:03:30 PM
 	public function shortcode_in_term( string|array|null $atts = [], ?string $content = NULL, string $tag = '' ): mixed
 	{
@@ -356,7 +356,7 @@ class ShortCodes extends gNetwork\Module
 			'future'        => 'off',
 			'li_link'       => TRUE,
 			'li_before'     => '',
-			'li_title'      => '', // use %s for post title
+			'li_title'      => '', // use `%s` for post title
 			'li_anchor'     => 'post-',
 			'order_before'  => FALSE,
 			'order_sep'     => ' - ',
@@ -373,8 +373,8 @@ class ShortCodes extends gNetwork\Module
 		if ( FALSE === $args['context'] )
 			return NULL;
 
-		// if ( ! is_singular( $args['type'] ) )
-		// 	return $content;
+		// `if ( ! is_singular( $args['type'] ) )`
+		// 	`return $content;`
 
 		$error = $term = FALSE;
 		$html  = $tax_query = '';
@@ -606,7 +606,7 @@ class ShortCodes extends gNetwork\Module
 		return self::shortcodeWrap( wp_nav_menu( $menu ), 'menu', $args );
 	}
 
-	public function block_post_title_render_callback( $attributes, $content )
+	public function block_post_title_render_callback( array $attributes, ?string $content ): string
 	{
 		if ( empty( $attributes['post'] ) )
 			$attributes['post'] = self::req( 'post_id', get_post() );
@@ -815,7 +815,7 @@ class ShortCodes extends gNetwork\Module
 	{
 		$args = WordPress\ShortCode::attributes( [
 			'id'        => FALSE,      // attachment id
-			'src'       => FALSE,      // raw url
+			'src'       => FALSE,      // raw URL
 			'link'      => NULL,       // `page`/`parent`/`image`/`FALSE`
 			'size'      => 'medium',
 			'width'     => FALSE,
@@ -868,7 +868,7 @@ class ShortCodes extends gNetwork\Module
 
 				} else if ( in_array( $args['link'], [ 'full', 'image', 'parent', 'page' ], TRUE ) ) {
 
-					// $arg['link'] = FALSE; // NOTE: allows for custom links
+					// `$arg['link'] = FALSE;` // NOTE: allows for custom links
 				}
 			}
 		}
@@ -1005,7 +1005,7 @@ class ShortCodes extends gNetwork\Module
 		return self::shortcodeWrap( $html, 'thickbox', $args, FALSE );
 	}
 
-	// [email subject="Email Subject"]you@you.com[/email]
+	// `[email subject="Email Subject"]you@you.com[/email]`
 	// http://www.cubetoon.com/2008/how-to-enter-line-break-into-mailto-body-command/
 	// https://css-tricks.com/snippets/html/mailto-links/
 	public function shortcode_email( string|array|null $atts = [], ?string $content = NULL, string $tag = '' ): mixed
@@ -1212,7 +1212,7 @@ class ShortCodes extends gNetwork\Module
 	{
 		$args = WordPress\ShortCode::attributes( [
 			'key'      => NULL,
-			// 'template' => 'https://spreadsheets.google.com/embeddedform?formkey=%s',
+			// `'template' => 'https://spreadsheets.google.com/embeddedform?formkey=%s',`
 			'template' => 'https://docs.google.com/forms/d/e/%s/viewform?embedded=true',
 			'width'    => '760', // google form def
 			'height'   => '500', // google form def
@@ -1313,8 +1313,8 @@ class ShortCodes extends gNetwork\Module
 			'url'      => FALSE,
 			'title'    => NULL,  // NULL to fallback to attachment title
 			'width'    => FALSE, // default is the full width
-			'height'   => FALSE, // '960px',
-			'view'     => FALSE, // 'FitV', // 'FitH',
+			'height'   => FALSE, // `'960px',`
+			'view'     => FALSE, // `'FitV', // 'FitH',`
 			/* translators: `%s`: download URL */
 			'fallback' => _x( 'It appears you don\'t have Adobe Reader or PDF support in this web browser. <a href="%s">Click here to download the PDF</a>.', 'Modules: ShortCodes: Defaults', 'gnetwork' ),
 			/* translators: `%s`: download URL */
@@ -1498,7 +1498,7 @@ class ShortCodes extends gNetwork\Module
 		return self::shortcodeWrap( $html, 'csv', $args );
 	}
 
-	public function default_csv_callback( $data, $title = NULL, $fallback = '' )
+	public function default_csv_callback( array $data, ?string $title = NULL, string $fallback = '' ): string
 	{
 		return $data ? Core\HTML::escape( apply_filters( 'html_format_i18n', $data ) ) : $fallback;
 	}
@@ -1568,7 +1568,7 @@ class ShortCodes extends gNetwork\Module
 
 		$args = WordPress\ShortCode::attributes( [
 			'url'       => FALSE,
-			// 'url_text'  => is_rtl() ? '[&#8620;]' : '[&#8619;]',
+			// `'url_text'  => is_rtl() ? '[&#8620;]' : '[&#8619;]',`
 			'url_text'  => is_rtl()
 				? '<svg width="16" height="16" fill="currentColor" style="vertical-align:middle" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm10.096 8.803a.5.5 0 1 0 .707-.707L6.707 6h2.768a.5.5 0 1 0 0-1H5.5a.5.5 0 0 0-.5.5v3.975a.5.5 0 0 0 1 0V6.707z"/></svg>'   // @source https://icons.getbootstrap.com/icons/arrow-up-left-square/
 				: '<svg width="16" height="16" fill="currentColor" style="vertical-align:middle" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm5.854 8.803a.5.5 0 1 1-.708-.707L9.243 6H6.475a.5.5 0 1 1 0-1h3.975a.5.5 0 0 1 .5.5v3.975a.5.5 0 1 1-1 0V6.707z"/></svg>', // @source https://icons.getbootstrap.com/icons/arrow-up-right-square/
@@ -1654,7 +1654,7 @@ class ShortCodes extends gNetwork\Module
 			'number'       => FALSE,
 			'number_after' => '.&nbsp;',
 			'back'         => TRUE,
-			// 'back_text'    => is_rtl() ? '[&#10532;]' : '[&#10531;]', // '[&#8618;]' : '[&#8617;]',
+			// `'back_text'    => is_rtl() ? '[&#10532;]' : '[&#10531;]', // '[&#8618;]' : '[&#8617;]',`
 			'back_text'    => '<svg width="16" height="16" fill="currentColor" style="vertical-align:middle" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M15 2a1 1 0 0 0-1-1H2a1 1 0 0 0-1 1v12a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1zM0 2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm8.5 9.5a.5.5 0 0 1-1 0V5.707L5.354 7.854a.5.5 0 1 1-.708-.708l3-3a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1-.708.708L8.5 5.707z"/></svg>', // @source https://icons.getbootstrap.com/icons/arrow-up-square/
 			'back_title'   => _x( 'Back to Text', 'Shortcodes Module: Defaults', 'gnetwork' ),
 			'context'      => NULL,
@@ -1713,12 +1713,12 @@ class ShortCodes extends gNetwork\Module
 			echo $this->shortcode_reflist( [], NULL, 'reflist' );
 	}
 
-	public function amp_post_article_footer_meta( $parts )
+	public function amp_post_article_footer_meta( array $parts ): array
 	{
 		return array_merge( [ $this->classs( 'reference' ) ], $parts );
 	}
 
-	public function amp_post_template_file( $file, $type, $post )
+	public function amp_post_template_file( string $file, string $type, $post )
 	{
 		if ( $this->classs( 'reference' ) !== $type )
 			return $file;
@@ -1730,7 +1730,7 @@ class ShortCodes extends gNetwork\Module
 	}
 
 	// Appends ref to table of contents on `gEditorial` Headings
-	public function headings_toc( $toc )
+	public function headings_toc( array $toc ): array
 	{
 		if ( empty( $toc ) || count( $toc ) < 2 )
 			return $toc;
@@ -1754,8 +1754,8 @@ class ShortCodes extends gNetwork\Module
 		if ( is_null( $content ) || ! is_singular() || WordPress\IsIt::xml() || WordPress\IsIt::rest() )
 			return NULL;
 
-		// [ref-m id="0" caption="Caption Title"]
-		// [ref-m 0 "Caption Title"]
+		// `[ref-m id="0" caption="Caption Title"]`
+		// `[ref-m 0 "Caption Title"]`
 		if ( isset( $atts['id'] ) ) {
 
 			$args = WordPress\ShortCode::attributes( [
@@ -1769,7 +1769,7 @@ class ShortCodes extends gNetwork\Module
 			if ( FALSE === $args['context'] )
 				return NULL;
 
-		} else { // [ref-m 0]
+		} else { // `[ref-m 0]`
 
 			$args['id']            = isset( $atts[0] ) ? $atts[0] : FALSE;
 			$args['title']         = isset( $atts[1] ) ? $atts[1] : _x( 'See the Footnote', 'Shortcodes Module: Defaults', 'gnetwork' );
@@ -1789,8 +1789,8 @@ class ShortCodes extends gNetwork\Module
 		if ( WordPress\IsIt::xml() || WordPress\IsIt::rest() )
 			return NULL;
 
-		// [reflist-m id="0" caption="Caption Title"]
-		// [reflist-m 0 "Caption Title"]
+		// `[reflist-m id="0" caption="Caption Title"]`
+		// `[reflist-m 0 "Caption Title"]`
 		if ( isset( $atts['id'] ) ) {
 
 			$args = WordPress\ShortCode::attributes( [
@@ -1798,7 +1798,7 @@ class ShortCodes extends gNetwork\Module
 				'title'         => _x( 'See the Footnote', 'Shortcodes Module: Defaults', 'gnetwork' ),
 				'class'         => 'ref-anchor',
 				'format_number' => TRUE,
-				'back'          => is_rtl() ? '[&#8618;]' : '[&#8617;]', //'&uarr;',
+				'back'          => is_rtl() ? '[&#8618;]' : '[&#8617;]', // `'&uarr;',`
 				'context'       => NULL,
 				'wrap'          => TRUE,
 			], $atts, $tag );
@@ -1806,7 +1806,8 @@ class ShortCodes extends gNetwork\Module
 			if ( FALSE === $args['context'] )
 				return NULL;
 
-		} else { // [reflist-m 0]
+		} else { // `[reflist-m 0]`
+
 			$args['id']            = $atts[0];
 			$args['title']         = isset( $atts[1] ) ? $atts[1] : _x( 'See the Footnote', 'Shortcodes Module: Defaults', 'gnetwork' );
 			$args['class']         = isset( $atts[2] ) ? $atts[2] : 'ref-anchor';
@@ -1820,8 +1821,8 @@ class ShortCodes extends gNetwork\Module
 			Scripts::enqueueScript( 'front.cite' );
 
 		return '<span>'.( $args['format_number'] ? Core\Number::localize( $args['id'] ) : $args['id'] ).$args['after_number']
-				.'<span class="ref-backlink"><a href="#citeref-'.$args['id'].'-m" class="cite-scroll">'.$args['back']
-				.'</a></span><span class="ref-text"><span class="citation" id="citenote-'.$args['id'].'-m">&nbsp;</span></span></span>';
+			.'<span class="ref-backlink"><a href="#citeref-'.$args['id'].'-m" class="cite-scroll">'.$args['back']
+			.'</a></span><span class="ref-text"><span class="citation" id="citenote-'.$args['id'].'-m">&nbsp;</span></span></span>';
 	}
 
 	public function shortcode_person( string|array|null $atts = [], ?string $content = NULL, string $tag = '' ): mixed

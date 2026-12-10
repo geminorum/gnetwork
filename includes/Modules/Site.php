@@ -393,7 +393,7 @@ class Site extends gNetwork\Module
 	}
 
 	// FIXME: customize the list
-	public static function tableUserSites( $blogs, $title = NULL )
+	public static function tableUserSites( array $blogs, ?string $title = NULL ): string
 	{
 		$html = '';
 
@@ -418,7 +418,7 @@ class Site extends gNetwork\Module
 
 	// TODO: on signup form: http://stackoverflow.com/a/10372861
 	// @REF: https://core.trac.wordpress.org/ticket/41333
-	public function wp_initialize_site( $new_site, $args )
+	public function wp_initialize_site( object $new_site, $args )
 	{
 		WordPress\SwitchSite::to( $new_site->id );
 
@@ -433,7 +433,7 @@ class Site extends gNetwork\Module
 			'use_smilies'            => FALSE,
 			'comments_notify'        => FALSE,
 			'moderation_notify'      => FALSE,
-			// 'admin_email'            => get_network_option( NULL, 'admin_email' ), // FIXME: only when created by super admin
+			// `'admin_email'            => get_network_option( NULL, 'admin_email' ),` // FIXME: only when created by super admin
 		] );
 
 		foreach ( $new_blog_options as $new_blog_option_key => $new_blog_option )
@@ -467,9 +467,9 @@ class Site extends gNetwork\Module
 		Utilities::redirect404();
 	}
 
-	public function get_header( $name )
+	public function get_header( ?string $name ): void
 	{
-		if ( 'wp-signup' == $name ) {
+		if ( 'wp-signup' === $name ) {
 
 			remove_action( 'wp_head', 'wpmu_signup_stylesheet' );
 
@@ -478,7 +478,7 @@ class Site extends gNetwork\Module
 					Utilities::linkStyleSheet( 'front.signup' );
 				} );
 
-		} else if ( 'wp-activate' == $name ) {
+		} else if ( 'wp-activate' === $name ) {
 
 			remove_action( 'wp_head', 'wpmu_activate_stylesheet' );
 
@@ -489,7 +489,7 @@ class Site extends gNetwork\Module
 		}
 	}
 
-	public function allowed_redirect_hosts( $hosts )
+	public function allowed_redirect_hosts( array $hosts ): array
 	{
 		static $sites = NULL;
 
@@ -510,12 +510,12 @@ class Site extends gNetwork\Module
 		'stylesheet',
 		'active_plugins',
 		'post_count', // TODO: attachment count: must count media beforehand!
-		// 'blog_charset',
-		// 'blog_public',
-		// 'db_version',
-		// 'db_upgraded',
-		// 'users_can_register',
-		// 'wp_user_roles',
+		// `'blog_charset',`
+		// `'blog_public',`
+		// `'db_version',`
+		// `'db_upgraded',`
+		// `'users_can_register',`
+		// `'wp_user_roles',`
 	];
 
 	private function setup_meta_sync()
@@ -532,14 +532,16 @@ class Site extends gNetwork\Module
 
 		// WORKING but DISABLED
 		// this will bypass blog options to use site meta table
-		// foreach ( $this->get_filters() as $filter )
-		// 	add_filter( 'pre_option_'.$filter, [ $this, 'pre_get_option' ], 1, 2 );
-		// $this->action( 'switch_blog' );
-		// $this->filter( 'the_sites' );
-		// $this->filter( 'sites_clauses', 2 );
+		/*** ```
+		foreach ( $this->get_filters() as $filter )`
+			add_filter( 'pre_option_'.$filter, [ $this, 'pre_get_option' ], 1, 2 );
+		$this->action( 'switch_blog' );
+		$this->filter( 'the_sites' );
+		$this->filter( 'sites_clauses', 2 );
+		``` ***/
 	}
 
-	public function pre_get_option( $value, $option )
+	public function pre_get_option( mixed $value, string $option ): mixed
 	{
 		$meta = get_site_meta( get_current_blog_id(), $option, TRUE );
 
@@ -558,7 +560,7 @@ class Site extends gNetwork\Module
 		return $value;
 	}
 
-	public function update_sitemeta( $value, $option )
+	public function update_sitemeta( mixed $value, string $option ): mixed
 	{
 		if ( ! $this->check_option( $option ) || FALSE == $value )
 			return $value;

@@ -425,7 +425,7 @@ JS;
 		$this->actions( 'term_tab_extra_content', $taxonomy, $object, $term );
 	}
 
-	private function _setup_screen_taxonomy_tabs( $screen )
+	private function _setup_screen_taxonomy_tabs( object $screen ): bool
 	{
 		if ( 'edit-tags' != $screen->base || empty( $screen->taxonomy ) )
 			return FALSE;
@@ -445,7 +445,7 @@ JS;
 
 			$this->action_self( 'tab_maintenance_content', 2, 12, 'delete_empties' );
 
-			if ( ! $object->hierarchical ) // Allows category types to be onesies!
+			if ( ! $object->hierarchical ) // Allows category types to be `onesies`!
 				$this->action_self( 'tab_maintenance_content', 2, 12, 'delete_onesies' );
 		}
 
@@ -454,13 +454,15 @@ JS;
 		// $this->action_self( 'tab_extra_content', 2, 32, 'i18n_reports' ); // FIXME
 
 		$this->action_self( 'tab_console_content', 2, 12, 'taxonomy_object' );
+
+		return TRUE;
 	}
 
 	private function get_taxonomy_tabs( string $taxonomy ): array
 	{
 		$tabs = [];
 
-		// $tabs['search'] = [ 'title' => _x( 'Search', 'Modules: Taxonomy: Tab Title', 'gnetwork-admin' ), , 'callback' => NULL ]; // FIXME
+		// `$tabs['search'] = [ 'title' => _x( 'Search', 'Modules: Taxonomy: Tab Title', 'gnetwork-admin' ), , 'callback' => NULL ];` // FIXME
 
 		if ( $this->hooked( 'tab_maintenance_content' ) )
 			$tabs['maintenance'] = [ 'title' => _x( 'Maintenance', 'Modules: Taxonomy: Tab Title', 'gnetwork-admin' ), 'callback' => NULL ];
@@ -708,7 +710,7 @@ JS;
 	}
 
 	/**
-	 * Handles onesie terms deletion.
+	 * Handles `onesie` terms deletion.
 	 *
 	 * @param string $taxonomy
 	 * @param null|array $term_ids
@@ -800,7 +802,7 @@ JS;
 		return $count;
 	}
 
-	// TODO: ajax search
+	// TODO: Ajax search
 	// TODO: suggestion: misspelled
 	// TODO: suggestion: i18n variations
 	public function callback_tab_content_search( string $taxonomy, string $tab, object $object ): void
@@ -1039,7 +1041,7 @@ JS;
 
 					Core\HTML::desc( Utilities::getCounted( $count,
 						/* translators: `%s`: number of one-count terms */
-						_nx( 'Confirm deletion of %s one-count term.', 'Confirm deletion of %s one-count terms.', $count, 'Modules: Taxonomy: Tab Tools', 'gnetwork-admin' )
+						_nx( 'Confirm deletion of %s one-count term.', 'Confirm deletion of %s one-count terms.', $count, 'Modules: Taxonomy: Tab Tools', 'gnetwork-admin' ),
 					) );
 
 					if ( $object->hierarchical )
@@ -1135,7 +1137,7 @@ JS;
 // @REF: https://github.com/scribu/wp-term-management-tools
 // @REF: https://wordpress.org/plugins/term-management-tools/
 
-	private function _setup_screen_management_tools( $screen )
+	private function _setup_screen_management_tools( object $screen ): bool
 	{
 		if ( 'term' == $screen->base ) {
 

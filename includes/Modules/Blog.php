@@ -498,7 +498,7 @@ class Blog extends gNetwork\Module
 			$this->action( 'wp', 0, 40 );
 			$this->filter( 'wp_headers', 1, 9, 'ssl' );
 			$this->action( 'wp_print_scripts' );
-			// `$this->action( 'rest_api_init', 0, -999 );` // WTF: redirects in `POST` is discouraged
+			// `$this->action( 'rest_api_init', 0, -999 );` // !WTF: redirects in `POST` is discouraged
 			$this->filter( 'wp_get_attachment_url', 2, -999 );
 			$this->filter_true( 'wp_should_replace_insecure_home_url' );
 
@@ -819,10 +819,10 @@ class Blog extends gNetwork\Module
 	}
 
 	/**
-	 * Adds an HSTS header to the response.
+	 * Adds an `HSTS` header to the response.
 	 * @source https://github.com/GoogleChromeLabs/pwa-wp/wiki/HTTPS
 	 *
-	 * HSTS header (HTTP Strict-Transport-Security) indicates to the browser
+	 * `HSTS` header (HTTP Strict-Transport-Security) indicates to the browser
 	 * to only load the site with HTTPS, not HTTP.
 	 * @ref https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Strict-Transport-Security
 	 *
@@ -840,16 +840,16 @@ class Blog extends gNetwork\Module
 		if ( WordPress\IsIt::amp() )
 			return;
 
-		echo "<script>if(document.location.protocol!='https:'){document.location=document.URL.replace(/^http:/i,'https:');}</script>";
+		// NOTE: only if its `http` i.e. not the other protocols like `file`!
+		echo "<script>if(document.location.protocol==='http:'){document.location=document.URL.replace(/^http:/i,'https:');}</script>";
 	}
 
-	public function wp_get_attachment_url( $url, $post_ID )
+	public function wp_get_attachment_url( string $url, int $attachment_id ): string
 	{
-		// `return str_replace( 'http://', 'https://', $url );`
 		return Core\URL::toScheme( $url, 'https' );
 	}
 
-	public function pre_get_posts( $wp_query )
+	public function pre_get_posts( object $wp_query ): void
 	{
 		$wp_query->set( 'no_found_rows', TRUE );
 	}
@@ -857,7 +857,7 @@ class Blog extends gNetwork\Module
 	// Uses the query parts to run a custom count(*) query against the database.
 	// Then constructs and sets the pagination results for this `wp_query`.
 	// @REF: https://wpartisan.me/?p=166
-	public function posts_clauses( $clauses, $wp_query )
+	public function posts_clauses( array $clauses, object $wp_query ): array
 	{
 		global $wpdb;
 
@@ -884,7 +884,7 @@ class Blog extends gNetwork\Module
 	}
 
 	// Does not apply the `autop()` to the form content.
-	// ADOPTED FROM: Contact Form 7 Controls - v0.6.1 - 2018-10-15
+	// ADOPTED FROM: Contact Form 7 Controls - 0.6.1 - 2018-10-15
 	// @SOURCE: https://github.com/kasparsd/contact-form-7-extras
 	public function wpcf7_form_elements( $form )
 	{
@@ -901,8 +901,8 @@ class Blog extends gNetwork\Module
 ////////////////////////////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////////////////////////
 ////////////////////////////////////////////////////////////////////////////////
-/// adopted from: Numeric Shortlinks v1.6.5 - 2018-01-11
-/// by Kaspars Dambis : http://kaspars.net
+/// Adopted from: Numeric `Shortlinks` 1.6.5 - 2018-01-11
+/// by `Kaspars Dambis`: http://kaspars.net
 /// @SOURCE: https://github.com/kasparsd/numeric-shortlinks
 
 	public function template_redirect_shortlink()
@@ -947,7 +947,7 @@ class Blog extends gNetwork\Module
 	}
 
 	/**
-	 * Adopted from: `Disable Privacy Tools` by `Dominik Schilling` v1.1
+	 * Adopted from: `Disable Privacy Tools` by `Dominik Schilling` 1.1
 	 * @source https://github.com/ocean90/wp-disable-privacy-tools
 	 */
 	private function _setup_disable_privacytools()
@@ -979,17 +979,20 @@ class Blog extends gNetwork\Module
 	 *  - Removes the Privacy and Export/Erase Personal Data admin menu items.
 	 *  - Disables the privacy policy guide and update bubbles.
 	 *
-	 * @param string[] $caps Array of the user's capabilities.
-	 * @param string $cap Capability name.
-	 * @return string[] Array of the user's capabilities.
+	 * @param array $caps
+	 * @param string $cap
+	 * @return array
 	 */
-	public function map_meta_cap_disable_privacytools( $caps, $cap )
+	public function map_meta_cap_disable_privacytools( array $caps, string $cap ): array
 	{
 		switch ( $cap ) {
+
 			case 'export_others_personal_data':
 			case 'erase_others_personal_data':
 			case 'manage_privacy_options':
+
 				$caps[] = 'do_not_allow';
+
 				break;
 		}
 

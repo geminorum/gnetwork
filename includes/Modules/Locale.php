@@ -283,10 +283,10 @@ class Locale extends gNetwork\Module
 			'wpsupercache'               => 'page',
 			'a8c_developer'              => 'page',
 			'redirection.php'            => 'page', // Redirection
-			'bwp_gxs_generator'          => 'page', // BWP Google XML Sitemaps
-			'bwp_gxs_extensions'         => 'page', // BWP Google XML Sitemaps
-			'bwp_gxs_generator_advanced' => 'page', // BWP Google XML Sitemaps
-			'bwp_gxs_stats'              => 'page', // BWP Google XML Sitemaps
+			// 'bwp_gxs_generator'          => 'page', // BWP Google XML Sitemaps
+			// 'bwp_gxs_extensions'         => 'page', // BWP Google XML Sitemaps
+			// 'bwp_gxs_generator_advanced' => 'page', // BWP Google XML Sitemaps
+			// 'bwp_gxs_stats'              => 'page', // BWP Google XML Sitemaps
 			'p3-profiler'                => 'page',
 			'wp_aeh_errors'              => 'page',
 			'msrtm-website.php'          => 'page', // Multisite Robots.txt Manager
@@ -314,11 +314,10 @@ class Locale extends gNetwork\Module
 			'siteorigin_panels'          => 'page',
 			'custom-contact-forms'       => 'page', // https://github.com/tlovett1/custom-contact-forms
 			'php-compatibility-checker'  => 'page', // [PHP Compatibility Checker](https://wordpress.org/plugins/php-compatibility-checker/)
-			'rlrsssl_really_simple_ssl'  => 'page', // [Really Simple SSL](https://wordpress.org/plugins/really-simple-ssl/)
+			// 'rlrsssl_really_simple_ssl'  => 'page', // [Really Simple SSL](https://wordpress.org/plugins/really-simple-ssl/)
 			'icit-profiler'              => 'page', // [WP Performance Profiler](https://github.com/khromov/wp-performance-profiler)
 			'simpleWpSitemapSettings'    => 'page', // [Simple Wp Sitemap](https://wordpress.org/plugins/simple-wp-sitemap/)
 			'health-check'               => 'page', // [Health Check & Troubleshooting](https://wordpress.org/plugins/health-check/)
-			'wpcf7-integration'          => 'page', // [Contact Form 7](https://contactform7.com/)
 			'wp-htaccess-editor'         => 'page', // [Htaccess Editor](https://wordpress.org/plugins/wp-htaccess-editor/)
 			'add-from-server'            => 'page', // [Add From Server](https://wordpress.org/plugins/add-from-server/)
 			'advanced-cron-manager'      => 'page',
@@ -327,6 +326,10 @@ class Locale extends gNetwork\Module
 			'theme-sniffer'              => 'page', // [Theme Sniffer](https://wordpress.org/plugins/theme-sniffer/)
 			'wp-jquery-update-test'      => 'page', // [Test jQuery Updates](https://wordpress.org/plugins/wp-jquery-update-test/)
 			'koko-analytics'             => 'page', // [Koko Analytics](https://wordpress.org/plugins/koko-analytics)
+
+			// [Contact Form 7](https://contactform7.com/)
+			'wpcf7-dashboard'   => 'page',
+			'wpcf7-integration' => 'page',
 
 			// [Rank Math](https://wordpress.org/plugins/seo-by-rank-math/)
 			'rank-math'                 => 'page',
@@ -340,7 +343,7 @@ class Locale extends gNetwork\Module
 			'rank-math-seo-analysis'    => 'page',
 			'rank-math-status'          => 'page',
 
-			// [Official MailerLite Sign Up Forms](https://wordpress.org/plugins/official-mailerlite-sign-up-forms/)
+			// [Official Mailer-Lite Sign Up Forms](https://wordpress.org/plugins/official-mailerlite-sign-up-forms/)
 			'mailerlite_main'     => 'page',
 			'mailerlite_settings' => 'page',
 
@@ -368,11 +371,11 @@ class Locale extends gNetwork\Module
 			'addthis_advanced_settings' => 'page',
 
 			// [Google Analytics Dashboard for WP](https://wordpress.org/plugins/google-analytics-dashboard-for-wp/)
-			'gadwp_settings'          => 'page',
-			'gadwp_backend_settings'  => 'page',
-			'gadwp_frontend_settings' => 'page',
-			'gadwp_tracking_settings' => 'page',
-			'gadwp_errors_debugging'  => 'page',
+			// 'gadwp_settings'          => 'page',
+			// 'gadwp_backend_settings'  => 'page',
+			// 'gadwp_frontend_settings' => 'page',
+			// 'gadwp_tracking_settings' => 'page',
+			// 'gadwp_errors_debugging'  => 'page',
 
 			// [bonny/WordPress-Simple-History: Track user changes in WordPress admin](https://github.com/bonny/WordPress-Simple-History)
 			// [See admin changes on your WordPress site with Simple History](https://simple-history.com/)

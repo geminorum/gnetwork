@@ -66,7 +66,7 @@ class Debug extends gNetwork\Module
 
 			// @REF: https://www.ironistic.com/insights/using-php-sessions-in-wordpress/
 			add_action( 'plugins_loaded', [ __CLASS__, 'closeSession' ], 9999, 0 );
-			// add_action( 'init', [ __CLASS__, 'closeSession' ], -9999, 0 );
+			// `add_action( 'init', [ __CLASS__, 'closeSession' ], -9999, 0 );`
 			add_action( 'wp_logout', [ __CLASS__, 'closeSession' ], 9999, 0 );
 			add_action( 'wp_login', [ __CLASS__, 'closeSession' ], 9999, 0 );
 			add_action( 'end_session_action', [ __CLASS__, 'closeSession' ], 9, 0 );
@@ -289,7 +289,7 @@ class Debug extends gNetwork\Module
 	}
 
 	// FIXME: WTF?!
-	private static function displayTests()
+	private static function displayTests(): void
 	{
 		Settings::headerTitle( _x( 'Website Remote Tests', 'Modules: Debug', 'gnetwork-admin' ) );
 		Core\HTML::desc( _x( 'There are no tests available!', 'Modules: Debug', 'gnetwork-admin' ), TRUE, '-empty' );
@@ -309,7 +309,7 @@ class Debug extends gNetwork\Module
 				$title  = sprintf(
 					/* translators: `%s`: logs count */
 					_x( 'The Last %s Logs, in reverse order', 'Modules: Debug: Log Box', 'gnetwork-admin' ),
-					Core\Number::format( count( $logs ) )
+					Core\Number::format( count( $logs ) ),
 				);
 
 				Settings::headerTitle( $title );
@@ -334,7 +334,7 @@ class Debug extends gNetwork\Module
 				Core\HTML::desc( sprintf(
 					/* translators: `%s`: file size */
 					_x( 'File Size: %s', 'Modules: Debug: Log Box', 'gnetwork-admin' ),
-					Core\HTML::wrapLTR( $file_size )
+					Core\HTML::wrapLTR( $file_size ),
 				), TRUE, 'log-box-footer' );
 
 			} else {
@@ -985,7 +985,7 @@ class Debug extends gNetwork\Module
 	}
 
 	// FIXME: DROP THIS
-	public function debug_bar_panels( $panels )
+	public function debug_bar_panels( array $panels ): array
 	{
 		$panels[] = new \geminorum\gNetwork\Misc\DebugMetaPanel();
 		$panels[] = new \geminorum\gNetwork\Misc\DebugExtrasPanel();
@@ -993,7 +993,7 @@ class Debug extends gNetwork\Module
 		return $panels;
 	}
 
-	public function site_status_test_result( $result )
+	public function site_status_test_result( array $result ): array
 	{
 		if ( ! $result || ! array_key_exists( 'test', $result ) )
 			return $result;
@@ -1120,7 +1120,7 @@ class Debug extends gNetwork\Module
 		return $items;
 	}
 
-	public function core_upgrade_preamble()
+	public function core_upgrade_preamble(): void
 	{
 		if ( empty( array_filter( $this->_get_supported_logs() ) ) )
 			return;
@@ -1133,20 +1133,20 @@ class Debug extends gNetwork\Module
 				if ( ! empty( $details['path'] ) )
 					echo Core\Link::button(
 						$details['button'],
-						$this->get_menu_url( $log, 'network', 'tools' )
+						$this->get_menu_url( $log, 'network', 'tools' ),
 					);
 
 		echo '</p>';
 	}
 
-	public function qm_collectors( $collectors, $qm )
+	public function qm_collectors( array $collectors, $qm ): array
 	{
 		$collectors['currentobject'] = new Misc\QM\CollectorCurrentObject();
 
 		return $collectors;
 	}
 
-	public function qm_outputter_html( $output, $collectors )
+	public function qm_outputter_html( array $output, $collectors ): array
 	{
 		if ( $collector = \QM_Collectors::get( 'currentobject' ) )
 			$output['currentobject'] = new Misc\QM\OutputterCurrentObject( $collector );
@@ -1156,7 +1156,7 @@ class Debug extends gNetwork\Module
 
 	// @REF: `_default_wp_die_handler()`
 	// FIXME: rewrite this base on core changes
-	public function wp_die_handler( $message, $title = '', $args = [] )
+	public function wp_die_handler( mixed $message, $title = '', $args = [] ): void
 	{
 		$r = self::args( $args, [
 			'response' => 500,
@@ -1242,14 +1242,14 @@ class Debug extends gNetwork\Module
 		die;
 	}
 
-	public function shutdown()
+	public function shutdown(): void
 	{
 		$GLOBALS['wpdb']->close();
 	}
 
 	// @REF: https://core.trac.wordpress.org/ticket/22430#comment:4
 	// @SEE: https://core.trac.wordpress.org/ticket/18525#comment:31
-	private function _fix_ob_end_flush_all()
+	private function _fix_ob_end_flush_all(): void
 	{
 		remove_action( 'shutdown', 'wp_ob_end_flush_all', 1 );
 
@@ -1264,7 +1264,7 @@ class Debug extends gNetwork\Module
 			}, 1 );
 	}
 
-	public static function closeSession()
+	public static function closeSession(): void
 	{
 		if ( PHP_SESSION_NONE === session_status() )
 			return;
@@ -1276,7 +1276,7 @@ class Debug extends gNetwork\Module
 	// DRAFT
 	// https://gist.github.com/markoheijnen/6157779
 	// Custom error handler for catching MySQL errors
-	function wp_set_error_handler()
+	function wp_set_error_handler(): void
 	{
 		if ( defined( 'E_DEPRECATED' ) )
 			$errcontext = E_WARNING | E_DEPRECATED;

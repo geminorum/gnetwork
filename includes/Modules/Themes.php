@@ -73,7 +73,7 @@ class Themes extends gNetwork\Module
 		}
 
 		// @REF: https://make.wordpress.org/core/2021/07/01/block-styles-loading-enhancements-in-wordpress-5-8/
-		// NOTE: Editor module not loading on front
+		// NOTE: Here because the `Editor` module not loading on front!
 		$this->filter_true( 'should_load_separate_core_block_assets' );
 	}
 

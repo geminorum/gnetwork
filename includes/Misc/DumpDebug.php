@@ -24,12 +24,14 @@ class DumpDebug extends Core\Base
 	 *
 	 * @param mixed $input
 	 * @param bool $collapse
-	 * @param string|false $wrap
+	 * @param false|string $wrap
 	 * @return void
 	 */
-	public static function render( $input, $collapse = FALSE, $wrap = 'pre' )
+	public static function render( mixed $input, bool $collapse = FALSE, false|string $wrap = 'pre' ): void
 	{
-		$recursive = static function ( $data, $level = 0 ) use ( &$recursive, $collapse ) {
+		$recursive = static function ( $data, $level = 0 )
+			use ( &$recursive, $collapse ) {
+
 			global $argv;
 
 			$isTerminal = isset( $argv );

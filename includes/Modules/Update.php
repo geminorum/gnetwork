@@ -152,7 +152,7 @@ class Update extends gNetwork\Module
 	{
 		Settings::fieldSection(
 			_x( 'Remote', 'Modules: Update: Settings', 'gnetwork-admin' ),
-			_x( 'Updates themes and plugins from a remote repository.', 'Modules: Update: Settings', 'gnetwork-admin' )
+			_x( 'Updates themes and plugins from a remote repository.', 'Modules: Update: Settings', 'gnetwork-admin' ),
 		);
 	}
 
@@ -313,10 +313,7 @@ class Update extends gNetwork\Module
 
 	private function get_package_data( $package, $endpoint = NULL )
 	{
-		if ( is_null( $endpoint ) )
-			$endpoint = $this->endpoint( $package );
-
-		if ( ! $endpoint )
+		if ( ! $endpoint ??= $this->endpoint( $package ) )
 			return FALSE;
 
 		$key = $this->hash( 'package', $package, $endpoint );
@@ -347,7 +344,7 @@ class Update extends gNetwork\Module
 				'published_at' => '',
 				'zipball_url'  => '',
 				'body'         => '',
-				'assets'       => [], // needed for pre-packages
+				'assets'       => [], // needed for prepackages
 			], $response );
 
 		} else if ( in_array( $package['type'], [ 'gitlab_plugin', 'gitlab_theme' ], TRUE ) ) {
@@ -357,13 +354,13 @@ class Update extends gNetwork\Module
 			$data = self::parsed( [
 				'tag_name'    => '',
 				'released_at' => '',
-				'description' => '', // raw markdown
-				// 'assets'      => [], // needed for pre-packages
+				'description' => '', // raw Markdown
+				// `'assets'      => [],` // needed for prepackages
 			], $release );
 
 			// NOTE: GitLab wont allow downloading the damn links!
-			// $assets = Arraay::pluck( $release['assets']['sources'], 'url', 'format' );
-			// $data['_download'] = $assets['zip'];
+			// `$assets = Arraay::pluck( $release['assets']['sources'], 'url', 'format' );`
+			// `$data['_download'] = $assets['zip'];`
 
 			return $data;
 		}
@@ -468,8 +465,8 @@ class Update extends gNetwork\Module
 		if ( ! $new || $source == $new )
 			return $source;
 
-		// FIXME: not working: probably no reference to the upgrader
-		// $upgrader->skin->feedback( _x( 'Renaming package &hellip;', 'Modules: Update', 'gnetwork-admin' ) );
+		// FIXME: not working: probably no reference to the `upgrader`
+		// `$upgrader->skin->feedback( _x( 'Renaming package &hellip;', 'Modules: Update', 'gnetwork-admin' ) );`
 
 		$wp_filesystem->move( $source, $new );
 
