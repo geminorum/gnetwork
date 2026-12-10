@@ -139,12 +139,12 @@ class Optimize extends gNetwork\Module
 				remove_action( $action, '_delete_option_fresh_site', 0 );
 	}
 
-	// LAST-CHECKED: 2026-10-12: `7.2-alpha-63166-src`
+	// LAST-CHECKED: 2026-12-10: `7.3-alpha-65762-src`
 	private static function getjQueryVersions(): array
 	{
 		return [
-			'core'    => [ '3.7.1', '4.0.0' ],
-			'slim'    => [ NULL,    '4.0.0' ],
+			'core'    => [ '3.7.1', '4.1.0' ],
+			'slim'    => [ NULL,    '4.1.0' ],
 			'migrate' => [ '3.6.0', '4.0.2' ],
 		];
 	}
