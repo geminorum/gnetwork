@@ -238,6 +238,7 @@ class SMS extends gNetwork\Module
 		return [
 			'kavenegar'   => [ 'class' => gNetwork\Providers\Kavenegar::class   ],
 			'farapaymak'  => [ 'class' => gNetwork\Providers\Farapaymak::class  ],
+			'farazsms'    => [ 'class' => gNetwork\Providers\Farazsms::class    ],
 			// 'melipayamak' => [ 'class' => gNetwork\Providers\Melipayamak::class	],
 		];
 	}
